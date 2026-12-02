@@ -1,5 +1,5 @@
 {
- "updated": "25 Nov 2026",
+ "updated": "2 Dec 2026",
  "config": {
   "people": 5,
   "budgetNight": null,
@@ -625,6 +625,51 @@
     "img/alex-av9-11.jpg",
     "img/alex-av9-12.jpg",
     "img/alex-av9-13.jpg"
+   ]
+  },
+  {
+   "id": "villa-ulus",
+   "area": "uluwatu",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1693226588686309180",
+   "title": "Villa ULU's – Your Private Escape in Bali",
+   "location": "Central Uluwatu, tucked away from the noise. Minutes from Padang Padang, Bingin, surf spots, cafés and beach clubs (scooter recommended)",
+   "dates": "26 – 30 Dec",
+   "nights": 4,
+   "facts": [
+    "4 bedrooms",
+    "4 beds",
+    "4.5 bathrooms",
+    "Sleeps 8"
+   ],
+   "highlights": [
+    "Private pool with sun loungers",
+    "Ensuite bathroom in every bedroom",
+    "Open living with jungle views",
+    "Fast Wi-Fi, AC and ceiling fans"
+   ],
+   "priceTotal": 1750.28,
+   "priceNight": 437.57,
+   "checked": "2 Dec",
+   "cancel": "Free cancellation for 24 hours after booking, partial refund before 2pm, 19 Dec",
+   "rating": "4.89★ from 19 reviews · Host: Exhale Living, Superhost (6 months hosting)",
+   "addedBy": "Harry",
+   "notes": "Available 26–30 Dec (checked 2 Dec). $1,750.28 total for 5 guests, discounted from $2,032.94, taxes and fees included. Only free to cancel for 24 hours after booking.",
+   "images": [
+    "img/villa-ulus-1.jpg",
+    "img/villa-ulus-2.jpg",
+    "img/villa-ulus-3.jpg",
+    "img/villa-ulus-4.jpg",
+    "img/villa-ulus-5.jpg",
+    "img/villa-ulus-6.jpg",
+    "img/villa-ulus-7.jpg",
+    "img/villa-ulus-8.jpg",
+    "img/villa-ulus-9.jpg",
+    "img/villa-ulus-10.jpg",
+    "img/villa-ulus-11.jpg",
+    "img/villa-ulus-12.jpg",
+    "img/villa-ulus-13.jpg"
    ]
   }
  ],
