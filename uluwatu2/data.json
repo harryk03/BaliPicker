@@ -201,67 +201,6 @@
    }
   },
   {
-   "area": "uluwatu",
-   "kind": "stay",
-   "source": "Booking.com",
-   "dates": "26 – 30 Dec",
-   "nights": 4,
-   "priceNight": 825.61,
-   "priceTotal": 3302.45,
-   "addedBy": "Harry",
-   "images": [
-    "img/modjo-bingin-1.jpg",
-    "img/modjo-bingin-2.jpg",
-    "img/modjo-bingin-3.jpg",
-    "img/modjo-bingin-4.jpg",
-    "img/modjo-bingin-5.jpg",
-    "img/modjo-bingin-6.jpg",
-    "img/modjo-bingin-7.jpg",
-    "img/modjo-bingin-8.jpg",
-    "img/modjo-bingin-9.jpg",
-    "img/modjo-bingin-10.jpg",
-    "img/modjo-bingin-11.jpg"
-   ],
-   "id": "modjo-bingin",
-   "title": "MODJO Villas Bingin",
-   "url": "https://www.booking.com/hotel/id/modjo-villas-bingin.en-gb.html",
-   "location": "Bingin, about a 6 min walk to Bingin Beach",
-   "facts": [
-    "4 bedrooms",
-    "5 bathrooms",
-    "Sleeps 5",
-    "230 m²"
-   ],
-   "highlights": [
-    "Private pool with garden and pool views",
-    "Sunken lounge and open-plan living",
-    "Outdoor bathrooms with stone baths",
-    "Short walk to Bingin Beach, cafés and Alchemy"
-   ],
-   "rating": "9.2 on Booking.com from 101 reviews",
-   "notes": "Available 26–30 Dec (rechecked 2 Dec). $3,302 total, 38% off with a Black Friday deal, taxes included. Non-refundable but can be rescheduled. Only 1 left. Rated 9.2 from 101 reviews, the best-reviewed option.",
-   "checked": "2 Dec",
-   "cancel": "Non-refundable (flexible to reschedule if plans change)",
-   "map": "img/map-modjo-bingin.jpg",
-   "mapApprox": false,
-   "lat": -8.809070558464,
-   "lng": 115.114619551521,
-   "travel": {
-    "gym": {
-     "km": 3.5,
-     "min": 9
-    },
-    "bingin": {
-     "km": 0.7,
-     "min": 4
-    },
-    "cashew": {
-     "km": 0.5,
-     "min": 2
-    }
-   }
-  },
-  {
    "id": "villa-kayura",
    "area": "uluwatu",
    "kind": "stay",
