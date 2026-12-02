@@ -54,7 +54,9 @@
     "img/wesley-modern-villa-11.jpg",
     "img/wesley-modern-villa-12.jpg",
     "img/wesley-modern-villa-13.jpg"
-   ]
+   ],
+   "map": "img/map-wesley-modern-villa.jpg",
+   "mapApprox": true
   },
   {
    "id": "villa-ulus",
@@ -99,7 +101,9 @@
     "img/villa-ulus-11.jpg",
     "img/villa-ulus-12.jpg",
     "img/villa-ulus-13.jpg"
-   ]
+   ],
+   "map": "img/map-villa-ulus.jpg",
+   "mapApprox": true
   },
   {
    "id": "casa-rioja",
@@ -144,7 +148,9 @@
     "img/casa-rioja-11.jpg",
     "img/casa-rioja-12.jpg",
     "img/casa-rioja-13.jpg"
-   ]
+   ],
+   "map": "img/map-casa-rioja.jpg",
+   "mapApprox": true
   },
   {
    "area": "uluwatu",
@@ -187,7 +193,9 @@
    "rating": "9.2 on Booking.com from 101 reviews",
    "notes": "Available 26–30 Dec (rechecked 2 Dec). $3,302 total, 38% off with a Black Friday deal, taxes included. Non-refundable but can be rescheduled. Only 1 left. Rated 9.2 from 101 reviews, the best-reviewed option.",
    "checked": "2 Dec",
-   "cancel": "Non-refundable (flexible to reschedule if plans change)"
+   "cancel": "Non-refundable (flexible to reschedule if plans change)",
+   "map": "img/map-modjo-bingin.jpg",
+   "mapApprox": false
   },
   {
    "id": "villa-kayura",
@@ -230,7 +238,9 @@
     "img/villa-kayura-10.jpg",
     "img/villa-kayura-11.jpg",
     "img/villa-kayura-12.jpg"
-   ]
+   ],
+   "map": "img/map-villa-kayura.jpg",
+   "mapApprox": false
   },
   {
    "id": "dolce-young",
@@ -273,7 +283,9 @@
     "img/dolce-young-10.jpg",
     "img/dolce-young-11.jpg",
     "img/dolce-young-12.jpg"
-   ]
+   ],
+   "map": "img/map-dolce-young.jpg",
+   "mapApprox": false
   }
  ],
  "votes": []
