@@ -72,7 +72,20 @@
      "km": 2.8,
      "min": 6
     }
-   }
+   },
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 1141.56,
+     "note": "Rechecked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed"
+    }
+   ]
   },
   {
    "id": "villa-ulus",
@@ -135,14 +148,27 @@
      "km": 3.1,
      "min": 6
     }
-   }
+   },
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 1750.28,
+     "note": "Rechecked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed"
+    }
+   ]
   },
   {
    "id": "casa-rioja",
    "area": "uluwatu",
    "kind": "stay",
-   "source": "Airbnb",
-   "url": "https://www.airbnb.com.au/rooms/1761984401418986117",
+   "source": "Booking.com",
+   "url": "https://www.booking.com/hotel/id/new-4br-luxury-villa-in-the-heart-of-bingin.en-gb.html",
    "title": "Casa Rioja – Luxury 4BR Pool Villa in Bingin",
    "location": "Bingin, Uluwatu. 7 min walk to Café FLEUR and Ants Pants, 8 min to ATMOS. Dreamland 8 min and Padang Padang 10 min by scooter, El Kabron and Banana Lounge 10 min",
    "dates": "26 – 30 Dec",
@@ -159,13 +185,13 @@
     "Walk to Bingin cafés",
     "Scooter parking"
    ],
-   "priceTotal": 2202.71,
-   "priceNight": 550.68,
+   "priceTotal": 1963,
+   "priceNight": 490.75,
    "checked": "2 Dec",
-   "cancel": "Check on Airbnb before booking (policy not shown on the listing page)",
-   "rating": "5.0★ from 5 reviews · Host: Bingin Villa Management, Superhost (2 years hosting)",
+   "cancel": "Booking.com: non-refundable",
+   "rating": "10/10 on Booking.com (3 reviews) · 5.0★ on Airbnb (5 reviews) · Host: Bingin Villa Management",
    "addedBy": "Harry",
-   "notes": "Available 26–30 Dec (checked 2 Dec). $2,202.71 total for 5 guests, discounted from $2,696.76, taxes and fees included.",
+   "notes": "Cheapest on Booking.com with Harry's Genius discount: $1,963 for 26–30 Dec (20% off $2,454), non-refundable. Airbnb is $2,202.71. Booking.com lists it as 4 bedrooms (3 double beds and 2 singles).",
    "images": [
     "img/casa-rioja-1.jpg",
     "img/casa-rioja-2.jpg",
@@ -182,9 +208,9 @@
     "img/casa-rioja-13.jpg"
    ],
    "map": "img/map-casa-rioja.jpg",
-   "mapApprox": true,
-   "lat": -8.816,
-   "lng": 115.1264,
+   "mapApprox": false,
+   "lat": -8.8159762,
+   "lng": 115.126373,
    "travel": {
     "gym": {
      "km": 1.3,
@@ -198,7 +224,20 @@
      "km": 2.6,
      "min": 6
     }
-   }
+   },
+   "priceSources": [
+    {
+     "site": "Booking.com (Genius)",
+     "total": 1963,
+     "note": "Harry's Genius price, non-refundable. Without Genius it's $2,454",
+     "best": true
+    },
+    {
+     "site": "Airbnb",
+     "total": 2202.71,
+     "note": "Rechecked 2 Dec"
+    }
+   ]
   },
   {
    "id": "glass-floor-villa",
@@ -260,7 +299,25 @@
      "km": 4.7,
      "min": 7
     }
-   }
+   },
+   "priceSources": [
+    {
+     "site": "Direct with host",
+     "total": 3378.59,
+     "note": "USD 2,240 negotiated by Harry (at US$1 = A$1.5083)",
+     "best": true
+    },
+    {
+     "site": "Airbnb",
+     "total": 3833.2,
+     "note": "Rechecked 2 Dec"
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed"
+    }
+   ]
   },
   {
    "id": "villa-kayura",
@@ -283,13 +340,13 @@
     "Every bedroom has its own bathroom",
     "Free parking"
    ],
-   "priceTotal": 3815,
-   "priceNight": 953.75,
+   "priceTotal": 3810,
+   "priceNight": 952.5,
    "checked": "2 Dec",
-   "cancel": "Non-refundable at $3,815. Fully refundable rate is $4,311 (free cancellation before 22 Dec)",
+   "cancel": "Non-refundable at $3,810. Fully refundable rate is $4,311 (free cancellation before 22 Dec)",
    "rating": "10 on Booking.com from 1 review",
    "addedBy": "Robert",
-   "notes": "Robert's pick. Available 26–30 Dec (rechecked 2 Dec). $3,815 non-refundable or $4,311 fully refundable until 22 Dec, taxes included. Price has gone up since last check ($3,546).",
+   "notes": "Robert's pick. Available 26–30 Dec (rechecked 2 Dec). $3,810 non-refundable or $4,311 fully refundable until 22 Dec, taxes included. Price has gone up since last check ($3,546).",
    "images": [
     "img/villa-kayura-1.jpg",
     "img/villa-kayura-2.jpg",
@@ -321,7 +378,20 @@
      "km": 1.3,
      "min": 4
     }
-   }
+   },
+   "priceSources": [
+    {
+     "site": "Booking.com",
+     "total": 3810,
+     "note": "Non-refundable. $4,311 refundable to 22 Dec. Genius may knock more off for Harry",
+     "best": true
+    },
+    {
+     "site": "Airbnb",
+     "total": null,
+     "note": "Couldn't find it on Airbnb"
+    }
+   ]
   },
   {
    "id": "dolce-young",
@@ -382,7 +452,20 @@
      "km": 1.6,
      "min": 4
     }
-   }
+   },
+   "priceSources": [
+    {
+     "site": "Booking.com",
+     "total": 4120.82,
+     "note": "Both 2BR villas, non-refundable. Genius may knock more off for Harry",
+     "best": true
+    },
+    {
+     "site": "Airbnb",
+     "total": null,
+     "note": "The Young Villas' 2BR Airbnbs are all booked for these dates"
+    }
+   ]
   }
  ],
  "votes": []
