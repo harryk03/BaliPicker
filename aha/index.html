@@ -73,6 +73,12 @@ header h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line
 .prow:first-of-type{border-top:0}
 .prow small{grid-column:1/-1;color:var(--muted);font-size:11.5px}
 .prow.best span,.prow.best b{color:#1d7a3e;font-weight:700}
+.zonebar{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 2px;margin:4px 0 10px;background:var(--bg);scrollbar-width:none}
+.zonebar::-webkit-scrollbar{display:none}
+.zpill{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 11px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;color:inherit}
+.zpill span{opacity:.6;font-weight:500;margin-left:2px}
+.zpill[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.zpill[aria-selected="true"] span{opacity:.8}
 .mapnote{font-size:11.5px;color:var(--muted);margin:0 0 12px}
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .fact{font-size:13px;padding:4px 9px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
@@ -188,7 +194,8 @@ const POINTS=[3,2,1];
 
 let ideas=[], votes=[], config={};
 const store={get(k){try{return JSON.parse(localStorage.getItem("bali-aha:"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("bali-aha:"+k,JSON.stringify(v))}catch(e){}}};
-let view={area:store.get("area")||null, kind:store.get("kind")||"stay", mode:"cards"};
+let view={area:store.get("area")||null, kind:store.get("kind")||"stay", mode:"cards", zone:store.get("zone")||"all"};
+const ZONES=[{id:"all",name:"All"},{id:"canggu",name:"Canggu"},{id:"uluwatu",name:"Uluwatu"},{id:"other",name:"Other areas"}];
 let me=Object.assign({name:"",ranks:{},no:[]}, store.get("me")||{});
 if(!Array.isArray(me.no)) me.no=[];
 
@@ -299,7 +306,11 @@ function renderMain(){
   if(!list.length){
     $("main").innerHTML=`<div class="empty">No ${view.kind==="stay"?"stays":"things to do"} in ${AREAS.find(a=>a.id===view.area).name} yet. Send a link below.</div>`; return;
   }
-  $("main").innerHTML=banner+myPicks()+(view.mode==="table"?table(list,leader):`<div class="cards">${list.map(i=>card(i,leader)).join("")}</div>`);
+  const zoned=list.some(i=>i.zone);
+  if(zoned&&!ZONES.some(z=>z.id===view.zone)) view.zone="all";
+  const shown=zoned&&view.zone!=="all"?list.filter(i=>i.zone===view.zone):list;
+  const zbar=zoned?`<div class="zonebar" role="tablist" aria-label="Filter by area">${ZONES.map(z=>{const n=z.id==="all"?list.length:list.filter(i=>i.zone===z.id).length; return n||z.id==="all"?`<button type="button" class="zpill" role="tab" aria-selected="${view.zone===z.id}" data-zone="${z.id}">${esc(z.name)} <span>${n}</span></button>`:""}).join("")}</div>`:"";
+  $("main").innerHTML=banner+myPicks()+zbar+(shown.length?(view.mode==="table"?table(shown,leader):`<div class="cards">${shown.map(i=>card(i,leader)).join("")}</div>`):`<div class="empty">Nothing in this area yet.</div>`);
 }
 function myPicks(){
   const key=sectionKey(view.area,view.kind), r=me.ranks[key]||[], lab=["★ 1st","2nd","3rd"];
@@ -360,6 +371,7 @@ document.addEventListener("click",e=>{
   const g=e.target.closest("[data-g]"); if(g){const gal=g.parentElement.querySelector(".gallery"); gal.scrollBy({left:gal.clientWidth*(+g.dataset.g),behavior:"smooth"}); return}
   const at=e.target.closest("[data-area]"); if(at){view.area=at.dataset.area;store.set("area",view.area);renderAll();return}
   const kt=e.target.closest("[data-kind]"); if(kt){view.kind=kt.dataset.kind;store.set("kind",view.kind);renderAll();return}
+  const zt=e.target.closest("[data-zone]"); if(zt){view.zone=zt.dataset.zone;store.set("zone",view.zone);renderMain();window.scrollTo({top:document.querySelector(".zonebar").getBoundingClientRect().top+window.scrollY-70,behavior:"smooth"});return}
   if(e.target.closest("[data-mode]")){view.mode=view.mode==="table"?"cards":"table";renderAll();return}
   const cb=e.target.closest("[data-clear]");
   if(cb){const key=sectionKey(view.area,view.kind), r=(me.ranks[key]||[]).slice(0,3); while(r.length<3) r.push(null); r[+cb.dataset.clear]=null; me.ranks[key]=r; persist(); renderMain(); renderSummary(); return}

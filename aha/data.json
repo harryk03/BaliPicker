@@ -12,6 +12,537 @@
  },
  "ideas": [
   {
+   "id": "casa-azzouzi",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1821423696621931962",
+   "title": "Casa De Azzouzi – Modern 3BR Retreat in Kerobokan",
+   "location": "Kerobokan (Jl. Raya Kedampang). Minutes from Seminyak, Petitenget and Canggu, near Boy'N'Cow and nüde café",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "3 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Private pool in tropical garden",
+    "Daily housekeeping, 200 Mbps Wi-Fi",
+    "Minutes from Seminyak, Petitenget and Canggu"
+   ],
+   "priceTotal": 583.8,
+   "priceNight": 194.6,
+   "cancel": "Free cancellation for 24 hours after booking, partial refund before 16 Dec",
+   "rating": "New listing, no reviews yet (Balinest Villas has 10,701 reviews on other places) · Host: Balinest Villas, Superhost, 4 years hosting",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $583.80 total for 3 nights, taxes and fees included.",
+   "images": [
+    "img/casa-azzouzi-1.jpg",
+    "img/casa-azzouzi-2.jpg",
+    "img/casa-azzouzi-3.jpg",
+    "img/casa-azzouzi-4.jpg",
+    "img/casa-azzouzi-5.jpg",
+    "img/casa-azzouzi-6.jpg",
+    "img/casa-azzouzi-7.jpg",
+    "img/casa-azzouzi-8.jpg",
+    "img/casa-azzouzi-9.jpg",
+    "img/casa-azzouzi-10.jpg",
+    "img/casa-azzouzi-11.jpg",
+    "img/casa-azzouzi-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "other",
+   "lat": -8.6577,
+   "lng": 115.1717,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 583.8,
+     "note": "Rechecked 2 Dec (was $654.52)",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Listed but not available these dates",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 7.4,
+     "min": 12
+    },
+    "bingin": {
+     "km": 29.3,
+     "min": 33
+    },
+    "airport": {
+     "km": 13.8,
+     "min": 18
+    }
+   },
+   "map": "img/map-casa-azzouzi.jpg"
+  },
+  {
+   "id": "sidha-sidhi",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1745551195544317022",
+   "title": "Sidha Sidhi – 3BR Mediterranean Villa in the Middle of Canggu",
+   "location": "Canggu, in a private alley. 5 min drive or 20 min walk to Echo Beach, La Brisa, Old Man's and Mexicola",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "4 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Mediterranean-style villa with private pool",
+    "In a private alley in central Canggu",
+    "20 min walk to Echo Beach, Old Man's and La Brisa"
+   ],
+   "priceTotal": 615.57,
+   "priceNight": 205.19,
+   "cancel": "Free cancellation before 3pm, 22 Dec (pay $0 today)",
+   "rating": "New listing, no reviews yet (host has 107 reviews on other places) · Host: Yudik, Superhost, 2 years hosting",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $615.57 total for 3 nights, taxes and fees included.",
+   "images": [
+    "img/sidha-sidhi-1.jpg",
+    "img/sidha-sidhi-2.jpg",
+    "img/sidha-sidhi-3.jpg",
+    "img/sidha-sidhi-4.jpg",
+    "img/sidha-sidhi-5.jpg",
+    "img/sidha-sidhi-6.jpg",
+    "img/sidha-sidhi-7.jpg",
+    "img/sidha-sidhi-8.jpg",
+    "img/sidha-sidhi-9.jpg",
+    "img/sidha-sidhi-10.jpg",
+    "img/sidha-sidhi-11.jpg",
+    "img/sidha-sidhi-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "canggu",
+   "lat": -8.641,
+   "lng": 115.1374,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 615.57,
+     "note": "Rechecked 2 Dec. Free cancellation before 22 Dec, $0 today",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 6.4,
+     "min": 10
+    },
+    "bingin": {
+     "km": 35.4,
+     "min": 40
+    },
+    "airport": {
+     "km": 19.9,
+     "min": 25
+    }
+   },
+   "map": "img/map-sidha-sidhi.jpg"
+  },
+  {
+   "id": "villa-drift-10",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1825065408468752966",
+   "title": "Villa Drift 10 – Luxury villa with private pool and rooftop",
+   "location": "Uluwatu, quiet residential area near Balangan. 7 min drive to Balangan and Dreamland, 15 min to Bingin",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "3 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Private pool and rooftop terrace",
+    "Bathtub in the master suite",
+    "7 min drive to Balangan and Dreamland beaches"
+   ],
+   "priceTotal": 669.75,
+   "priceNight": 223.25,
+   "cancel": "Free cancellation before 3pm, 9 Dec (partial refund before 16 Dec)",
+   "rating": "New listing, no reviews yet (host has 129 reviews on other places) · Host: Maison Damai, Superhost, 1 year hosting",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $669.75 total for 3 nights, taxes and fees included.",
+   "images": [
+    "img/villa-drift-10-1.jpg",
+    "img/villa-drift-10-2.jpg",
+    "img/villa-drift-10-3.jpg",
+    "img/villa-drift-10-4.jpg",
+    "img/villa-drift-10-5.jpg",
+    "img/villa-drift-10-6.jpg",
+    "img/villa-drift-10-7.jpg",
+    "img/villa-drift-10-8.jpg",
+    "img/villa-drift-10-9.jpg",
+    "img/villa-drift-10-10.jpg",
+    "img/villa-drift-10-11.jpg",
+    "img/villa-drift-10-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "uluwatu",
+   "lat": -8.8031,
+   "lng": 115.1351,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 669.75,
+     "note": "Rechecked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 27.1,
+     "min": 31
+    },
+    "bingin": {
+     "km": 10.9,
+     "min": 18
+    },
+    "airport": {
+     "km": 15.5,
+     "min": 23
+    }
+   },
+   "map": "img/map-villa-drift-10.jpg"
+  },
+  {
+   "id": "dimora-signature",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1489719116862656486",
+   "title": "Dimora Signature – Superior Villa, 3 min from Echo Beach",
+   "location": "Canggu, just off Jl. Padang Linjong. 3 min to Echo Beach, cafes and shops nearby",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 double beds",
+    "4 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Private pool and open-plan kitchen",
+    "Every bedroom has its own ensuite",
+    "3 min to Echo Beach"
+   ],
+   "priceTotal": 791.77,
+   "priceNight": 263.92,
+   "cancel": "Free cancellation for 24 hours after booking, then non-refundable",
+   "rating": "5.0★ from 20 reviews (Guest favourite) · Host: Dimora Bali, Superhost, 6 years hosting",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $791.77 total for 3 nights, discounted from $969.16. Host's most compact layout, only 2 pool chairs.",
+   "images": [
+    "img/dimora-signature-1.jpg",
+    "img/dimora-signature-2.jpg",
+    "img/dimora-signature-3.jpg",
+    "img/dimora-signature-4.jpg",
+    "img/dimora-signature-5.jpg",
+    "img/dimora-signature-6.jpg",
+    "img/dimora-signature-7.jpg",
+    "img/dimora-signature-8.jpg",
+    "img/dimora-signature-9.jpg",
+    "img/dimora-signature-10.jpg",
+    "img/dimora-signature-11.jpg",
+    "img/dimora-signature-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "canggu",
+   "lat": -8.6496,
+   "lng": 115.1307,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 791.77,
+     "note": "Rechecked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Listed but not available these dates",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 7.5,
+     "min": 12
+    },
+    "bingin": {
+     "km": 36.5,
+     "min": 42
+    },
+    "airport": {
+     "km": 21.0,
+     "min": 27
+    }
+   },
+   "map": "img/map-dimora-signature.jpg"
+  },
+  {
+   "id": "villa-svargi",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1756238546361127304",
+   "title": "Villa Svargi – Central Uluwatu 3BR with Private Pool",
+   "location": "Central Uluwatu. About 20 min walk to Blue Point Beach (Single Fin / Suluban)",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "3.5 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Pool courtyard with over-water swing",
+    "Rooftop and hot tub",
+    "About 20 min walk to Blue Point Beach / Single Fin"
+   ],
+   "priceTotal": 842.29,
+   "priceNight": 280.76,
+   "cancel": "Free cancellation before 2pm, 22 Dec (pay $0 today)",
+   "rating": "4.6★ from 5 reviews · Host: Reonard, Superhost, 3 months hosting",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $842.29 total for 3 nights, taxes and fees included. Listing warns of occasional power maintenance in Uluwatu (about once a month, under 3 hours).",
+   "images": [
+    "img/villa-svargi-1.jpg",
+    "img/villa-svargi-2.jpg",
+    "img/villa-svargi-3.jpg",
+    "img/villa-svargi-4.jpg",
+    "img/villa-svargi-5.jpg",
+    "img/villa-svargi-6.jpg",
+    "img/villa-svargi-7.jpg",
+    "img/villa-svargi-8.jpg",
+    "img/villa-svargi-9.jpg",
+    "img/villa-svargi-10.jpg",
+    "img/villa-svargi-11.jpg",
+    "img/villa-svargi-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "uluwatu",
+   "lat": -8.8193,
+   "lng": 115.1027,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 842.29,
+     "note": "Rechecked 2 Dec (was $897.72). Free cancellation before 22 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not available these dates",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 32.2,
+     "min": 36
+    },
+    "bingin": {
+     "km": 4.1,
+     "min": 8
+    },
+    "airport": {
+     "km": 20.6,
+     "min": 28
+    }
+   },
+   "map": "img/map-villa-svargi.jpg"
+  },
+  {
+   "id": "las-casas-2",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Bestay",
+   "url": "https://bestay.co/villa/las-casas-2?checkIn=2026-12-23&checkOut=2026-12-26&guests=3",
+   "title": "Villa Las Casas 2 – Whitewashed Mediterranean 3BR, Canggu",
+   "location": "Jl. Kayu Tulang, central Canggu (Batu Bolong side). Close to Canggu's cafés and beach clubs. Narrow lane, easier by scooter than car",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3.5 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Santorini-style whites and arches",
+    "Plunge pool and rooftop terrace lounge",
+    "Villa manager on call"
+   ],
+   "priceTotal": 1007,
+   "priceNight": 335.67,
+   "cancel": "Full refund (minus fees) only until 23 Nov, which has passed. Now 50% refundable until check-in",
+   "rating": "5★ guest reviews on Bestay, marked a 'Best Stay'",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). Rp 12,284,048 total for 3 nights (about A$1,007). Bestay has a Christmas/NY promo code BNY10N for up to 26% off. Some construction on the street per a reviewer.",
+   "images": [
+    "img/las-casas-2-1.jpg",
+    "img/las-casas-2-2.jpg",
+    "img/las-casas-2-3.jpg",
+    "img/las-casas-2-4.jpg",
+    "img/las-casas-2-5.jpg",
+    "img/las-casas-2-6.jpg",
+    "img/las-casas-2-7.jpg",
+    "img/las-casas-2-8.jpg",
+    "img/las-casas-2-9.jpg",
+    "img/las-casas-2-10.jpg",
+    "img/las-casas-2-11.jpg",
+    "img/las-casas-2-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "canggu",
+   "lat": -8.648,
+   "lng": 115.144,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Bestay (direct)",
+     "total": 1007,
+     "note": "Rp 12,284,048 rechecked 2 Dec (~A$1,007, up from ~A$904). Promo code BNY10N may take up to 26% off",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Listed but not available these dates",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 2.9,
+     "min": 6
+    },
+    "bingin": {
+     "km": 35.6,
+     "min": 42
+    },
+    "airport": {
+     "km": 20.1,
+     "min": 26
+    }
+   },
+   "map": "img/map-las-casas-2.jpg"
+  },
+  {
+   "id": "graf-residence",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1599690363661513446",
+   "title": "Graf Residence – Designer 3-Suite Pool Villa, Umalas",
+   "location": "Umalas, between Canggu and Seminyak. About 30 min walk to Seminyak's Ikat Gallery",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 super king beds",
+    "3.5 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Moody double-height lounge",
+    "Private pool and big terrace",
+    "Between Canggu and Seminyak"
+   ],
+   "priceTotal": 1053.0,
+   "priceNight": 351.0,
+   "cancel": "Free cancellation before 3pm, 9 Dec (partial refund before 16 Dec)",
+   "rating": "4.6★ from 5 reviews · Host: Your Stay Bali, 3 years hosting",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $1,053.00 total for 3 nights, taxes and fees included. Discounted from $1,159.25.",
+   "images": [
+    "img/graf-residence-1.jpg",
+    "img/graf-residence-2.jpg",
+    "img/graf-residence-3.jpg",
+    "img/graf-residence-4.jpg",
+    "img/graf-residence-5.jpg",
+    "img/graf-residence-6.jpg",
+    "img/graf-residence-7.jpg",
+    "img/graf-residence-8.jpg",
+    "img/graf-residence-9.jpg",
+    "img/graf-residence-10.jpg",
+    "img/graf-residence-11.jpg",
+    "img/graf-residence-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "other",
+   "lat": -8.6591,
+   "lng": 115.1573,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 1053.0,
+     "note": "Rechecked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 6.5,
+     "min": 11
+    },
+    "bingin": {
+     "km": 31.3,
+     "min": 37
+    },
+    "airport": {
+     "km": 15.8,
+     "min": 22
+    }
+   },
+   "map": "img/map-graf-residence.jpg"
+  },
+  {
    "id": "canggu-15m-pool-villa",
    "area": "aha",
    "kind": "stay",
@@ -83,7 +614,8 @@
      "note": "Not listed"
     }
    ],
-   "map": "img/map-canggu-15m-pool-villa.jpg"
+   "map": "img/map-canggu-15m-pool-villa.jpg",
+   "zone": "canggu"
   },
   {
    "id": "rooftop-ocean-villa",
@@ -157,7 +689,8 @@
      "note": "Not listed"
     }
    ],
-   "map": "img/map-rooftop-ocean-villa.jpg"
+   "map": "img/map-rooftop-ocean-villa.jpg",
+   "zone": "uluwatu"
   },
   {
    "id": "sauna-gym-villa",
@@ -230,7 +763,248 @@
      "note": "Not listed"
     }
    ],
-   "map": "img/map-sauna-gym-villa.jpg"
+   "map": "img/map-sauna-gym-villa.jpg",
+   "zone": "uluwatu"
+  },
+  {
+   "id": "villa-suri",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Batu Collection (direct)",
+   "url": "https://batucollection.com/villas/suri",
+   "title": "Villa Suri – 3BR Riverside Pool Villa, Batu Belig",
+   "location": "Batu Belig, in a quiet lane north of Jl. Batu Belig (Gg. Tukad Surenadi) by the river. About 850 m / 12 min walk or 4 min drive to Batu Belig Beach. Minutes to Mari, Potato Head and Finns",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 ensuites",
+    "3 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Double-height open living with sunken lounge",
+    "Private pool and upstairs balcony over the greenery",
+    "Daily housekeeping, on-site parking"
+   ],
+   "priceTotal": 1600,
+   "priceNight": 533.33,
+   "cancel": "Booked by request direct with the villa manager. Ask about cancellation and deposit",
+   "rating": "Listed as a Guest Favourite (no review count on their own site)",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). Priced in USD: $325 + $400 + $400 = US$1,125 for 3 nights, roughly A$1,600 depending on the exchange rate. Direct booking, so no Airbnb/Booking.com protection.",
+   "images": [
+    "img/villa-suri-1.jpg",
+    "img/villa-suri-2.jpg",
+    "img/villa-suri-3.jpg",
+    "img/villa-suri-4.jpg",
+    "img/villa-suri-5.jpg",
+    "img/villa-suri-6.jpg",
+    "img/villa-suri-7.jpg",
+    "img/villa-suri-8.jpg",
+    "img/villa-suri-9.jpg",
+    "img/villa-suri-10.jpg",
+    "img/villa-suri-11.jpg",
+    "img/villa-suri-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "other",
+   "lat": -8.6705,
+   "lng": 115.1505,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "Batu Collection (direct)",
+     "total": 1600,
+     "note": "US$1,125 quoted 28 Nov (~A$1,600). Couldn't re-confirm today, ask the manager",
+     "best": true
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 2.6,
+     "min": 5
+    },
+    "bingin": {
+     "km": 32.4,
+     "min": 38
+    },
+    "airport": {
+     "km": 17.0,
+     "min": 23
+    }
+   },
+   "map": "img/map-villa-suri.jpg"
+  },
+  {
+   "id": "break-nem",
+   "area": "aha",
+   "kind": "stay",
+   "source": "The Break (direct)",
+   "url": "https://thebreakboutiquevillas.lodgify.com/en/the-break-villa-nem-3br-pool-with-ice-bath-sauna-access",
+   "title": "The Break Villa Nem – 3BR Pool Villa with Sauna & Ice Bath",
+   "location": "Batu Belig, in a boutique complex of 8 villas about 300 m from the beach, near Canggu's beach clubs",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 ensuites",
+    "3 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Private pool and double-height living",
+    "Shared sauna, ice bath and steam room",
+    "300 m to the beach"
+   ],
+   "priceTotal": 2126,
+   "priceNight": 708.67,
+   "cancel": "Non-refundable. 100% paid at booking",
+   "rating": "No reviews yet on their own site",
+   "notes": "Available 23–26 Dec (rechecked 2 Dec). $2,126 total for 3 guests (site set to AUD), Christmas rate. No security deposit. Booked direct through Lodgify, not Airbnb.",
+   "images": [
+    "img/break-nem-1.jpg",
+    "img/break-nem-2.jpg",
+    "img/break-nem-3.jpg",
+    "img/break-nem-4.jpg",
+    "img/break-nem-5.jpg",
+    "img/break-nem-6.jpg",
+    "img/break-nem-7.jpg",
+    "img/break-nem-8.jpg",
+    "img/break-nem-9.jpg",
+    "img/break-nem-10.jpg",
+    "img/break-nem-11.jpg",
+    "img/break-nem-12.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "other",
+   "lat": -8.6745,
+   "lng": 115.1475,
+   "mapApprox": true,
+   "priceSources": [
+    {
+     "site": "The Break (direct)",
+     "total": 2126,
+     "note": "Rechecked 2 Dec (was $2,210). Non-refundable, paid in full at booking",
+     "best": true
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 2.4,
+     "min": 5
+    },
+    "bingin": {
+     "km": 32.0,
+     "min": 37
+    },
+    "airport": {
+     "km": 16.5,
+     "min": 22
+    }
+   },
+   "map": "img/map-break-nem.jpg"
+  },
+  {
+   "id": "villa-sayuri",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Direct with host (Alfred in Bali)",
+   "url": "https://www.booking.com/hotel/id/villa-sayuri-by-alfred-in-bali.en-gb.html",
+   "title": "Villa Sayuri by Alfred in Bali – 3BR Pool Villa, Kerobokan",
+   "location": "Kerobokan (Gg. Ambon, Jl. Tegal Cupek), between Seminyak and Canggu",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "2 extra-large + 1 large double bed",
+    "3 bathrooms",
+    "300 m²"
+   ],
+   "highlights": [
+    "Private pool, sun terrace and garden",
+    "Daily housekeeping, free parking",
+    "Managed by Alfred in Bali (9.4 across 128 villas)"
+   ],
+   "priceTotal": 2200,
+   "priceNight": 733.33,
+   "cancel": "Booking direct with the host. Confirm cancellation and payment terms with them",
+   "rating": "10/10 from 4 external reviews (no Booking.com reviews yet)",
+   "notes": "Host confirmed directly that it's available 23–26 Dec for roughly A$2,200 total (about $733 each). Booking.com shows it as unavailable for these dates, so it has to be booked through the host. Link is the Booking.com page for photos and details only.",
+   "images": [
+    "img/villa-sayuri-1.jpg",
+    "img/villa-sayuri-2.jpg",
+    "img/villa-sayuri-3.jpg",
+    "img/villa-sayuri-4.jpg",
+    "img/villa-sayuri-5.jpg",
+    "img/villa-sayuri-6.jpg",
+    "img/villa-sayuri-7.jpg",
+    "img/villa-sayuri-8.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "zone": "other",
+   "lat": -8.652629649822,
+   "lng": 115.159411161937,
+   "mapApprox": false,
+   "priceSources": [
+    {
+     "site": "Direct with host",
+     "total": 2200,
+     "note": "Host quote ~A$2,200 (28 Nov). Not bookable on Booking.com for these dates",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not available these dates",
+     "best": false
+    }
+   ],
+   "travel": {
+    "finns": {
+     "km": 5.8,
+     "min": 10
+    },
+    "bingin": {
+     "km": 30.6,
+     "min": 35
+    },
+    "airport": {
+     "km": 15.1,
+     "min": 20
+    }
+   },
+   "map": "img/map-villa-sayuri.jpg"
+  },
+  {
+   "id": "openhouse-cafe",
+   "area": "aha",
+   "kind": "do",
+   "source": "Google Maps",
+   "url": "https://maps.app.goo.gl/oBxXasF99mbpkTFD6",
+   "title": "Openhouse Cafe – Pererenan",
+   "location": "Jl. Tukad Pingai, Pererenan (just past Canggu)",
+   "facts": [
+    "Café",
+    "4.7★ from 1,627 Google reviews",
+    "Open till 11pm"
+   ],
+   "highlights": [
+    "Build-your-own healthy plates with macros listed",
+    "Big portions, chill vibe, good music",
+    "Also runs DJ / community nights"
+   ],
+   "notes": "Reviewers rave about the food and staff. Bookable via WhatsApp (+62 853-3800-7745) or openhousecafebali.com.",
+   "images": [
+    "img/openhouse-cafe-1.jpg",
+    "img/openhouse-cafe-2.jpg",
+    "img/openhouse-cafe-3.jpg"
+   ],
+   "addedBy": "Harry",
+   "checked": "28 Nov",
+   "zone": "canggu"
   }
  ],
  "votes": []
