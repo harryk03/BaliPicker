@@ -158,7 +158,7 @@ a.btn{flex:0 0 auto;text-decoration:none;display:inline-block;white-space:nowrap
   <div class="budget" id="budget"></div>
 
   <div class="tabs" role="tablist" id="area-tabs"></div>
-  <div class="subtabs" id="kind-tabs"></div>
+  <div class="subtabs" id="kind-tabs" hidden></div>
 
   <div id="main"><p class="loading">Loading options…</p></div>
 
@@ -167,7 +167,7 @@ a.btn{flex:0 0 auto;text-decoration:none;display:inline-block;white-space:nowrap
     <input id="add-url" type="url" inputmode="url" placeholder="Paste a link (Airbnb, Booking.com, Google Maps, TikTok…)" aria-label="Link">
     <div class="row">
       <select id="add-area" aria-label="Area"><option value="aha">23–26 Dec</option></select>
-      <select id="add-kind" aria-label="Type"><option value="stay">Stay</option><option value="do">Thing to do</option></select>
+      <select id="add-kind" aria-label="Type" hidden><option value="stay">Stay</option></select>
     </div>
     <textarea id="add-note" rows="2" placeholder="Note (optional): why you like it" aria-label="Note"></textarea>
     <div class="dock-row"><button class="btn" type="submit">Send idea on WhatsApp</button></div>
@@ -189,12 +189,12 @@ a.btn{flex:0 0 auto;text-decoration:none;display:inline-block;white-space:nowrap
 
 <script>
 const AREAS=[{id:"aha",name:"23–26 Dec"}];
-const KINDS=[{id:"stay",name:"Stays"},{id:"do",name:"Things to do"}];
+const KINDS=[{id:"stay",name:"Stays"}];
 const POINTS=[3,2,1];
 
 let ideas=[], votes=[], config={};
 const store={get(k){try{return JSON.parse(localStorage.getItem("bali-aha:"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("bali-aha:"+k,JSON.stringify(v))}catch(e){}}};
-let view={area:store.get("area")||null, kind:store.get("kind")||"stay", mode:"cards", zone:store.get("zone")||"all"};
+let view={area:store.get("area")||null, kind:"stay", mode:"cards", zone:store.get("zone")||"all"};
 const ZONES=[{id:"all",name:"All"},{id:"canggu",name:"Canggu"},{id:"uluwatu",name:"Uluwatu"},{id:"other",name:"Other areas"}];
 let me=Object.assign({name:"",ranks:{},no:[]}, store.get("me")||{});
 if(!Array.isArray(me.no)) me.no=[];
