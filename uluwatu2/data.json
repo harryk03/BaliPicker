@@ -56,7 +56,9 @@
     "img/wesley-modern-villa-13.jpg"
    ],
    "map": "img/map-wesley-modern-villa.jpg",
-   "mapApprox": true
+   "mapApprox": true,
+   "lat": -8.8198,
+   "lng": 115.1126
   },
   {
    "id": "villa-ulus",
@@ -103,7 +105,9 @@
     "img/villa-ulus-13.jpg"
    ],
    "map": "img/map-villa-ulus.jpg",
-   "mapApprox": true
+   "mapApprox": true,
+   "lat": -8.81751,
+   "lng": 115.10553
   },
   {
    "id": "casa-rioja",
@@ -150,7 +154,9 @@
     "img/casa-rioja-13.jpg"
    ],
    "map": "img/map-casa-rioja.jpg",
-   "mapApprox": true
+   "mapApprox": true,
+   "lat": -8.816,
+   "lng": 115.1264
   },
   {
    "area": "uluwatu",
@@ -195,7 +201,9 @@
    "checked": "2 Dec",
    "cancel": "Non-refundable (flexible to reschedule if plans change)",
    "map": "img/map-modjo-bingin.jpg",
-   "mapApprox": false
+   "mapApprox": false,
+   "lat": -8.809070558464,
+   "lng": 115.114619551521
   },
   {
    "id": "villa-kayura",
@@ -240,7 +248,57 @@
     "img/villa-kayura-12.jpg"
    ],
    "map": "img/map-villa-kayura.jpg",
-   "mapApprox": false
+   "mapApprox": false,
+   "lat": -8.8070875,
+   "lng": 115.1197969
+  },
+  {
+   "id": "glass-floor-villa",
+   "area": "uluwatu",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1638241208763475642",
+   "title": "Brand New 4BR Villa – Walk on Water Glass Floor",
+   "location": "South-east Uluwatu, inland towards Savaya. Listing says about 5 minutes to Bingin Beach and Savaya (by car or scooter)",
+   "dates": "26 – 30 Dec",
+   "nights": 4,
+   "facts": [
+    "4 bedrooms",
+    "4 beds",
+    "4.5 bathrooms",
+    "Sleeps 8"
+   ],
+   "highlights": [
+    "3 decorative pools cascading into the main pool",
+    "Glass floor over water under one bedroom",
+    "Sunken lounge",
+    "Private chef, driver, floating breakfast on request"
+   ],
+   "priceTotal": 3833.2,
+   "priceNight": 958.3,
+   "checked": "2 Dec",
+   "cancel": "Check on Airbnb before booking (policy not shown on the listing page)",
+   "rating": "5.0★ from 7 reviews · Host: Paramitha, Superhost (4 years hosting)",
+   "addedBy": "Harry",
+   "notes": "Available 26–30 Dec (checked 2 Dec). $3,833.20 total for 5 guests, taxes and fees included. Brand new. The map pin is further south-east than the other villas, so check the drive time to Bingin.",
+   "lat": -8.8318,
+   "lng": 115.1284,
+   "mapApprox": true,
+   "images": [
+    "img/glass-floor-villa-1.jpg",
+    "img/glass-floor-villa-2.jpg",
+    "img/glass-floor-villa-3.jpg",
+    "img/glass-floor-villa-4.jpg",
+    "img/glass-floor-villa-5.jpg",
+    "img/glass-floor-villa-6.jpg",
+    "img/glass-floor-villa-7.jpg",
+    "img/glass-floor-villa-8.jpg",
+    "img/glass-floor-villa-9.jpg",
+    "img/glass-floor-villa-10.jpg",
+    "img/glass-floor-villa-11.jpg",
+    "img/glass-floor-villa-12.jpg"
+   ],
+   "map": "img/map-glass-floor-villa.jpg"
   },
   {
    "id": "dolce-young",
@@ -285,7 +343,9 @@
     "img/dolce-young-12.jpg"
    ],
    "map": "img/map-dolce-young.jpg",
-   "mapApprox": false
+   "mapApprox": false,
+   "lat": -8.8122765,
+   "lng": 115.1206847
   }
  ],
  "votes": []
