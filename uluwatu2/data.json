@@ -12,6 +12,51 @@
  },
  "ideas": [
   {
+   "id": "wesley-modern-villa",
+   "area": "uluwatu",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1651901096315889890",
+   "title": "Stylish Modern Villa – Near Bingin and Padang Beach",
+   "location": "Central Uluwatu on a quiet private road. 3–4 min scooter to the main road, then 2 min to Bingin and 2 more to Padang Padang. Uluwatu and Nyang Nyang beaches 10–15 min by scooter",
+   "dates": "26 – 30 Dec",
+   "nights": 4,
+   "facts": [
+    "4 bedrooms",
+    "4 king beds",
+    "4 ensuite bathrooms",
+    "Sleeps 8"
+   ],
+   "highlights": [
+    "Brand-new villa with private plunge pool",
+    "Sunken lounge and open-plan kitchen",
+    "King bed and ensuite in every room",
+    "Quiet private road, off the main strip"
+   ],
+   "priceTotal": 1141.56,
+   "priceNight": 285.39,
+   "checked": "2 Dec",
+   "cancel": "Check on Airbnb before booking (policy not shown on the listing page)",
+   "rating": "4.96★ from 23 reviews, Guest favourite · Host: Wesley, Superhost (11 months hosting)",
+   "addedBy": "Harry",
+   "notes": "Available 26–30 Dec (checked 2 Dec). $1,141.56 total for 5 guests, discounted from $1,685.17, taxes and fees included. Cheapest option on this page. Guests praise the host and staff for being quick to help.",
+   "images": [
+    "img/wesley-modern-villa-1.jpg",
+    "img/wesley-modern-villa-2.jpg",
+    "img/wesley-modern-villa-3.jpg",
+    "img/wesley-modern-villa-4.jpg",
+    "img/wesley-modern-villa-5.jpg",
+    "img/wesley-modern-villa-6.jpg",
+    "img/wesley-modern-villa-7.jpg",
+    "img/wesley-modern-villa-8.jpg",
+    "img/wesley-modern-villa-9.jpg",
+    "img/wesley-modern-villa-10.jpg",
+    "img/wesley-modern-villa-11.jpg",
+    "img/wesley-modern-villa-12.jpg",
+    "img/wesley-modern-villa-13.jpg"
+   ]
+  },
+  {
    "id": "villa-ulus",
    "area": "uluwatu",
    "kind": "stay",
@@ -54,49 +99,6 @@
     "img/villa-ulus-11.jpg",
     "img/villa-ulus-12.jpg",
     "img/villa-ulus-13.jpg"
-   ]
-  },
-  {
-   "area": "uluwatu",
-   "kind": "stay",
-   "source": "Booking.com",
-   "dates": "26 – 30 Dec",
-   "nights": 4,
-   "checked": "2 Dec",
-   "addedBy": "Robert",
-   "id": "villa-mata",
-   "title": "Villa Mata Uluwatu",
-   "url": "https://www.booking.com/hotel/id/villa-mata-uluwatu.en-gb.html",
-   "location": "Uluwatu, near Uluwatu Temple",
-   "facts": [
-    "3 bedrooms + sofa bed",
-    "3 bathrooms",
-    "Sleeps 5",
-    "300 m²"
-   ],
-   "highlights": [
-    "Private pool",
-    "Garden terrace",
-    "Free parking and Wi-Fi"
-   ],
-   "priceTotal": 2253,
-   "priceNight": 563.25,
-   "cancel": "Non-refundable at $2,253. Fully refundable rate is $2,546 (free cancellation before 22 Dec)",
-   "rating": "8.4 on Booking.com from 6 reviews",
-   "notes": "Robert's pick. Available 26–30 Dec (rechecked 2 Dec). $2,253 non-refundable or $2,546 fully refundable until 22 Dec, for 5 adults, taxes included. 3 bedrooms plus a sofa bed.",
-   "images": [
-    "img/villa-mata-1.jpg",
-    "img/villa-mata-2.jpg",
-    "img/villa-mata-3.jpg",
-    "img/villa-mata-4.jpg",
-    "img/villa-mata-5.jpg",
-    "img/villa-mata-6.jpg",
-    "img/villa-mata-7.jpg",
-    "img/villa-mata-8.jpg",
-    "img/villa-mata-9.jpg",
-    "img/villa-mata-10.jpg",
-    "img/villa-mata-11.jpg",
-    "img/villa-mata-12.jpg"
    ]
   },
   {
