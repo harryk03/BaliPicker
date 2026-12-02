@@ -58,9 +58,16 @@ header h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line
 .card h2{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:21px;line-height:1.2;margin:0}
 .src{font-size:12px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--terra-soft);color:var(--terra);white-space:nowrap}
 .loc{color:var(--muted);margin:3px 0 10px;font-size:14px}
-.minimap{display:block;width:72%;max-width:300px;margin:0 auto 12px;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.1);text-decoration:none}
-.minimap img{display:block;width:100%;height:auto;aspect-ratio:1000/935}
-.minimap span{display:block;font-size:12px;color:var(--muted);padding:5px 10px;background:rgba(0,0,0,.03)}
+.locrow{display:flex;gap:12px;align-items:center;margin:0 0 4px}
+.minimap{flex:0 0 52%;display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.1)}
+.minimap img{display:block;width:100%;height:auto;aspect-ratio:1000/882}
+.travel{flex:1;display:flex;flex-direction:column;justify-content:center;gap:6px;font-size:13px}
+.travel .th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+.trow{display:grid;grid-template-columns:1fr auto;column-gap:6px;padding:6px 8px;border-radius:10px;background:rgba(0,0,0,.04)}
+.trow span{grid-column:1/-1;font-weight:600}
+.trow b{font-size:15px}
+.trow small{color:var(--muted);align-self:end}
+.mapnote{font-size:11.5px;color:var(--muted);margin:0 0 12px}
 .facts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .fact{font-size:13px;padding:4px 9px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
 .price{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 10px}
@@ -257,7 +264,7 @@ function card(i,leader){
       <div class="title-row"><h2>${esc(i.title)}</h2>${i.source?`<span class="src">${esc(i.source)}</span>`:""}</div>
       ${i.unavailable?`<span class="bud over">⚠ ${esc(i.unavailable)}</span>`:""}
       <div class="loc">${esc(i.location||"")}${i.dates?` · ${esc(i.dates)}`:""}</div>
-      ${safeImg(i.map)?`<a class="minimap" href="${safeImg(i.map)}" target="_blank" rel="noopener"><img src="${safeImg(i.map)}" alt="Map of where ${esc(i.title)} is in Uluwatu" loading="lazy"><span>${i.mapApprox?"Approx. location (Airbnb hides the exact spot until booking)":"Location from Booking.com"} · grey = other options · tap to enlarge</span></a>`:""}
+      ${safeImg(i.map)?`<div class="locrow"><a class="minimap" href="${safeImg(i.map)}" target="_blank" rel="noopener"><img src="${safeImg(i.map)}" alt="Map of where ${esc(i.title)} is in Uluwatu" loading="lazy"></a>${i.travel?`<div class="travel"><div class="th">🛵 Scooter to</div>${[["gym","Dash Gym"],["bingin","Bingin Beach"],["cashew","Cashew Tree"]].filter(([k])=>i.travel[k]).map(([k,n])=>`<div class="trow"><span>${n}</span><b>~${esc(i.travel[k].min)} min</b><small>${esc(i.travel[k].km)} km</small></div>`).join("")}</div>`:""}</div><div class="mapnote">🔴 this villa${i.mapApprox?" (approx., Airbnb hides the exact spot)":""} · ⚪ other options · tap map to enlarge · times are road estimates without traffic</div>`:""}
       ${facts?`<div class="facts">${facts}</div>`:""}
       ${priceBlock(i)}${budgetBadge(i)}
       <div class="notes">${hl}${i.notes?`<p style="margin:6px 0">${esc(i.notes)}</p>`:""}</div>

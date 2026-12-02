@@ -58,7 +58,21 @@
    "map": "img/map-wesley-modern-villa.jpg",
    "mapApprox": true,
    "lat": -8.8198,
-   "lng": 115.1126
+   "lng": 115.1126,
+   "travel": {
+    "gym": {
+     "km": 5.4,
+     "min": 11
+    },
+    "bingin": {
+     "km": 3.0,
+     "min": 8
+    },
+    "cashew": {
+     "km": 2.8,
+     "min": 6
+    }
+   }
   },
   {
    "id": "villa-ulus",
@@ -107,7 +121,21 @@
    "map": "img/map-villa-ulus.jpg",
    "mapApprox": true,
    "lat": -8.81751,
-   "lng": 115.10553
+   "lng": 115.10553,
+   "travel": {
+    "gym": {
+     "km": 5.7,
+     "min": 11
+    },
+    "bingin": {
+     "km": 3.3,
+     "min": 8
+    },
+    "cashew": {
+     "km": 3.1,
+     "min": 6
+    }
+   }
   },
   {
    "id": "casa-rioja",
@@ -156,7 +184,21 @@
    "map": "img/map-casa-rioja.jpg",
    "mapApprox": true,
    "lat": -8.816,
-   "lng": 115.1264
+   "lng": 115.1264,
+   "travel": {
+    "gym": {
+     "km": 1.3,
+     "min": 4
+    },
+    "bingin": {
+     "km": 2.7,
+     "min": 8
+    },
+    "cashew": {
+     "km": 2.6,
+     "min": 6
+    }
+   }
   },
   {
    "area": "uluwatu",
@@ -203,7 +245,21 @@
    "map": "img/map-modjo-bingin.jpg",
    "mapApprox": false,
    "lat": -8.809070558464,
-   "lng": 115.114619551521
+   "lng": 115.114619551521,
+   "travel": {
+    "gym": {
+     "km": 3.5,
+     "min": 9
+    },
+    "bingin": {
+     "km": 0.7,
+     "min": 4
+    },
+    "cashew": {
+     "km": 0.5,
+     "min": 2
+    }
+   }
   },
   {
    "id": "villa-kayura",
@@ -250,7 +306,21 @@
    "map": "img/map-villa-kayura.jpg",
    "mapApprox": false,
    "lat": -8.8070875,
-   "lng": 115.1197969
+   "lng": 115.1197969,
+   "travel": {
+    "gym": {
+     "km": 3.1,
+     "min": 7
+    },
+    "bingin": {
+     "km": 1.7,
+     "min": 6
+    },
+    "cashew": {
+     "km": 1.3,
+     "min": 4
+    }
+   }
   },
   {
    "id": "glass-floor-villa",
@@ -298,7 +368,21 @@
     "img/glass-floor-villa-11.jpg",
     "img/glass-floor-villa-12.jpg"
    ],
-   "map": "img/map-glass-floor-villa.jpg"
+   "map": "img/map-glass-floor-villa.jpg",
+   "travel": {
+    "gym": {
+     "km": 4.4,
+     "min": 7
+    },
+    "bingin": {
+     "km": 4.9,
+     "min": 9
+    },
+    "cashew": {
+     "km": 4.7,
+     "min": 7
+    }
+   }
   },
   {
    "id": "dolce-young",
@@ -345,7 +429,21 @@
    "map": "img/map-dolce-young.jpg",
    "mapApprox": false,
    "lat": -8.8122765,
-   "lng": 115.1206847
+   "lng": 115.1206847,
+   "travel": {
+    "gym": {
+     "km": 2.3,
+     "min": 6
+    },
+    "bingin": {
+     "km": 1.7,
+     "min": 6
+    },
+    "cashew": {
+     "km": 1.6,
+     "min": 4
+    }
+   }
   }
  ],
  "votes": []
