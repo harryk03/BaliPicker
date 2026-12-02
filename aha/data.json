@@ -1,0 +1,237 @@
+{
+ "updated": "2 Dec 2026",
+ "config": {
+  "people": 3,
+  "budgetNight": null,
+  "areas": {
+   "aha": {
+    "dates": "23 – 26 Dec",
+    "nights": 3
+   }
+  }
+ },
+ "ideas": [
+  {
+   "id": "canggu-15m-pool-villa",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1529383735572274944",
+   "title": "3BR Luxurious Villa with 15 m Pool, BBQ & Jacuzzi",
+   "location": "Canggu (Kuta Utara), about 5 min walk to Taman Segara Madu, near cafés, gyms and padel courts, 5 min from the beach",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "2 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "15 m pool and BBQ area",
+    "Jacuzzi",
+    "Walk to Canggu cafés and restaurants"
+   ],
+   "priceTotal": 1189.32,
+   "priceNight": 396.44,
+   "cancel": "Check on Airbnb before booking",
+   "rating": "4.9★ from 31 reviews, Guest favourite · Host: Zoe Bali Villas, Superhost (2 years hosting)",
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "notes": "Available 23–26 Dec (checked 2 Dec). $1,189.32 total for 3 guests, taxes and fees included. Only 2 bathrooms for 3 bedrooms.",
+   "images": [
+    "img/canggu-15m-pool-villa-1.jpg",
+    "img/canggu-15m-pool-villa-2.jpg",
+    "img/canggu-15m-pool-villa-3.jpg",
+    "img/canggu-15m-pool-villa-4.jpg",
+    "img/canggu-15m-pool-villa-5.jpg",
+    "img/canggu-15m-pool-villa-6.jpg",
+    "img/canggu-15m-pool-villa-7.jpg",
+    "img/canggu-15m-pool-villa-8.jpg",
+    "img/canggu-15m-pool-villa-9.jpg",
+    "img/canggu-15m-pool-villa-10.jpg",
+    "img/canggu-15m-pool-villa-11.jpg",
+    "img/canggu-15m-pool-villa-12.jpg"
+   ],
+   "lat": -8.64278,
+   "lng": 115.14124,
+   "mapApprox": true,
+   "travel": {
+    "finns": {
+     "km": 5.8,
+     "min": 9
+    },
+    "bingin": {
+     "km": 34.8,
+     "min": 39
+    },
+    "airport": {
+     "km": 19.4,
+     "min": 24
+    }
+   },
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 1189.32,
+     "note": "Checked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed"
+    }
+   ],
+   "map": "img/map-canggu-15m-pool-villa.jpg"
+  },
+  {
+   "id": "rooftop-ocean-villa",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1699761412729280614",
+   "title": "3BR Rooftop + Pool + Ocean Views, Uluwatu",
+   "location": "Uluwatu, quiet backstreets near Blue Point / Suluban (Single Fin) – short walk to the beach, 10 min drive to the other beaches and cafés",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "3.5 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Rooftop with ocean views",
+    "Private pool",
+    "On-site concierge 9am–6pm (drivers, scooters, bookings)"
+   ],
+   "priceTotal": 1458.61,
+   "priceNight": 486.2,
+   "cancel": "Check on Airbnb before booking",
+   "rating": "5.0★ from 17 reviews, Guest favourite · Host: NueState, Superhost (6 months hosting)",
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "notes": "Available 23–26 Dec (checked 2 Dec). $1,458.61 total for 3 guests, taxes and fees included, discounted from $1,970.77.",
+   "images": [
+    "img/rooftop-ocean-villa-1.jpg",
+    "img/rooftop-ocean-villa-2.jpg",
+    "img/rooftop-ocean-villa-3.jpg",
+    "img/rooftop-ocean-villa-4.jpg",
+    "img/rooftop-ocean-villa-5.jpg",
+    "img/rooftop-ocean-villa-6.jpg",
+    "img/rooftop-ocean-villa-7.jpg",
+    "img/rooftop-ocean-villa-8.jpg",
+    "img/rooftop-ocean-villa-9.jpg",
+    "img/rooftop-ocean-villa-10.jpg",
+    "img/rooftop-ocean-villa-11.jpg",
+    "img/rooftop-ocean-villa-12.jpg"
+   ],
+   "lat": -8.8222,
+   "lng": 115.1062,
+   "mapApprox": true,
+   "travel": {
+    "finns": {
+     "km": 30.6,
+     "min": 36
+    },
+    "bingin": {
+     "km": 3.3,
+     "min": 9
+    },
+    "airport": {
+     "km": 19.0,
+     "min": 28
+    }
+   },
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 1458.61,
+     "note": "Checked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed"
+    }
+   ],
+   "map": "img/map-rooftop-ocean-villa.jpg"
+  },
+  {
+   "id": "sauna-gym-villa",
+   "area": "aha",
+   "kind": "stay",
+   "source": "Airbnb",
+   "url": "https://www.airbnb.com.au/rooms/1245283130034869938",
+   "title": "Luxury 3BD Villa with Gym, Pool & Sauna, Bukit Uluwatu",
+   "location": "Uluwatu (Pecatu, inland behind Bingin). About a 30 min walk to Bingin Beach, short walk to the main road",
+   "dates": "23 – 26 Dec",
+   "nights": 3,
+   "facts": [
+    "3 bedrooms",
+    "3 beds",
+    "4 bathrooms",
+    "Sleeps 6"
+   ],
+   "highlights": [
+    "Private gym and sauna",
+    "Pool with hilltop sunset views",
+    "Manager can arrange scooters, drivers and massages"
+   ],
+   "priceTotal": 1535.1,
+   "priceNight": 511.7,
+   "cancel": "Check on Airbnb before booking",
+   "rating": "4.72★ from 78 reviews · Host: Made, Superhost (9 years hosting)",
+   "addedBy": "Harry",
+   "checked": "2 Dec",
+   "notes": "Available 23–26 Dec (checked 2 Dec). $1,535.10 total for 3 guests, taxes and fees included, discounted from $2,067.32. Listing warns of daytime construction noise next door (rates reduced for it, no refunds for noise) and occasional power cuts.",
+   "images": [
+    "img/sauna-gym-villa-1.jpg",
+    "img/sauna-gym-villa-2.jpg",
+    "img/sauna-gym-villa-3.jpg",
+    "img/sauna-gym-villa-4.jpg",
+    "img/sauna-gym-villa-5.jpg",
+    "img/sauna-gym-villa-6.jpg",
+    "img/sauna-gym-villa-7.jpg",
+    "img/sauna-gym-villa-8.jpg",
+    "img/sauna-gym-villa-9.jpg",
+    "img/sauna-gym-villa-10.jpg",
+    "img/sauna-gym-villa-11.jpg"
+   ],
+   "lat": -8.8208,
+   "lng": 115.1228,
+   "mapApprox": true,
+   "travel": {
+    "finns": {
+     "km": 28.5,
+     "min": 32
+    },
+    "bingin": {
+     "km": 3.5,
+     "min": 7
+    },
+    "airport": {
+     "km": 16.9,
+     "min": 24
+    }
+   },
+   "priceSources": [
+    {
+     "site": "Airbnb",
+     "total": 1535.1,
+     "note": "Checked 2 Dec",
+     "best": true
+    },
+    {
+     "site": "Booking.com",
+     "total": null,
+     "note": "Not listed"
+    }
+   ],
+   "map": "img/map-sauna-gym-villa.jpg"
+  }
+ ],
+ "votes": []
+}
