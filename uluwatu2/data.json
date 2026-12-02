@@ -201,6 +201,68 @@
    }
   },
   {
+   "id": "glass-floor-villa",
+   "area": "uluwatu",
+   "kind": "stay",
+   "source": "Direct booking",
+   "url": "https://www.airbnb.com.au/rooms/1638241208763475642",
+   "title": "Villa Aqua Vista – Brand New 4BR with Walk-on-Water Glass Floor",
+   "location": "South-east Uluwatu, inland towards Savaya. Listing says about 5 minutes to Bingin Beach and Savaya (by car or scooter)",
+   "dates": "26 – 30 Dec",
+   "nights": 4,
+   "facts": [
+    "4 bedrooms",
+    "4 beds",
+    "4.5 bathrooms",
+    "Sleeps 8"
+   ],
+   "highlights": [
+    "3 decorative pools cascading into the main pool",
+    "Glass floor over water under one bedroom",
+    "Sunken lounge",
+    "Private chef, driver, floating breakfast on request"
+   ],
+   "priceTotal": 3378.59,
+   "priceNight": 844.65,
+   "checked": "2 Dec",
+   "cancel": "Direct booking: confirm cancellation terms, payment method and that taxes and service charges are included before paying",
+   "rating": "5.0★ from 7 reviews · Host: Paramitha, Superhost (4 years hosting)",
+   "addedBy": "Harry",
+   "notes": "💬 Direct booking price negotiated by Harry: USD 2,240 for 26–30 Dec, the owner's lowest rate. That's about A$3,379 (at US$1 = A$1.5083), saving about A$455 in total (A$91 each) compared with the Airbnb price of A$3,833. Brand new, 3 decorative pools cascading into the main pool, one bedroom over a glass floor. The map pin is further south-east than the other villas, so check the drive time to Bingin.",
+   "lat": -8.8318,
+   "lng": 115.1284,
+   "mapApprox": true,
+   "images": [
+    "img/glass-floor-villa-1.jpg",
+    "img/glass-floor-villa-2.jpg",
+    "img/glass-floor-villa-3.jpg",
+    "img/glass-floor-villa-4.jpg",
+    "img/glass-floor-villa-5.jpg",
+    "img/glass-floor-villa-6.jpg",
+    "img/glass-floor-villa-7.jpg",
+    "img/glass-floor-villa-8.jpg",
+    "img/glass-floor-villa-9.jpg",
+    "img/glass-floor-villa-10.jpg",
+    "img/glass-floor-villa-11.jpg",
+    "img/glass-floor-villa-12.jpg"
+   ],
+   "map": "img/map-glass-floor-villa.jpg",
+   "travel": {
+    "gym": {
+     "km": 4.4,
+     "min": 7
+    },
+    "bingin": {
+     "km": 4.9,
+     "min": 9
+    },
+    "cashew": {
+     "km": 4.7,
+     "min": 7
+    }
+   }
+  },
+  {
    "id": "villa-kayura",
    "area": "uluwatu",
    "kind": "stay",
@@ -258,68 +320,6 @@
     "cashew": {
      "km": 1.3,
      "min": 4
-    }
-   }
-  },
-  {
-   "id": "glass-floor-villa",
-   "area": "uluwatu",
-   "kind": "stay",
-   "source": "Airbnb",
-   "url": "https://www.airbnb.com.au/rooms/1638241208763475642",
-   "title": "Brand New 4BR Villa – Walk on Water Glass Floor",
-   "location": "South-east Uluwatu, inland towards Savaya. Listing says about 5 minutes to Bingin Beach and Savaya (by car or scooter)",
-   "dates": "26 – 30 Dec",
-   "nights": 4,
-   "facts": [
-    "4 bedrooms",
-    "4 beds",
-    "4.5 bathrooms",
-    "Sleeps 8"
-   ],
-   "highlights": [
-    "3 decorative pools cascading into the main pool",
-    "Glass floor over water under one bedroom",
-    "Sunken lounge",
-    "Private chef, driver, floating breakfast on request"
-   ],
-   "priceTotal": 3833.2,
-   "priceNight": 958.3,
-   "checked": "2 Dec",
-   "cancel": "Check on Airbnb before booking (policy not shown on the listing page)",
-   "rating": "5.0★ from 7 reviews · Host: Paramitha, Superhost (4 years hosting)",
-   "addedBy": "Harry",
-   "notes": "💬 Harry is negotiating a reduced price directly with the host, so the final price may come in under the Airbnb price shown. Available 26–30 Dec (checked 2 Dec). $3,833.20 total for 5 guests, taxes and fees included. Brand new. The map pin is further south-east than the other villas, so check the drive time to Bingin.",
-   "lat": -8.8318,
-   "lng": 115.1284,
-   "mapApprox": true,
-   "images": [
-    "img/glass-floor-villa-1.jpg",
-    "img/glass-floor-villa-2.jpg",
-    "img/glass-floor-villa-3.jpg",
-    "img/glass-floor-villa-4.jpg",
-    "img/glass-floor-villa-5.jpg",
-    "img/glass-floor-villa-6.jpg",
-    "img/glass-floor-villa-7.jpg",
-    "img/glass-floor-villa-8.jpg",
-    "img/glass-floor-villa-9.jpg",
-    "img/glass-floor-villa-10.jpg",
-    "img/glass-floor-villa-11.jpg",
-    "img/glass-floor-villa-12.jpg"
-   ],
-   "map": "img/map-glass-floor-villa.jpg",
-   "travel": {
-    "gym": {
-     "km": 4.4,
-     "min": 7
-    },
-    "bingin": {
-     "km": 4.9,
-     "min": 9
-    },
-    "cashew": {
-     "km": 4.7,
-     "min": 7
     }
    }
   },
