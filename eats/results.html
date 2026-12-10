@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bali Eats · Results</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5efe3;--card:#fffdf8;--ink:#1e2722;--muted:#6c6f66;--line:#e4d9c6;--green:#2e5b48;--green-soft:#e2ece4;--terra:#c4613a;--terra-soft:#f6e3d8;--gold:#b88a1c;--gold-soft:#f5ebcc}
+@media (prefers-color-scheme:dark){:root{--bg:#151a17;--card:#1e2420;--ink:#ece6da;--muted:#9a9d94;--line:#2f3731;--green:#7fb89b;--green-soft:#22332a;--terra:#e48a63;--terra-soft:#3a2820;--gold:#e0b84a;--gold-soft:#3a3220}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
+a{color:var(--green)}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 60px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;margin:4px 0 6px}
+h2{font-family:Fraunces,Georgia,serif;font-size:20px;margin:22px 0 8px;display:flex;align-items:center;gap:8px}
+h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);font-weight:500}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);font-weight:600}
+.sub{color:var(--muted);margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.who{display:flex;flex-wrap:wrap;gap:8px}
+.who span{padding:6px 11px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:14px;font-weight:600}
+.who span.done{background:var(--green-soft);border-color:var(--green);color:var(--green)}
+.who span.none{opacity:.55}
+.row{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 10px;margin-bottom:8px}
+.row img{width:56px;height:56px;object-fit:cover;border-radius:10px;display:block}
+.nm{font-weight:700}
+.meta{font-size:12.5px;color:var(--muted)}
+.ppl{font-size:13px;margin-top:3px;display:flex;flex-wrap:wrap;gap:4px 10px}
+.score{display:flex;gap:6px;font-weight:700;font-size:14px;white-space:nowrap}
+.score span{padding:4px 8px;border-radius:9px;background:var(--bg)}
+.yes .row{border-color:var(--green);background:var(--green-soft)}
+.high .row{border-color:var(--gold)}
+.cull .row{border-color:var(--terra);background:var(--terra-soft)}
+.empty{color:var(--muted);font-size:14px;padding:4px 2px 8px}
+.rules{font-size:13.5px;color:var(--muted)}
+.rules b{color:var(--ink)}
+.copy{margin-top:8px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;cursor:pointer;color:var(--ink)}
+.st{font-size:12.5px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Bali trip · Restaurant vote</div>
+  <h1>Results</h1>
+  <p class="sub"><a href="./">← Back to voting</a> · <span class="st" id="st">Loading…</span></p>
+
+  <div class="box"><b>Who's voted</b> <span class="st">(out of 18)</span><div class="who" id="who" style="margin-top:8px"></div></div>
+  <div class="box rules"><b>✅ Book it</b>: 4+ 👍 · <b>⭐ High mention</b>: 3 👍 plus at least one 👌, and no more than one 👎 · <b>🗑 Cut from Trip HQ</b>: 3+ 👎 · Everything else sits in <b>Maybe</b>.</div>
+
+  <div id="out"></div>
+</div>
+<script>
+const STORE="https://api.npoint.io/86eb2d910547893effae";
+const E={up:"👍",good:"👌",down:"👎"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let DATA;
+function bucket(t){
+  if(t.up>=4) return "yes";
+  if(t.down>=3) return "cull";
+  if(t.up===3&&t.good>=1&&t.down<=1) return "high";
+  return "maybe";
+}
+async function run(){
+  let votes={};
+  try{const j=await (await fetch(STORE+"?t="+Date.now(),{cache:"no-store"})).json();votes=(j&&j.votes)||{};document.getElementById("st").textContent="Live · updated "+new Date().toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});}
+  catch{document.getElementById("st").textContent="Couldn't load votes, try refreshing"}
+  const tot=DATA.ideas.length;
+  document.getElementById("who").innerHTML=DATA.config.people.map(n=>{const c=Object.keys(votes[n]?.r||{}).length;return `<span class="${c===tot?"done":c?"":"none"}">${esc(n)} ${c}/${tot}</span>`}).join("");
+  const rows=DATA.ideas.map(i=>{
+    const t={up:0,good:0,down:0},ppl=[];
+    for(const n of DATA.config.people){const v=votes[n]?.r?.[i.id];if(v){t[v]++;ppl.push(`${esc(n)} ${E[v]}`)}}
+    return {i,t,ppl,b:bucket(t)};
+  }).sort((a,b)=>(b.t.up*3+b.t.good-b.t.down*2)-(a.t.up*3+a.t.good-a.t.down*2));
+  const sec=[["yes","✅ Book it","4 or more 👍"],["high","⭐ High mention","3 👍 with some 👌"],["maybe","🤔 Maybe","not decided yet"],["cull","🗑 Cut from Trip HQ","3 or more 👎"]];
+  document.getElementById("out").innerHTML=sec.map(([k,h,s])=>{
+    const L=rows.filter(r=>r.b===k);
+    return `<section class="${k}"><h2>${h} <small>${L.length} · ${s}</small></h2>${L.length?L.map(r=>`<div class="row"><img src="${esc(r.i.images[0])}" alt=""><div><div class="nm">${esc(r.i.title)}</div><div class="meta">${esc(r.i.cuisine)} · ${esc(r.i.location)}</div><div class="ppl">${r.ppl.join("")?r.ppl.map(p=>`<span>${p}</span>`).join(""):"<span class='meta'>No votes yet</span>"}</div></div><div class="score"><span>👍 ${r.t.up}</span><span>👌 ${r.t.good}</span><span>👎 ${r.t.down}</span></div></div>`).join(""):`<div class="empty">None yet.</div>`}
+    ${k==="cull"&&L.length?`<button class="copy" data-copy="${esc(L.map(r=>r.i.title).join("\n"))}">Copy list to remove from Trip HQ</button>`:""}</section>`;
+  }).join("");
+}
+document.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(b){try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="Copied ✓"}catch{b.textContent="Couldn't copy"}}});
+(async()=>{DATA=await (await fetch("data.json?t="+Date.now())).json();run();setInterval(run,20000)})();
+</script>
+</body>
+</html>

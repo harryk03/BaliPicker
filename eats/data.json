@@ -1,0 +1,385 @@
+{
+ "config": {
+  "people": [
+   "Harry",
+   "Abel",
+   "Adem",
+   "Rob",
+   "Jasmine"
+  ]
+ },
+ "ideas": [
+  {
+   "id": "avli",
+   "zone": "uluwatu",
+   "title": "AVLI",
+   "cuisine": "Modern Greek",
+   "location": "Uluwatu",
+   "rating": "4.8",
+   "reviews": "1,446",
+   "blurb": "Soulful modern Greek: shared plates, seasonal produce, good wine and cocktails in a buzzy courtyard. Great for a big group dinner.",
+   "lat": -8.8165625,
+   "lng": 115.0958125,
+   "maps": "https://www.google.com/maps/place/AVLI+Uluwatu+-+Modern+Greek/@-8.8165625,115.0958125,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd2451a18a503d3:0x13affe71f7a2fe91!8m2!3d-8.8165625!4d115.0958125!16s%2Fg%2F11xghttkxm?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://avlibali.com/menu/",
+   "triphq": "f2dd51e4-3537-4d83-8fe7-99e24436a21d",
+   "images": [
+    "img/avli-1.jpg",
+    "img/avli-2.jpg"
+   ],
+   "map": "img/map-avli.jpg"
+  },
+  {
+   "id": "barny-smash-burger",
+   "zone": "canggu",
+   "title": "BARNY Smash Burger",
+   "cuisine": "Smash burgers",
+   "location": "Canggu · Batu Bolong",
+   "rating": "4.7",
+   "reviews": "493",
+   "blurb": "Quick, casual smash burgers. The easy no-booking lunch or late feed option.",
+   "lat": -8.6521706,
+   "lng": 115.1315763,
+   "maps": "https://www.google.com/maps/place/BARNY+Smash+Burger+-+Canggu/@-8.6521706,115.1315763,1104m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd23903d2c37a51:0x51f038ea0b147c7b!8m2!3d-8.6521706!4d115.1315763!16s%2Fg%2F11xvm4kc19?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://linktr.ee/barnysmashburger",
+   "triphq": "03c6c3e5-5d71-4985-943e-b478f285ef99",
+   "images": [
+    "img/barny-smash-burger-1.jpg",
+    "img/barny-smash-burger-2.jpg"
+   ],
+   "map": "img/map-barny-smash-burger.jpg"
+  },
+  {
+   "id": "casa-tua",
+   "zone": "canggu",
+   "title": "Casa Tua",
+   "cuisine": "Indonesian",
+   "location": "Canggu · Batu Bolong",
+   "rating": "4.7",
+   "reviews": "2,939",
+   "blurb": "Proper Indonesian food in a lush jungle-garden dining room. A good way to eat local without going basic.",
+   "lat": -8.646517,
+   "lng": 115.140724,
+   "maps": "https://www.google.com/maps/search/?api=1&query=Casa%20Tua%20Canggu%20Jl%20Pantai%20Batu%20Bolong%20No%2010&query_place_id=ChIJV4FmaH040i0Rqbd3GzHsiKY",
+   "website": "https://casa-tua-canggu.qr2order.net/",
+   "triphq": "eae8fe69-4b0f-46ee-8796-3458b17a28d7",
+   "images": [
+    "img/casa-tua-1.jpg",
+    "img/casa-tua-2.jpg",
+    "img/casa-tua-3.jpg"
+   ],
+   "map": "img/map-casa-tua.jpg"
+  },
+  {
+   "id": "fire-at-w-bali",
+   "zone": "canggu",
+   "title": "FIRE at W Bali",
+   "cuisine": "Wood-fire grill & steak",
+   "location": "Seminyak (W Hotel)",
+   "rating": "4.6",
+   "reviews": "545",
+   "blurb": "Wood-fired grill and steaks at the W in Seminyak. Dressier, hotel-restaurant feel; a splurge night.",
+   "lat": -8.677521,
+   "lng": 115.149103,
+   "maps": "https://www.google.com/maps/place/Fire/@-8.6830188,115.1549065,17z/data=!4m6!3m5!1s0x2dd2470c55a55cbb:0x35cda9188f9c63ab!8m2!3d-8.677521!4d115.149103!16s%2Fg%2F1hdzw6wgd?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://www.firerestaurantbali.com/",
+   "triphq": "452d9744-a592-4626-ba7b-7fa4e0f9e511",
+   "images": [
+    "img/fire-at-w-bali-1.jpg",
+    "img/fire-at-w-bali-2.jpg"
+   ],
+   "map": "img/map-fire-at-w-bali.jpg"
+  },
+  {
+   "id": "jade-by-todd-english",
+   "zone": "canggu",
+   "title": "Jade by Todd English",
+   "cuisine": "Italian-Mediterranean",
+   "location": "Canggu · Berawa",
+   "rating": "4.6",
+   "reviews": "770",
+   "blurb": "Big, dramatic dining room and bar from celebrity chef Todd English. Italian-Mediterranean menu; a going-out dinner before drinks.",
+   "lat": -8.6593726,
+   "lng": 115.1382828,
+   "maps": "https://maps.app.goo.gl/y1Bgp2MPFffLL4626",
+   "website": "https://jadebytoddenglish.com/",
+   "triphq": "c4f48b7b-f577-43c9-be8b-0bde07bad371",
+   "images": [
+    "img/jade-by-todd-english-1.jpg",
+    "img/jade-by-todd-english-2.jpg",
+    "img/jade-by-todd-english-3.jpg"
+   ],
+   "map": "img/map-jade-by-todd-english.jpg"
+  },
+  {
+   "id": "la-baracca",
+   "zone": "canggu",
+   "title": "La Baracca",
+   "cuisine": "Italian trattoria",
+   "location": "Canggu · Batu Bolong",
+   "rating": "4.7",
+   "reviews": "4,266",
+   "blurb": "Lively Italian trattoria: pasta and wood-fired pizza, always busy. Reliable and good value for five.",
+   "lat": -8.6513075,
+   "lng": 115.131708,
+   "maps": "https://www.google.com/maps/place/La+Baracca/@-8.649497,115.1327186,17z/data=!4m6!3m5!1s0x2dd238798fc241ff:0x3b5ce069ba2c219f!8m2!3d-8.6513075!4d115.131708!16s%2Fg%2F11bwgw0qj3?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://labaraccabali.com/",
+   "triphq": "ed804f58-13de-4f71-828f-0f9f19293d38",
+   "images": [
+    "img/la-baracca-1.jpg",
+    "img/la-baracca-2.jpg",
+    "img/la-baracca-3.jpg"
+   ],
+   "map": "img/map-la-baracca.jpg"
+  },
+  {
+   "id": "la-santa-rosa",
+   "zone": "uluwatu",
+   "title": "La Santa Rosa",
+   "cuisine": "Resort dining",
+   "location": "Pecatu, near Dash Gym",
+   "rating": "4.8",
+   "reviews": "526",
+   "blurb": "Restaurant at a boutique resort in Pecatu, a short ride from Dash Gym. Quieter and more relaxed than the cliff spots.",
+   "lat": -8.8036327,
+   "lng": 115.1322842,
+   "maps": "https://www.google.com/maps/place/La+Santa+Rosa/@-8.8036327,115.1322842,17z/data=!3m1!4b1!4m9!3m8!1s0x2dd2453217cfa695:0x435feeed07756a3d!5m2!4m1!1i2!8m2!3d-8.8036327!4d115.1322842!16s%2Fg%2F11w1v5j4g2?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://lasantarosa-bali.com/dine/",
+   "triphq": "d6a8bab7-1855-48c1-a8ba-a8d22b6d1c41",
+   "images": [
+    "img/la-santa-rosa-1.jpg",
+    "img/la-santa-rosa-2.jpg"
+   ],
+   "map": "img/map-la-santa-rosa.jpg"
+  },
+  {
+   "id": "lima-bay",
+   "zone": "canggu",
+   "title": "Lima Bay",
+   "cuisine": "Healthy all-day dining",
+   "location": "Canggu · Pererenan",
+   "rating": "4.6",
+   "reviews": "642",
+   "blurb": "Breezy white beach-club-style spot for healthy brunch and lunch. Hosts house and disco Saturdays.",
+   "lat": -8.6369018,
+   "lng": 115.1425054,
+   "maps": "https://www.google.com/maps/place/Lima+Bay/@-8.6369018,115.1425054,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd23999644a4f13:0x44e5b605d93d6b3d!8m2!3d-8.6369018!4d115.1425054!16s%2Fg%2F11swmdzbzs?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://www.limabaybali.com/",
+   "triphq": "c89656ed-dada-41f6-9d64-a26536a27df1",
+   "images": [
+    "img/lima-bay-1.jpg",
+    "img/lima-bay-2.jpg",
+    "img/lima-bay-3.jpg"
+   ],
+   "map": "img/map-lima-bay.jpg"
+  },
+  {
+   "id": "luma",
+   "zone": "canggu",
+   "title": "Luma",
+   "cuisine": "Mediterranean",
+   "location": "Canggu · Batu Bolong",
+   "rating": "4.5",
+   "reviews": "1,018",
+   "blurb": "Stylish Mediterranean with seasonal Bali produce and a strong bar. Open noon to midnight on Batu Bolong.",
+   "lat": -8.654911,
+   "lng": 115.1316098,
+   "maps": "https://www.google.com/maps/place/Luma/@-8.654911,115.1316098,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd23959c42abf01:0xbb892de61d118aa5!8m2!3d-8.654911!4d115.1316098!16s%2Fg%2F11sy17lxdn?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "http://www.lumabali.com/",
+   "triphq": "146b06ed-f065-4cac-b8e5-56b992450a11",
+   "images": [
+    "img/luma-1.jpg",
+    "img/luma-2.jpg",
+    "img/luma-3.jpg"
+   ],
+   "map": "img/map-luma.jpg"
+  },
+  {
+   "id": "malini-uluwatu",
+   "zone": "uluwatu",
+   "title": "Malini Uluwatu",
+   "cuisine": "Seafood & sunset",
+   "location": "Uluwatu clifftop",
+   "rating": "4.3",
+   "reviews": "7,467",
+   "blurb": "Big clifftop seafood restaurant built around the sunset. Very popular; book a sunset table.",
+   "lat": -8.8322231,
+   "lng": 115.087026,
+   "maps": "https://www.google.com/maps/place/Malini%2BAgro%2BPark%2BUluwatu/@-8.8322231,115.0848373,17z/data=!3m1!4b1!4m5!3m4!1s0x2dd2500f486237f9:0xb952133d58b263d!8m2!3d-8.8322231!4d115.087026",
+   "website": "https://maliniuluwatu.online/",
+   "triphq": "1327dc3d-b82e-4b7d-ab52-0c22f3b8576b",
+   "images": [
+    "img/malini-uluwatu-1.jpg",
+    "img/malini-uluwatu-2.jpg"
+   ],
+   "map": "img/map-malini-uluwatu.jpg"
+  },
+  {
+   "id": "mana-uluwatu",
+   "zone": "uluwatu",
+   "title": "Mana Uluwatu",
+   "cuisine": "Restaurant & bar, ocean views",
+   "location": "Uluwatu",
+   "rating": "4.5",
+   "reviews": "3,189",
+   "blurb": "At Uluwatu Surf Villas, looking straight over the ocean and surf breaks. Great sunset drinks into dinner.",
+   "lat": -8.8187175,
+   "lng": 115.0880095,
+   "maps": "https://www.google.com/maps/place/Mana+Uluwatu+Restaurant+%26+Bar/data=!4m7!3m6!1s0x2dd24fd1e8e55d29:0x950a7a4cd9ba85ab!8m2!3d-8.8187175!4d115.0880095!16s%2Fg%2F11g0pzdxlh!19sChIJKV3l6NFP0i0Rq4W62Ux6CpU?authuser=0&hl=en&g_ep=EgoyMDI2MTIwNi4wIJJjKgBIAVAD&rclk=1",
+   "website": "https://uluwatusurfvillas.com/restaurant/",
+   "triphq": "495c1d02-4520-4853-a29d-19c7064ea3b4",
+   "images": [
+    "img/mana-uluwatu-1.jpg",
+    "img/mana-uluwatu-2.jpg",
+    "img/mana-uluwatu-3.jpg"
+   ],
+   "map": "img/map-mana-uluwatu.jpg"
+  },
+  {
+   "id": "masonry-uluwatu",
+   "zone": "uluwatu",
+   "title": "MASONRY Uluwatu",
+   "cuisine": "Wood-fired Mediterranean",
+   "location": "Uluwatu",
+   "rating": "4.6",
+   "reviews": "1,548",
+   "blurb": "Wood-fired Mediterranean with signature cocktails and wine. Open daily from 12pm; a solid group dinner.",
+   "lat": -8.8165104,
+   "lng": 115.0925746,
+   "maps": "https://www.google.com/maps/place/MASONRY.+Restaurant+Uluwatu/@-8.8165104,115.0925746,1103m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd245daf10c6d73:0xd265826351b4c7f2!8m2!3d-8.8165104!4d115.0925746!16s%2Fg%2F11tfnwk35p?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://masonrybali.com/uluwatu",
+   "triphq": "d2527af9-11d6-43cc-9aee-e41aeb30a0d9",
+   "images": [
+    "img/masonry-uluwatu-1.jpg",
+    "img/masonry-uluwatu-2.jpg",
+    "img/masonry-uluwatu-3.jpg"
+   ],
+   "map": "img/map-masonry-uluwatu.jpg"
+  },
+  {
+   "id": "osteria-luna",
+   "zone": "uluwatu",
+   "title": "Osteria Luna",
+   "cuisine": "Coastal Italian",
+   "location": "Uluwatu",
+   "rating": "4.7",
+   "reviews": "684",
+   "blurb": "Modern take on coastal Italian classics in Uluwatu. Pasta-night pick near the cliffs.",
+   "lat": -8.817167,
+   "lng": 115.093872,
+   "maps": "https://maps.app.goo.gl/a1XwkCP6zkEXvhPB9",
+   "website": "https://osterialunabali.com/",
+   "triphq": "800f4a45-b7d1-41a5-96f5-e5a6d09976ce",
+   "images": [
+    "img/osteria-luna-1.jpg",
+    "img/osteria-luna-2.jpg",
+    "img/osteria-luna-3.jpg"
+   ],
+   "map": "img/map-osteria-luna.jpg"
+  },
+  {
+   "id": "pala-kempinski",
+   "zone": "other",
+   "title": "Pala (Kempinski)",
+   "cuisine": "Rooftop, local & international",
+   "location": "Nusa Dua",
+   "rating": "4.6",
+   "reviews": "329",
+   "blurb": "Rooftop restaurant and bar at The Apurva Kempinski in Nusa Dua. Fancy night out; it's a drive from Uluwatu.",
+   "lat": -8.8297968,
+   "lng": 115.2175429,
+   "maps": "https://maps.app.goo.gl/Go7YkcJSbbDQagAx7",
+   "website": "https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/pala-restaurant-rooftop-bar",
+   "triphq": "11921d5e-87fa-4009-a935-43eb0b6e82bf",
+   "images": [
+    "img/pala-kempinski-1.jpg",
+    "img/pala-kempinski-2.jpg"
+   ],
+   "map": "img/map-pala-kempinski.jpg"
+  },
+  {
+   "id": "teja-uluwatu",
+   "zone": "uluwatu",
+   "title": "Teja Uluwatu",
+   "cuisine": "Restaurant & sunset",
+   "location": "Uluwatu",
+   "rating": "4.6",
+   "reviews": "1,285",
+   "blurb": "Elevated dining with sunset views over the Bukit. A dress-up sunset dinner option.",
+   "lat": -8.8160175,
+   "lng": 115.0906982,
+   "maps": "https://www.google.com/maps/place/Teja+Uluwatu/@-8.8160175,115.0906982,1103m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd24f8b46e2e527:0x6b7771cec4bcd1c8!8m2!3d-8.8160175!4d115.0906982!16s%2Fg%2F11vrsmdvjy?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://www.tejauluwatu.com/",
+   "triphq": "cfd6b1b2-851a-4b93-87d2-bd07a69b403a",
+   "images": [
+    "img/teja-uluwatu-1.jpg",
+    "img/teja-uluwatu-2.jpg",
+    "img/teja-uluwatu-3.jpg"
+   ],
+   "map": "img/map-teja-uluwatu.jpg"
+  },
+  {
+   "id": "vore",
+   "zone": "canggu",
+   "title": "Vore",
+   "cuisine": "Steak bar & grill",
+   "location": "Canggu · Berawa",
+   "rating": "4.9",
+   "reviews": "513",
+   "blurb": "'We are carni-vore': steak-focused bar and grill. The top-rated of the list on Google.",
+   "lat": -8.6555609,
+   "lng": 115.1476307,
+   "maps": "https://www.google.com/maps/place/Vore+Canggu/@-8.6555609,115.1450504,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd247dcb6da8095:0x27737f8dc0c1607b!8m2!3d-8.6555609!4d115.1476307!16s%2Fg%2F11w46mcs8y?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://linktr.ee/vorecanggu",
+   "triphq": "09637581-1d16-45b4-93f4-cec4255d7f23",
+   "images": [
+    "img/vore-1.jpg",
+    "img/vore-2.jpg",
+    "img/vore-3.jpg"
+   ],
+   "map": "img/map-vore.jpg"
+  },
+  {
+   "id": "woods-pererenan",
+   "zone": "canggu",
+   "title": "Woods Pererenan",
+   "cuisine": "Modern, local ingredients",
+   "location": "Canggu · Pererenan",
+   "rating": "4.7",
+   "reviews": "3,888",
+   "blurb": "Moody timber dining room cooking with local ingredients. A Pererenan favourite; book ahead.",
+   "lat": -8.645919,
+   "lng": 115.1282361,
+   "maps": "https://www.google.com/maps/place/WOODS+PERERENAN/@-8.645919,115.1282361,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd23932c81a38b5:0xcf6a7e485aa66562!8m2!3d-8.645919!4d115.1282361!16s%2Fg%2F11pd2ffx1w?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "http://woodsbali.com/",
+   "triphq": "f7e76396-bb04-4117-94a2-b8b205372400",
+   "images": [
+    "img/woods-pererenan-1.jpg",
+    "img/woods-pererenan-2.jpg",
+    "img/woods-pererenan-3.jpg"
+   ],
+   "map": "img/map-woods-pererenan.jpg"
+  },
+  {
+   "id": "yeshi",
+   "zone": "canggu",
+   "title": "YESHI",
+   "cuisine": "Chinese, dumplings",
+   "location": "Canggu · Batu Bolong",
+   "rating": "4.7",
+   "reviews": "305",
+   "blurb": "Night-market-style Chinese eatery: dumplings and shared plates. A fun change from Western menus.",
+   "lat": -8.6490092,
+   "lng": 115.1360135,
+   "maps": "https://www.google.com/maps/place/YESHI+-+Chinese+Eatery+%E5%A4%9C%E5%B8%82%E5%B0%8F%E9%A6%86/@-8.6490092,115.1360135,1104m/data=!3m2!1e3!4b1!4m6!3m5!1s0x2dd239835801b715:0x285e4521d89eb942!8m2!3d-8.6490092!4d115.1360135!16s%2Fg%2F11x5t3r25m?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
+   "website": "https://yeshibali.com/",
+   "triphq": "a01d1423-01d6-40e1-9929-60ec6f6e4b44",
+   "images": [
+    "img/yeshi-1.jpg",
+    "img/yeshi-2.jpg",
+    "img/yeshi-3.jpg"
+   ],
+   "map": "img/map-yeshi.jpg"
+  }
+ ]
+}

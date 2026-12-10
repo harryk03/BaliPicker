@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bali Eats · Restaurant vote</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5efe3; --card:#fffdf8; --ink:#1e2722; --muted:#6c6f66; --line:#e4d9c6;
+  --green:#2e5b48; --green-soft:#e2ece4; --terra:#c4613a; --terra-soft:#f6e3d8;
+  --gold:#b88a1c; --gold-soft:#f5ebcc; --shadow:0 1px 2px rgba(40,30,10,.06),0 6px 24px rgba(40,30,10,.06);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#151a17; --card:#1e2420; --ink:#ece6da; --muted:#9a9d94; --line:#2f3731;
+  --green:#7fb89b; --green-soft:#22332a; --terra:#e48a63; --terra-soft:#3a2820;
+  --gold:#e0b84a; --gold-soft:#3a3220; --shadow:none;
+}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+a{color:var(--green)}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 120px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height:1.1;margin:4px 0 6px;letter-spacing:-.01em}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);font-weight:600}
+.sub{color:var(--muted);margin:0 0 14px}
+.how{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:14px;box-shadow:var(--shadow)}
+.how h2{font-family:Fraunces,Georgia,serif;font-size:19px;margin:0 0 8px}
+.how p{margin:0 0 10px}
+.legend{display:grid;gap:6px;margin:0 0 12px}
+.legend div{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px;background:var(--bg)}
+.legend b{font-size:18px;line-height:1.2;width:26px;flex:0 0 auto;text-align:center}
+.rules{font-size:14px;border-top:1px dashed var(--line);padding-top:10px}
+.rules ul{margin:4px 0 0;padding-left:18px}
+.rules li{margin:3px 0}
+.who{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.who .h{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600;margin-bottom:8px}
+.names{display:flex;flex-wrap:wrap;gap:6px}
+.name{padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;font-weight:600;cursor:pointer}
+.name[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+@media (prefers-color-scheme:dark){.name[aria-pressed=true]{color:#10140f}}
+.prog{margin-top:10px;font-size:14px;color:var(--muted)}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--green);width:0;transition:width .3s}
+.zonebar{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 2px;margin:4px 0 10px;background:var(--bg);scrollbar-width:none}
+.zonebar::-webkit-scrollbar{display:none}
+.zpill{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 11px;font-size:13.5px;font-weight:600;cursor:pointer}
+.zpill span{opacity:.6;font-weight:500;margin-left:2px}
+.zpill[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cards{display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.gwrap{position:relative}
+.gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;background:var(--line);aspect-ratio:3/2;scrollbar-width:none}
+.gallery::-webkit-scrollbar{display:none}
+.gallery img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;display:block}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.85);color:#1e2722;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.gnav.prev{left:8px}.gnav.next{right:8px}
+@media (hover:none){.gnav{display:none}}
+.gcount{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:3px 8px;border-radius:999px}
+.mine{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.body{padding:14px 16px 16px}
+.title-row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.card h3{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:21px;line-height:1.2;margin:0}
+.rating{font-size:13px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--gold-soft);color:var(--gold);white-space:nowrap}
+.loc{color:var(--muted);margin:3px 0 8px;font-size:14px}
+.blurb{margin:0 0 10px}
+.locrow{display:flex;gap:12px;align-items:center;margin:0 0 12px}
+.minimap{flex:0 0 46%;display:block;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.1)}
+.minimap img{display:block;width:100%;height:auto;aspect-ratio:1000/920}
+.links{flex:1;display:flex;flex-direction:column;gap:8px;font-size:14px}
+.links a{display:block;padding:9px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--line);text-decoration:none;font-weight:600;color:var(--ink)}
+.links small{color:var(--muted);font-size:11.5px}
+.vote{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.vbtn{padding:11px 4px;border-radius:12px;border:1px solid var(--line);background:transparent;cursor:pointer;font-weight:600;font-size:14px;line-height:1.2}
+.vbtn em{display:block;font-style:normal;font-size:20px}
+.vbtn[aria-pressed=true].up{background:var(--green);border-color:var(--green);color:#fff}
+.vbtn[aria-pressed=true].good{background:var(--gold);border-color:var(--gold);color:#fff}
+.vbtn[aria-pressed=true].down{background:var(--terra);border-color:var(--terra);color:#fff}
+.vbtn:disabled{opacity:.45;cursor:not-allowed}
+.tally{font-size:13px;color:var(--muted);margin-top:8px}
+.empty{text-align:center;color:var(--muted);padding:30px 0}
+.foot{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;justify-content:center;z-index:10}
+.foot a{font-weight:700}
+.foot .st{font-size:13px;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:70px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:999px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:11}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Bali trip · Harry, Abel, Adem, Rob &amp; Jasmine</div>
+  <h1>Where should we eat?</h1>
+  <p class="sub">18 restaurants from our Trip HQ list, across Canggu and Uluwatu.</p>
+</header>
+
+<section class="how">
+  <h2>How this works</h2>
+  <p>Pick your name below, then vote on <b>every</b> restaurant. Swipe the photos, check the map, and tap one of three buttons:</p>
+  <div class="legend">
+    <div><b>👍</b><span><b>Must go.</b> You really want to eat here. Save these for your favourites.</span></div>
+    <div><b>👌</b><span><b>Good.</b> You like the idea and you'd happily go, but you're not desperate.</span></div>
+    <div><b>👎</b><span><b>Nah.</b> You don't want to go, and you'd be fine with it coming off our Trip HQ list completely.</span></div>
+  </div>
+  <div class="rules">
+    <b>What happens with the votes</b>
+    <ul>
+      <li><b>4 or more 👍</b>: it's a yes. We'll book it.</li>
+      <li><b>3 👍 plus some 👌</b>: high mention. We'll try to fit it in.</li>
+      <li><b>3 or more 👎</b>: it gets removed from Trip HQ, so the list gets shorter and easier to use.</li>
+    </ul>
+    <p style="margin:8px 0 0;color:var(--muted)">Your votes save automatically, and you can change them any time. Google ratings were checked on 10 Dec.</p>
+  </div>
+</section>
+
+<section class="who">
+  <div class="h">Who's voting?</div>
+  <div class="names" id="names"></div>
+  <div class="prog" id="prog"></div>
+</section>
+
+<div id="main"></div>
+</div>
+<div class="foot"><span class="st" id="st"></span><a href="results.html">See everyone's votes →</a></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const STORE="https://api.npoint.io/86eb2d910547893effae";
+const P="bali-eats:";
+const ZONES=[{id:"all",name:"All"},{id:"canggu",name:"Canggu"},{id:"uluwatu",name:"Uluwatu"},{id:"other",name:"Other areas"},{id:"todo",name:"Not voted yet"}];
+const V={up:{e:"👍",t:"Must go"},good:{e:"👌",t:"Good"},down:{e:"👎",t:"Nah"}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem(P+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(P+k,JSON.stringify(v))}catch{}}};
+let DATA=null, remote={votes:{}}, me=ls.get("me",""), mine=ls.get("mine",{}), zone=ls.get("zone","all"), dirty=false, timer=null;
+
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1600)}
+function myVotes(){return me?(mine[me]||{}):{}}
+
+function renderNames(){
+  $("names").innerHTML=DATA.config.people.map(n=>`<button class="name" data-name="${esc(n)}" aria-pressed="${n===me}">${esc(n)}</button>`).join("");
+  const n=Object.keys(myVotes()).length, tot=DATA.ideas.length;
+  $("prog").innerHTML=me?`${esc(me)}, you've voted on <b>${n} of ${tot}</b>${n===tot?" ✅ all done, thanks!":""}<div class="bar"><i style="width:${n/tot*100}%"></i></div>`:"Tap your name to start voting.";
+}
+
+function tally(id){
+  const t={up:0,good:0,down:0};
+  const all={...remote.votes};
+  if(me) all[me]={r:myVotes()};
+  for(const k in all){const v=all[k]?.r?.[id];if(v&&t[v]!=null)t[v]++}
+  return t;
+}
+
+function card(i){
+  const mv=myVotes()[i.id];
+  const imgs=i.images.map((s,n)=>`<img src="${esc(s)}" alt="${esc(i.title)} photo ${n+1}" loading="lazy">`).join("");
+  const t=tally(i.id);
+  const tl=t.up+t.good+t.down?`Group so far: 👍 ${t.up} · 👌 ${t.good} · 👎 ${t.down}`:"No votes yet";
+  return `<article class="card" id="c-${esc(i.id)}">
+   <div class="gwrap"><div class="gallery">${imgs}</div>
+    ${i.images.length>1?`<button class="gnav prev" data-g="-1" aria-label="Previous photo">‹</button><button class="gnav next" data-g="1" aria-label="Next photo">›</button><span class="gcount">${i.images.length} photos</span>`:""}
+    ${mv?`<span class="mine">You: ${V[mv].e} ${V[mv].t}</span>`:""}</div>
+   <div class="body">
+    <div class="title-row"><h3>${esc(i.title)}</h3><span class="rating">★ ${esc(i.rating)} <small style="font-weight:500">(${esc(i.reviews)})</small></span></div>
+    <div class="loc">${esc(i.cuisine)} · ${esc(i.location)}</div>
+    <p class="blurb">${esc(i.blurb)}</p>
+    <div class="locrow">
+      ${i.map?`<a class="minimap" href="${esc(i.maps)}" target="_blank" rel="noopener"><img src="${esc(i.map)}" alt="Map showing where ${esc(i.title)} is" loading="lazy"></a>`:""}
+      <div class="links">
+        <a href="${esc(i.maps)}" target="_blank" rel="noopener">📍 Google Maps<br><small>Reviews, photos, directions</small></a>
+        ${i.website?`<a href="${esc(i.website)}" target="_blank" rel="noopener">🌐 Website / menu</a>`:""}
+        <small>🔴 this restaurant · ⚪ others on the list</small>
+      </div>
+    </div>
+    <div class="vote">${Object.entries(V).map(([k,v])=>`<button class="vbtn ${k}" data-id="${esc(i.id)}" data-v="${k}" aria-pressed="${mv===k}" ${me?"":"disabled"}><em>${v.e}</em>${v.t}</button>`).join("")}</div>
+    <div class="tally">${me?tl:"Pick your name above to vote."}</div>
+   </div></article>`;
+}
+
+function renderMain(){
+  const L=DATA.ideas, mv=myVotes();
+  const cnt=z=>z==="all"?L.length:z==="todo"?L.filter(i=>!mv[i.id]).length:L.filter(i=>i.zone===z).length;
+  const zs=ZONES.filter(z=>z.id!=="todo"||me);
+  if(!zs.some(z=>z.id===zone)) zone="all";
+  const shown=zone==="all"?L:zone==="todo"?L.filter(i=>!mv[i.id]):L.filter(i=>i.zone===zone);
+  $("main").innerHTML=`<div class="zonebar" role="tablist">${zs.map(z=>`<button class="zpill" role="tab" data-zone="${z.id}" aria-selected="${z.id===zone}">${z.name} <span>${cnt(z.id)}</span></button>`).join("")}</div>`+
+    (shown.length?`<div class="cards">${shown.map(card).join("")}</div>`:`<div class="empty">${zone==="todo"?"You've voted on everything 🎉":"Nothing here."}</div>`);
+}
+function render(){renderNames();renderMain()}
+
+async function load(){
+  try{const r=await fetch(STORE+"?t="+Date.now(),{cache:"no-store"});const j=await r.json();remote=j&&j.votes?j:{votes:{}};
+    for(const n in remote.votes){ if(n!==me||!dirty) mine[n]=remote.votes[n].r||{} }
+    ls.set("mine",mine);
+    $("st").textContent="Live";
+  }catch{$("st").textContent="Offline, votes saved on this phone"}
+}
+
+async function save(){
+  if(!me) return;
+  $("st").textContent="Saving…";
+  try{
+    const r=await fetch(STORE+"?t="+Date.now(),{cache:"no-store"});const j=await r.json();
+    const doc=j&&j.votes?j:{votes:{}};
+    doc.votes[me]={r:myVotes(),at:new Date().toISOString()};
+    const w=await fetch(STORE,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(doc)});
+    if(!w.ok) throw 0;
+    remote=doc; dirty=false; $("st").textContent="Saved ✓";
+  }catch{$("st").textContent="Couldn't save, retrying…";timer=setTimeout(save,4000)}
+}
+
+document.addEventListener("click",e=>{
+  const n=e.target.closest(".name");
+  if(n){me=n.dataset.name;ls.set("me",me);if(!mine[me])mine[me]={};render();toast(`Voting as ${me}`);return}
+  const z=e.target.closest(".zpill");
+  if(z){zone=z.dataset.zone;ls.set("zone",zone);renderMain();document.querySelector(".zonebar").scrollIntoView({block:"start"});return}
+  const g=e.target.closest(".gnav");
+  if(g){const gal=g.parentElement.querySelector(".gallery");gal.scrollBy({left:gal.clientWidth*+g.dataset.g,behavior:"smooth"});return}
+  const b=e.target.closest(".vbtn");
+  if(b&&me){
+    const id=b.dataset.id,v=b.dataset.v,m=mine[me]||(mine[me]={});
+    if(m[id]===v) delete m[id]; else m[id]=v;
+    ls.set("mine",mine); dirty=true;
+    const keepZone=zone==="todo";
+    if(keepZone){ // leave the card visible for a moment, then refresh the list
+      const c=$("c-"+id); c.outerHTML=card(DATA.ideas.find(i=>i.id===id)); renderNames();
+      clearTimeout(window._rt); window._rt=setTimeout(renderMain,900);
+    } else { const c=$("c-"+id); c.outerHTML=card(DATA.ideas.find(i=>i.id===id)); renderNames(); }
+    clearTimeout(timer); timer=setTimeout(save,500);
+  }
+});
+
+(async()=>{
+  DATA=await (await fetch("data.json?t="+Date.now())).json();
+  render();
+  await load(); render();
+  setInterval(async()=>{if(!dirty){await load();renderNames();
+    document.querySelectorAll(".card").forEach(c=>{const id=c.id.slice(2);const t=tally(id);const el=c.querySelector(".tally");if(el&&me)el.textContent=t.up+t.good+t.down?`Group so far: 👍 ${t.up} · 👌 ${t.good} · 👎 ${t.down}`:"No votes yet"})}},20000);
+})();
+</script>
+</body>
+</html>
