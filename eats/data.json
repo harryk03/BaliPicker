@@ -728,7 +728,9 @@
    ],
    "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
    "triphq": null,
-   "map": "img/map-kaja.jpg"
+   "map": "img/map-kaja.jpg",
+   "culled": true,
+   "culledNote": "Removed by Harry on 11 Dec: too far from where we're staying"
   },
   {
    "id": "kala",
