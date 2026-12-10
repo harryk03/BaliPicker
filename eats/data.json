@@ -419,7 +419,13 @@
    "menu": "https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/pala-restaurant-rooftop-bar",
    "ig": "https://www.instagram.com/kempinskibali/",
    "igSearch": false,
-   "tiktok": "https://www.tiktok.com/search?q=Pala%20%28Kempinski%29%20Bali"
+   "tiktok": "https://www.tiktok.com/search?q=Pala%20%28Kempinski%29%20Bali",
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
+   "price": "About A$43 for the rijsttafel or thali, before tax and service",
+   "booking": "Book ahead (Kempinski website or TableCheck) and ask for rooftop seating."
   },
   {
    "id": "teja-uluwatu",
@@ -436,12 +442,11 @@
    "website": "https://www.tejauluwatu.com/",
    "triphq": "cfd6b1b2-851a-4b93-87d2-bd07a69b403a",
    "images": [
-    "img/teja-uluwatu-1.jpg",
+    "img/teja-uluwatu-6.jpg",
     "img/teja-uluwatu-2.jpg",
     "img/teja-uluwatu-3.jpg",
     "img/teja-uluwatu-4.jpg",
     "img/teja-uluwatu-5.jpg",
-    "img/teja-uluwatu-6.jpg",
     "img/teja-uluwatu-7.jpg"
    ],
    "map": "img/map-teja-uluwatu.jpg",
@@ -449,7 +454,11 @@
    "menu": "https://www.tejauluwatu.com/s/225DINNER-MENU.pdf",
    "ig": "https://www.instagram.com/teja_uluwatu/",
    "igSearch": false,
-   "tiktok": "https://www.tiktok.com/search?q=Teja%20Uluwatu%20Bali"
+   "tiktok": "https://www.tiktok.com/search?q=Teja%20Uluwatu%20Bali",
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/"
   },
   {
    "id": "vore",
@@ -540,6 +549,184 @@
    "ig": "https://www.instagram.com/explore/search/keyword/?q=YESHI%20Bali",
    "igSearch": true,
    "tiktok": "https://www.tiktok.com/search?q=YESHI%20Bali"
+  },
+  {
+   "id": "rockfish",
+   "zone": "uluwatu",
+   "title": "Rockfish Uluwatu",
+   "cuisine": "Seafood fine dining in a clifftop grotto",
+   "location": "Uluwatu · Pecatu clifftop",
+   "rating": "4.5",
+   "reviews": "1,375",
+   "lat": -8.8406774,
+   "lng": 115.1033488,
+   "blurb": "A restaurant inside a limestone grotto 100m above the ocean, with a glass balcony over the cliff. A big sunset spot, with DJs Friday to Sunday after dark.",
+   "food": "Signatures: baked miso cod, lobster linguine, grilled jumbo prawns. Also wagyu picanha, rib-eye, tuna toro sashimi and kingfish tiradito.",
+   "menu": "https://rockfish-cliffside.com/#menu",
+   "ig": "https://www.instagram.com/rockfish_cliffside/",
+   "website": "https://rockfish-cliffside.com/",
+   "booking": "Book ahead for sunset on their website.",
+   "price": null,
+   "maps": "https://maps.app.goo.gl/DY65HeKyEzdYQMp36",
+   "images": [
+    "img/rockfish-1.jpg",
+    "img/rockfish-2.jpg",
+    "img/rockfish-3.jpg",
+    "img/rockfish-4.jpg",
+    "img/rockfish-5.jpg",
+    "img/rockfish-6.jpg",
+    "img/rockfish-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Rockfish%20Uluwatu%20Bali",
+   "igSearch": false,
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
+   "triphq": null,
+   "map": "img/map-rockfish.jpg"
+  },
+  {
+   "id": "the-cave",
+   "zone": "uluwatu",
+   "title": "The Cave by Ryan Clift",
+   "cuisine": "Tasting menu inside a natural cave",
+   "location": "Uluwatu · The Edge, Pecatu",
+   "rating": "4.2",
+   "reviews": "888",
+   "lat": -8.8453524,
+   "lng": 115.1252305,
+   "blurb": "Just 22 seats inside a natural cave at The Edge resort, serving a multi-course tasting menu from chef Ryan Clift. A proper splurge night.",
+   "food": "Degustation only, no à la carte. Expect lots of small, very creative courses.",
+   "menu": "https://thecavebali.com/",
+   "ig": "https://www.instagram.com/thecavebali/",
+   "website": "https://thecavebali.com/",
+   "booking": "Must book ahead on their website.",
+   "price": "About A$190–230 each, before tax, service and drinks",
+   "maps": "https://www.google.com/maps?cid=12284302946109367238",
+   "images": [
+    "img/the-cave-1.jpg",
+    "img/the-cave-2.jpg",
+    "img/the-cave-3.jpg",
+    "img/the-cave-4.jpg",
+    "img/the-cave-5.jpg",
+    "img/the-cave-6.jpg",
+    "img/the-cave-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=The%20Cave%20by%20Ryan%20Clift%20Bali",
+   "igSearch": false,
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
+   "triphq": null,
+   "map": "img/map-the-cave.jpg"
+  },
+  {
+   "id": "abracadabra",
+   "zone": "uluwatu",
+   "title": "Abracadabra (Mû Bali)",
+   "cuisine": "Cliffside Mediterranean & seafood",
+   "location": "Bingin clifftop",
+   "rating": "4.2",
+   "reviews": "440",
+   "lat": -8.8070384,
+   "lng": 115.1121877,
+   "blurb": "A cliff-edge restaurant above Bingin Beach with front-row sunset views. Relaxed lunches, cocktails at golden hour and a seafood barbecue at night.",
+   "food": "Handmade pasta, gnocchi and ravioli, wood-grilled seafood from local fishermen, burrata, Greek salad and Indonesian dishes.",
+   "menu": "https://mu-bali.com/Mu-dinner-menu.pdf",
+   "ig": "https://www.instagram.com/mu_bali/",
+   "website": "https://mu-bali.com/restaurant/",
+   "booking": "Book ahead for sunset: +62 813-3884-6021.",
+   "price": "About A$20–50 a main, before drinks",
+   "maps": "https://www.google.com/maps/place/?q=place_id:0x2dd24545ad956c67:0x613e99599987931d",
+   "images": [
+    "img/abracadabra-1.jpg",
+    "img/abracadabra-2.jpg",
+    "img/abracadabra-3.jpg",
+    "img/abracadabra-4.jpg",
+    "img/abracadabra-5.jpg",
+    "img/abracadabra-6.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Abracadabra%20%28M%C3%BB%20Bali%29%20Bali",
+   "igSearch": false,
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
+   "triphq": null,
+   "map": "img/map-abracadabra.jpg"
+  },
+  {
+   "id": "koral",
+   "zone": "other",
+   "title": "Koral Aquarium Restaurant",
+   "cuisine": "Fine dining in an aquarium",
+   "location": "Nusa Dua (Apurva Kempinski)",
+   "rating": "4.4",
+   "reviews": "2,342",
+   "lat": -8.8295942,
+   "lng": 115.2172021,
+   "blurb": "Dine beside, or under, a giant aquarium at The Apurva Kempinski. A one-off experience, but it's a drive from Uluwatu.",
+   "food": "Set and degustation menus inspired by Indonesian coastal flavours. Two-hour sitting.",
+   "menu": "https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/koral-restaurant",
+   "ig": "https://www.instagram.com/kempinskibali/",
+   "website": null,
+   "booking": "Must book ahead (Kempinski or TableCheck); a deposit is needed.",
+   "price": "From about A$120 each, including tax and service",
+   "maps": "https://www.google.com/maps/place/?q=place_id:0x2dd25de9215eb521:0x278851afb24ab55c",
+   "images": [
+    "img/koral-1.jpg",
+    "img/koral-2.jpg",
+    "img/koral-3.jpg",
+    "img/koral-4.jpg",
+    "img/koral-5.jpg",
+    "img/koral-6.jpg",
+    "img/koral-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Koral%20Aquarium%20Restaurant%20Bali",
+   "igSearch": false,
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
+   "triphq": null,
+   "map": "img/map-koral.jpg"
+  },
+  {
+   "id": "kaja",
+   "zone": "other",
+   "title": "KAJA by NUMA",
+   "cuisine": "Contemporary Mediterranean",
+   "location": "Ubud (far from our stays)",
+   "rating": "4.9",
+   "reviews": "1,414",
+   "lat": -8.5234207,
+   "lng": 115.2634913,
+   "blurb": "Top-rated Mediterranean in a sculpted, cave-like dining room. Only realistic if we do an Ubud day trip: it's about 1.5–2 hours from Uluwatu.",
+   "food": "Italian-leaning: wood-fired pizza, handmade pasta and seafood.",
+   "menu": "https://www.kajabynuma.com/",
+   "ig": "https://www.instagram.com/explore/search/keyword/?q=KAJA%20by%20NUMA%20Bali",
+   "website": null,
+   "booking": "Book on their website or WhatsApp +62 858-7604-7835.",
+   "price": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=KAJA+by+NUMA&query_place_id=ChIJETfz6ek90i0RfK76xRijEj0",
+   "images": [
+    "img/kaja-1.jpg",
+    "img/kaja-2.jpg",
+    "img/kaja-3.jpg",
+    "img/kaja-4.jpg",
+    "img/kaja-5.jpg",
+    "img/kaja-6.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=KAJA%20by%20NUMA%20Bali",
+   "igSearch": true,
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
+   "triphq": null,
+   "map": "img/map-kaja.jpg"
   }
  ]
 }

@@ -81,6 +81,9 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height
 .vbtn:disabled{opacity:.45;cursor:not-allowed}
 .food{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin:0 0 10px;font-size:14px}
 .food b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px}
+.food .pr{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+.sugg{display:inline-block;font-size:13px;font-weight:600;padding:5px 10px;border-radius:999px;background:var(--green-soft);color:var(--green);margin:0 0 10px}
+.sugg a{color:inherit}
 .social{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .social a{font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}
 .tally{font-size:13px;color:var(--muted);margin-top:8px}
@@ -97,7 +100,7 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height
 <header>
   <div class="kicker">Bali trip · Harry, Abel, Adem, Rob &amp; Jasmine</div>
   <h1>Where should we eat?</h1>
-  <p class="sub">18 restaurants from our Trip HQ list, across Canggu and Uluwatu.</p>
+  <p class="sub" id="subline">Restaurants from our Trip HQ list and the group's suggestions, across Canggu and Uluwatu.</p>
 </header>
 
 <section class="how">
@@ -133,7 +136,7 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height
 <script>
 const STORE="https://api.npoint.io/86eb2d910547893effae";
 const P="bali-eats:";
-const ZONES=[{id:"all",name:"All"},{id:"canggu",name:"Canggu"},{id:"uluwatu",name:"Uluwatu"},{id:"other",name:"Other areas"},{id:"todo",name:"Not voted yet"}];
+const ZONES=[{id:"all",name:"All"},{id:"canggu",name:"Canggu"},{id:"uluwatu",name:"Uluwatu"},{id:"other",name:"Other areas"},{id:"sugg",name:"Group picks"},{id:"todo",name:"Not voted yet"}];
 const V={up:{e:"👍",t:"Must go"},good:{e:"👌",t:"Good"},down:{e:"👎",t:"Nah"}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -170,7 +173,8 @@ function card(i){
     <div class="title-row"><h3>${esc(i.title)}</h3><span class="rating">★ ${esc(i.rating)} <small style="font-weight:500">(${esc(i.reviews)})</small></span></div>
     <div class="loc">${esc(i.cuisine)} · ${esc(i.location)}</div>
     <p class="blurb">${esc(i.blurb)}</p>
-    ${i.food?`<div class="food"><b>🍽 On the menu</b>${esc(i.food)}</div>`:""}
+    ${i.suggestedBy?`<div class="sugg">💬 Suggested by ${esc(i.suggestedBy.join(" & "))}${i.source?` · <a href="${esc(i.source)}" target="_blank" rel="noopener">see the reel</a>`:""}</div>`:""}
+    ${i.food?`<div class="food"><b>🍽 On the menu</b>${esc(i.food)}${i.price?`<span class="pr">💰 ${esc(i.price)}</span>`:""}${i.booking?`<span class="pr">📅 ${esc(i.booking)}</span>`:""}</div>`:""}
     <div class="social">
       <a href="${esc(i.ig)}" target="_blank" rel="noopener">📸 Instagram${i.igSearch?" (search)":""}</a>
       <a href="${esc(i.tiktok)}" target="_blank" rel="noopener">🎵 TikTok videos</a>
@@ -191,10 +195,10 @@ function card(i){
 
 function renderMain(){
   const L=DATA.ideas, mv=myVotes();
-  const cnt=z=>z==="all"?L.length:z==="todo"?L.filter(i=>!mv[i.id]).length:L.filter(i=>i.zone===z).length;
+  const cnt=z=>z==="all"?L.length:z==="todo"?L.filter(i=>!mv[i.id]).length:z==="sugg"?L.filter(i=>i.suggestedBy).length:L.filter(i=>i.zone===z).length;
   const zs=ZONES.filter(z=>z.id!=="todo"||me);
   if(!zs.some(z=>z.id===zone)) zone="all";
-  const shown=zone==="all"?L:zone==="todo"?L.filter(i=>!mv[i.id]):L.filter(i=>i.zone===zone);
+  const shown=zone==="all"?L:zone==="todo"?L.filter(i=>!mv[i.id]):zone==="sugg"?L.filter(i=>i.suggestedBy):L.filter(i=>i.zone===zone);
   $("main").innerHTML=`<div class="zonebar" role="tablist">${zs.map(z=>`<button class="zpill" role="tab" data-zone="${z.id}" aria-selected="${z.id===zone}">${z.name} <span>${cnt(z.id)}</span></button>`).join("")}</div>`+
     (shown.length?`<div class="cards">${shown.map(card).join("")}</div>`:`<div class="empty">${zone==="todo"?"You've voted on everything 🎉":"Nothing here."}</div>`);
 }
@@ -244,6 +248,7 @@ document.addEventListener("click",e=>{
 
 (async()=>{
   DATA=await (await fetch("data.json?t="+Date.now())).json();
+  document.getElementById("subline").textContent=`${DATA.ideas.length} restaurants from our Trip HQ list and the group's suggestions, across Canggu and Uluwatu.`;
   render();
   await load(); render();
   setInterval(async()=>{if(!dirty){await load();renderNames();

@@ -47,7 +47,7 @@ h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);font-wei
   <h1>Results</h1>
   <p class="sub"><a href="./">← Back to voting</a> · <span class="st" id="st">Loading…</span></p>
 
-  <div class="box"><b>Who's voted</b> <span class="st">(out of 18)</span><div class="who" id="who" style="margin-top:8px"></div></div>
+  <div class="box"><b>Who's voted</b> <span class="st" id="outof"></span><div class="who" id="who" style="margin-top:8px"></div></div>
   <div class="box rules"><b>✅ Book it</b>: 4+ 👍 · <b>⭐ High mention</b>: 3 👍 plus at least one 👌, and no more than one 👎 · <b>🗑 Cut from Trip HQ</b>: 3+ 👎, or no 👍 once 4 people have voted on it · Everything else sits in <b>Maybe</b>.</div>
 
   <div id="out"></div>
@@ -67,7 +67,7 @@ async function run(){
   let votes={};
   try{const j=await (await fetch(STORE+"?t="+Date.now(),{cache:"no-store"})).json();votes=(j&&j.votes)||{};document.getElementById("st").textContent="Live · updated "+new Date().toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});}
   catch{document.getElementById("st").textContent="Couldn't load votes, try refreshing"}
-  const tot=DATA.ideas.length;
+  const tot=DATA.ideas.length; document.getElementById("outof").textContent=`(out of ${tot})`;
   document.getElementById("who").innerHTML=DATA.config.people.map(n=>{const c=Object.keys(votes[n]?.r||{}).length;return `<span class="${c===tot?"done":c?"":"none"}">${esc(n)} ${c}/${tot}</span>`}).join("");
   const rows=DATA.ideas.map(i=>{
     const t={up:0,good:0,down:0},ppl=[];
@@ -77,7 +77,7 @@ async function run(){
   const sec=[["yes","✅ Book it","4 or more 👍"],["high","⭐ High mention","3 👍 with some 👌"],["maybe","🤔 Maybe","not decided yet"],["cull","🗑 Cut from Trip HQ","3+ 👎, or no 👍 from 4 voters"]];
   document.getElementById("out").innerHTML=sec.map(([k,h,s])=>{
     const L=rows.filter(r=>r.b===k);
-    return `<section class="${k}"><h2>${h} <small>${L.length} · ${s}</small></h2>${L.length?L.map(r=>`<div class="row"><img src="${esc(r.i.images[0])}" alt=""><div><div class="nm">${esc(r.i.title)}</div><div class="meta">${esc(r.i.cuisine)} · ${esc(r.i.location)}</div><div class="ppl">${r.ppl.join("")?r.ppl.map(p=>`<span>${p}</span>`).join(""):"<span class='meta'>No votes yet</span>"}</div></div><div class="score"><span>👍 ${r.t.up}</span><span>👌 ${r.t.good}</span><span>👎 ${r.t.down}</span></div></div>`).join(""):`<div class="empty">None yet.</div>`}
+    return `<section class="${k}"><h2>${h} <small>${L.length} · ${s}</small></h2>${L.length?L.map(r=>`<div class="row"><img src="${esc(r.i.images[0])}" alt=""><div><div class="nm">${esc(r.i.title)}${r.i.suggestedBy?` <span class="meta">· 💬 ${esc(r.i.suggestedBy.join(" & "))}</span>`:""}</div><div class="meta">${esc(r.i.cuisine)} · ${esc(r.i.location)}</div><div class="ppl">${r.ppl.join("")?r.ppl.map(p=>`<span>${p}</span>`).join(""):"<span class='meta'>No votes yet</span>"}</div></div><div class="score"><span>👍 ${r.t.up}</span><span>👌 ${r.t.good}</span><span>👎 ${r.t.down}</span></div></div>`).join(""):`<div class="empty">None yet.</div>`}
     ${k==="cull"&&L.length?`<button class="copy" data-copy="${esc(L.map(r=>r.i.title).join("\n"))}">Copy list to remove from Trip HQ</button>`:""}</section>`;
   }).join("");
 }
