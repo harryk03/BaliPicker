@@ -48,7 +48,7 @@ h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);font-wei
   <p class="sub"><a href="./">← Back to voting</a> · <span class="st" id="st">Loading…</span></p>
 
   <div class="box"><b>Who's voted</b> <span class="st" id="outof"></span><div class="who" id="who" style="margin-top:8px"></div></div>
-  <div class="box rules"><b>✅ Book it</b>: 4+ 👍 · <b>⭐ High mention</b>: 3 👍 plus at least one 👌, and no more than one 👎 · <b>🗑 Cut from Trip HQ</b>: 3+ 👎, or no 👍 once 4 people have voted on it · Everything else sits in <b>Maybe</b>.</div>
+  <div class="box rules"><b>✅ Book it</b>: 4+ 👍 · <b>⭐ High mention</b>: 3 👍 plus at least one 👌, and no more than one 👎 · <b>🗑 Cut from Trip HQ</b>: 3+ 👎, or no 👍 once 4 people have voted on it, plus anything you've already culled · Everything else sits in <b>Maybe</b>.</div>
 
   <div id="out"></div>
 </div>
@@ -56,19 +56,27 @@ h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);font-wei
 const STORE="https://api.npoint.io/86eb2d910547893effae";
 const E={up:"👍",good:"👌",down:"👎"};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let DATA;
+let DATA,CULLED=[];
 function bucket(t){
   if(t.up>=4) return "yes";
   if(t.down>=3||(t.up+t.good+t.down>=4&&t.up===0)) return "cull";
   if(t.up===3&&t.good>=1&&t.down<=1) return "high";
   return "maybe";
 }
+function cullBox(L){
+  const already=CULLED.map(i=>`<div class="row"><img src="${esc(i.images[0])}" alt=""><div><div class="nm">${esc(i.title)}</div><div class="meta">${esc(i.cuisine)} · ${esc(i.location)}</div><div class="ppl"><span>🗑 ${esc(i.culledNote||"Removed by Harry")}</span></div></div><div class="score"><span>Culled</span></div></div>`).join("");
+  const list=[...CULLED.map(i=>({name:i.title,triphq_id:i.triphq||null,reason:i.culledNote||"Removed by Harry"})),
+    ...L.map(r=>({name:r.i.title,triphq_id:r.i.triphq||null,reason:`Voted out: ${r.t.up} 👍, ${r.t.good} 👌, ${r.t.down} 👎`}))];
+  const prompt=`Remove these places from the Bali trip in Trip HQ. They were cut in the group restaurant vote. Match by triphq_id where given, otherwise by name. Don't touch anything else, and reply with what you removed.\n\n`+JSON.stringify(list,null,1);
+  return (CULLED.length?`<h2 style="font-size:16px;margin-top:14px">Already culled <small>${CULLED.length}</small></h2>${already}`:"")+
+    (list.length?`<button class="copy" data-copy="${esc(prompt)}">Copy cull list for Claude Code (${list.length})</button>`:"");
+}
 async function run(){
   let votes={};
   try{const j=await (await fetch(STORE+"?t="+Date.now(),{cache:"no-store"})).json();votes=(j&&j.votes)||{};document.getElementById("st").textContent="Live · updated "+new Date().toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});}
   catch{document.getElementById("st").textContent="Couldn't load votes, try refreshing"}
   const tot=DATA.ideas.length; document.getElementById("outof").textContent=`(out of ${tot})`;
-  document.getElementById("who").innerHTML=DATA.config.people.map(n=>{const c=Object.keys(votes[n]?.r||{}).length;return `<span class="${c===tot?"done":c?"":"none"}">${esc(n)} ${c}/${tot}</span>`}).join("");
+  document.getElementById("who").innerHTML=DATA.config.people.map(n=>{const c=DATA.ideas.filter(i=>votes[n]?.r?.[i.id]).length;return `<span class="${c===tot?"done":c?"":"none"}">${esc(n)} ${c}/${tot}</span>`}).join("");
   const rows=DATA.ideas.map(i=>{
     const t={up:0,good:0,down:0},ppl=[];
     for(const n of DATA.config.people){const v=votes[n]?.r?.[i.id];if(v){t[v]++;ppl.push(`${esc(n)} ${E[v]}`)}}
@@ -78,11 +86,11 @@ async function run(){
   document.getElementById("out").innerHTML=sec.map(([k,h,s])=>{
     const L=rows.filter(r=>r.b===k);
     return `<section class="${k}"><h2>${h} <small>${L.length} · ${s}</small></h2>${L.length?L.map(r=>`<div class="row"><img src="${esc(r.i.images[0])}" alt=""><div><div class="nm">${esc(r.i.title)}${r.i.suggestedBy?` <span class="meta">· 💬 ${esc(r.i.suggestedBy.join(" & "))}</span>`:""}</div><div class="meta">${esc(r.i.cuisine)} · ${esc(r.i.location)}</div><div class="ppl">${r.ppl.join("")?r.ppl.map(p=>`<span>${p}</span>`).join(""):"<span class='meta'>No votes yet</span>"}</div></div><div class="score"><span>👍 ${r.t.up}</span><span>👌 ${r.t.good}</span><span>👎 ${r.t.down}</span></div></div>`).join(""):`<div class="empty">None yet.</div>`}
-    ${k==="cull"&&L.length?`<button class="copy" data-copy="${esc(L.map(r=>r.i.title).join("\n"))}">Copy list to remove from Trip HQ</button>`:""}</section>`;
+    ${k==="cull"?cullBox(L):""}</section>`;
   }).join("");
 }
 document.addEventListener("click",async e=>{const b=e.target.closest(".copy");if(b){try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="Copied ✓"}catch{b.textContent="Couldn't copy"}}});
-(async()=>{DATA=await (await fetch("data.json?t="+Date.now())).json();run();setInterval(run,20000)})();
+(async()=>{DATA=await (await fetch("data.json?t="+Date.now())).json();CULLED=DATA.ideas.filter(i=>i.culled);DATA.ideas=DATA.ideas.filter(i=>!i.culled);run();setInterval(run,20000)})();
 </script>
 </body>
 </html>

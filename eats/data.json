@@ -96,7 +96,9 @@
    "menu": "https://casa-tua-canggu.qr2order.net/",
    "ig": "https://www.instagram.com/explore/search/keyword/?q=Casa%20Tua%20Bali",
    "igSearch": true,
-   "tiktok": "https://www.tiktok.com/search?q=Casa%20Tua%20Bali"
+   "tiktok": "https://www.tiktok.com/search?q=Casa%20Tua%20Bali",
+   "culled": true,
+   "culledNote": "Removed by Harry on 11 Dec"
   },
   {
    "id": "fire-at-w-bali",

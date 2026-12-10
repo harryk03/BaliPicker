@@ -148,7 +148,7 @@ function myVotes(){return me?(mine[me]||{}):{}}
 
 function renderNames(){
   $("names").innerHTML=DATA.config.people.map(n=>`<button class="name" data-name="${esc(n)}" aria-pressed="${n===me}">${esc(n)}</button>`).join("");
-  const n=Object.keys(myVotes()).length, tot=DATA.ideas.length;
+  const n=DATA.ideas.filter(i=>myVotes()[i.id]).length, tot=DATA.ideas.length;
   $("prog").innerHTML=me?`${esc(me)}, you've voted on <b>${n} of ${tot}</b>${n===tot?" ✅ all done, thanks!":""}<div class="bar"><i style="width:${n/tot*100}%"></i></div>`:"Tap your name to start voting.";
 }
 
@@ -248,6 +248,7 @@ document.addEventListener("click",e=>{
 
 (async()=>{
   DATA=await (await fetch("data.json?t="+Date.now())).json();
+  DATA.ideas=DATA.ideas.filter(i=>!i.culled);
   document.getElementById("subline").textContent=`${DATA.ideas.length} restaurants from our Trip HQ list and the group's suggestions, across Canggu and Uluwatu.`;
   render();
   await load(); render();
