@@ -109,9 +109,9 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height
     <ul>
       <li><b>4 or more 👍</b>: it's a yes. We'll book it.</li>
       <li><b>3 👍 plus some 👌</b>: high mention. We'll try to fit it in.</li>
-      <li><b>3 or more 👎</b>: it gets removed from Trip HQ, so the list gets shorter and easier to use.</li>
+      <li><b>3 or more 👎</b>, or <b>no 👍 at all</b> once 4 people have voted on it: it gets removed from Trip HQ, so the list gets shorter and easier to use.</li>
     </ul>
-    <p style="margin:8px 0 0;color:var(--muted)">Your votes save automatically, and you can change them any time. Google ratings were checked on 10 Dec.</p>
+    <p style="margin:8px 0 0;color:var(--muted)">Everyone else's votes stay hidden on each restaurant until you've voted on it, so nobody gets swayed. Your votes save automatically, and you can change them any time. Google ratings were checked on 10 Dec.</p>
   </div>
 </section>
 
@@ -175,7 +175,7 @@ function card(i){
       </div>
     </div>
     <div class="vote">${Object.entries(V).map(([k,v])=>`<button class="vbtn ${k}" data-id="${esc(i.id)}" data-v="${k}" aria-pressed="${mv===k}" ${me?"":"disabled"}><em>${v.e}</em>${v.t}</button>`).join("")}</div>
-    <div class="tally">${me?tl:"Pick your name above to vote."}</div>
+    <div class="tally">${!me?"Pick your name above to vote.":mv?tl:"Vote to see what everyone else picked."}</div>
    </div></article>`;
 }
 
@@ -237,7 +237,7 @@ document.addEventListener("click",e=>{
   render();
   await load(); render();
   setInterval(async()=>{if(!dirty){await load();renderNames();
-    document.querySelectorAll(".card").forEach(c=>{const id=c.id.slice(2);const t=tally(id);const el=c.querySelector(".tally");if(el&&me)el.textContent=t.up+t.good+t.down?`Group so far: 👍 ${t.up} · 👌 ${t.good} · 👎 ${t.down}`:"No votes yet"})}},20000);
+    document.querySelectorAll(".card").forEach(c=>{const id=c.id.slice(2);const t=tally(id);const el=c.querySelector(".tally");if(el&&me&&myVotes()[id])el.textContent=t.up+t.good+t.down?`Group so far: 👍 ${t.up} · 👌 ${t.good} · 👎 ${t.down}`:"No votes yet"})}},20000);
 })();
 </script>
 </body>

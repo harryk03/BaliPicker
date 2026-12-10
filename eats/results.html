@@ -48,7 +48,7 @@ h2 small{font-family:Inter,sans-serif;font-size:13px;color:var(--muted);font-wei
   <p class="sub"><a href="./">← Back to voting</a> · <span class="st" id="st">Loading…</span></p>
 
   <div class="box"><b>Who's voted</b> <span class="st">(out of 18)</span><div class="who" id="who" style="margin-top:8px"></div></div>
-  <div class="box rules"><b>✅ Book it</b>: 4+ 👍 · <b>⭐ High mention</b>: 3 👍 plus at least one 👌, and no more than one 👎 · <b>🗑 Cut from Trip HQ</b>: 3+ 👎 · Everything else sits in <b>Maybe</b>.</div>
+  <div class="box rules"><b>✅ Book it</b>: 4+ 👍 · <b>⭐ High mention</b>: 3 👍 plus at least one 👌, and no more than one 👎 · <b>🗑 Cut from Trip HQ</b>: 3+ 👎, or no 👍 once 4 people have voted on it · Everything else sits in <b>Maybe</b>.</div>
 
   <div id="out"></div>
 </div>
@@ -59,7 +59,7 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 let DATA;
 function bucket(t){
   if(t.up>=4) return "yes";
-  if(t.down>=3) return "cull";
+  if(t.down>=3||(t.up+t.good+t.down>=4&&t.up===0)) return "cull";
   if(t.up===3&&t.good>=1&&t.down<=1) return "high";
   return "maybe";
 }
@@ -74,7 +74,7 @@ async function run(){
     for(const n of DATA.config.people){const v=votes[n]?.r?.[i.id];if(v){t[v]++;ppl.push(`${esc(n)} ${E[v]}`)}}
     return {i,t,ppl,b:bucket(t)};
   }).sort((a,b)=>(b.t.up*3+b.t.good-b.t.down*2)-(a.t.up*3+a.t.good-a.t.down*2));
-  const sec=[["yes","✅ Book it","4 or more 👍"],["high","⭐ High mention","3 👍 with some 👌"],["maybe","🤔 Maybe","not decided yet"],["cull","🗑 Cut from Trip HQ","3 or more 👎"]];
+  const sec=[["yes","✅ Book it","4 or more 👍"],["high","⭐ High mention","3 👍 with some 👌"],["maybe","🤔 Maybe","not decided yet"],["cull","🗑 Cut from Trip HQ","3+ 👎, or no 👍 from 4 voters"]];
   document.getElementById("out").innerHTML=sec.map(([k,h,s])=>{
     const L=rows.filter(r=>r.b===k);
     return `<section class="${k}"><h2>${h} <small>${L.length} · ${s}</small></h2>${L.length?L.map(r=>`<div class="row"><img src="${esc(r.i.images[0])}" alt=""><div><div class="nm">${esc(r.i.title)}</div><div class="meta">${esc(r.i.cuisine)} · ${esc(r.i.location)}</div><div class="ppl">${r.ppl.join("")?r.ppl.map(p=>`<span>${p}</span>`).join(""):"<span class='meta'>No votes yet</span>"}</div></div><div class="score"><span>👍 ${r.t.up}</span><span>👌 ${r.t.good}</span><span>👎 ${r.t.down}</span></div></div>`).join(""):`<div class="empty">None yet.</div>`}
