@@ -727,6 +727,146 @@
    "source": "https://www.instagram.com/reel/Dd4wrP2got1/",
    "triphq": null,
    "map": "img/map-kaja.jpg"
+  },
+  {
+   "id": "kala",
+   "zone": "uluwatu",
+   "title": "KALA Uluwatu",
+   "cuisine": "Greek-inspired grill",
+   "location": "Uluwatu · near Padang Padang",
+   "rating": "4.7",
+   "reviews": "1,882",
+   "lat": -8.8126874,
+   "lng": 115.1068307,
+   "blurb": "A Greek neighbourhood grill a short walk from Padang Padang Beach, cooking over an open fire. Relaxed, buzzy and good for sharing. The chef's background includes three-Michelin-star Arzak.",
+   "food": "Greek mezze (tzatziki, spanakopita, feta tempura), wood-fired whole fish, grilled octopus, charcoal Black Angus, tuna souvlaki, flatbreads, baklava cheesecake. Negroni and Aperol Spritz on tap.",
+   "menu": "https://kalauluwatu.com/",
+   "ig": "https://www.instagram.com/kala.uluwatu/",
+   "website": null,
+   "booking": "Walk-ins welcome, but groups of 6+ should call. Book online or on WhatsApp +62 853 3770 2422.",
+   "price": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=KALA%20Uluwatu&query_place_id=ChIJG41i6PBF0i0R8VTO1UqrbKc",
+   "suggestedBy": [
+    "Jasmine"
+   ],
+   "images": [
+    "img/kala-1.jpg",
+    "img/kala-2.jpg",
+    "img/kala-3.jpg",
+    "img/kala-4.jpg",
+    "img/kala-5.jpg",
+    "img/kala-6.jpg",
+    "img/kala-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=KALA%20Uluwatu%20Bali",
+   "igSearch": false,
+   "triphq": null,
+   "map": "img/map-kala.jpg"
+  },
+  {
+   "id": "yuki",
+   "zone": "uluwatu",
+   "title": "YUKI Uluwatu",
+   "cuisine": "Modern Japanese izakaya",
+   "location": "Uluwatu · Jl. Labuansait",
+   "rating": "4.7",
+   "reviews": "2,153",
+   "lat": -8.817091,
+   "lng": 115.0939776,
+   "blurb": "Modern Japanese izakaya using Balinese ingredients, in a big open-air space in the middle of Uluwatu. Lively, with good cocktails.",
+   "food": "Sashimi, sushi and izakaya small plates, plus bento. Heads up: there's a bottomless Christmas lunch on 25 Dec, a New Year's Eve dinner on 31 Dec, and a festive menu from 21 Dec to 4 Jan.",
+   "menu": "https://www.yuki-bali.com/menu",
+   "ig": "https://www.instagram.com/yukibali_/",
+   "website": "https://www.yuki-bali.com/",
+   "booking": "Book on their website (Reservations).",
+   "price": null,
+   "maps": "https://www.google.com/maps/place/YUKI+Uluwatu/@-8.817091,115.0939776,17z",
+   "suggestedBy": [
+    "Jasmine"
+   ],
+   "images": [
+    "img/yuki-1.jpg",
+    "img/yuki-2.jpg",
+    "img/yuki-3.jpg",
+    "img/yuki-4.jpg",
+    "img/yuki-5.jpg",
+    "img/yuki-6.jpg",
+    "img/yuki-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=YUKI%20Uluwatu%20Bali",
+   "igSearch": false,
+   "triphq": null,
+   "map": "img/map-yuki.jpg"
+  },
+  {
+   "id": "gains",
+   "zone": "uluwatu",
+   "title": "GAINS",
+   "cuisine": "Healthy build-your-own plates",
+   "location": "Bingin · Jl. Buana Sari",
+   "rating": "4.8",
+   "reviews": "652",
+   "lat": -8.8102453,
+   "lng": 115.1184103,
+   "blurb": "A healthy lunch spot in Bingin where you build your own plate. Real food with no seed oils, and good after the gym or a surf.",
+   "food": "Pick your protein (steak, chicken, fish) plus sides like sweet potato, rice, salads, eggs and avocado. Juices and desserts too, and delivery on Grab/Gojek.",
+   "menu": "https://linktr.ee/gainsuluwatu",
+   "ig": "https://www.instagram.com/gainsuluwatu/",
+   "website": null,
+   "booking": "Walk-in.",
+   "price": null,
+   "maps": "https://www.google.com/maps/search/?api=1&query=GAINS%2C%20Bingin&query_place_id=ChIJH9wNbQBF0i0R02rLVS-hDaQ",
+   "suggestedBy": [
+    "Rob"
+   ],
+   "source": "https://www.instagram.com/reel/Dc1TrALzFz0/",
+   "images": [
+    "img/gains-1.jpg",
+    "img/gains-2.jpg",
+    "img/gains-3.jpg",
+    "img/gains-4.jpg",
+    "img/gains-5.jpg",
+    "img/gains-6.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=GAINS%20Bali",
+   "igSearch": false,
+   "triphq": null,
+   "map": "img/map-gains.jpg"
+  },
+  {
+   "id": "home-by-ours",
+   "zone": "uluwatu",
+   "title": "Home by Ours",
+   "cuisine": "All-day, wood-fired & Brazilian-influenced",
+   "location": "Uluwatu · Suluban",
+   "rating": "4.6",
+   "reviews": "693",
+   "lat": -8.8194926,
+   "lng": 115.0899722,
+   "blurb": "An all-day restaurant on the road down to Suluban Beach. Breakfast through dinner, with house-baked sourdough. This is the Suluban venue, not Ours on Labuansait.",
+   "food": "Wood-fired dishes with Brazilian influences, steak plates, big salads and bowls, sourdough and good coffee.",
+   "menu": "https://oursbali.com/ours-home-by-ours-group/",
+   "ig": "https://www.instagram.com/explore/search/keyword/?q=Home%20by%20Ours%20Bali",
+   "website": null,
+   "booking": "Book ahead for dinner (Book a Table on their website).",
+   "price": null,
+   "maps": "https://www.google.com/maps/place/Home+by+Ours/@-8.8194926,115.0899722,17z",
+   "suggestedBy": [
+    "Jasmine"
+   ],
+   "images": [
+    "img/home-by-ours-1.jpg",
+    "img/home-by-ours-2.jpg",
+    "img/home-by-ours-3.jpg",
+    "img/home-by-ours-4.jpg",
+    "img/home-by-ours-5.jpg",
+    "img/home-by-ours-6.jpg",
+    "img/home-by-ours-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Home%20by%20Ours%20Bali",
+   "igSearch": true,
+   "triphq": null,
+   "map": "img/map-home-by-ours.jpg"
   }
  ]
 }
