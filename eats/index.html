@@ -79,6 +79,10 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height
 .vbtn[aria-pressed=true].good{background:var(--gold);border-color:var(--gold);color:#fff}
 .vbtn[aria-pressed=true].down{background:var(--terra);border-color:var(--terra);color:#fff}
 .vbtn:disabled{opacity:.45;cursor:not-allowed}
+.food{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:9px 11px;margin:0 0 10px;font-size:14px}
+.food b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:3px}
+.social{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.social a{font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--card)}
 .tally{font-size:13px;color:var(--muted);margin-top:8px}
 .empty{text-align:center;color:var(--muted);padding:30px 0}
 .foot{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px;align-items:center;justify-content:center;z-index:10}
@@ -98,7 +102,7 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:30px;line-height
 
 <section class="how">
   <h2>How this works</h2>
-  <p>Pick your name below, then vote on <b>every</b> restaurant. Swipe the photos, check the map, and tap one of three buttons:</p>
+  <p>Pick your name below, then vote on <b>every</b> restaurant. Swipe the photos, check what's on the menu (there's a full menu link on each one), and tap one of three buttons:</p>
   <div class="legend">
     <div><b>👍</b><span><b>Must go.</b> You really want to eat here. Save these for your favourites.</span></div>
     <div><b>👌</b><span><b>Good.</b> You like the idea and you'd happily go, but you're not desperate.</span></div>
@@ -166,11 +170,17 @@ function card(i){
     <div class="title-row"><h3>${esc(i.title)}</h3><span class="rating">★ ${esc(i.rating)} <small style="font-weight:500">(${esc(i.reviews)})</small></span></div>
     <div class="loc">${esc(i.cuisine)} · ${esc(i.location)}</div>
     <p class="blurb">${esc(i.blurb)}</p>
+    ${i.food?`<div class="food"><b>🍽 On the menu</b>${esc(i.food)}</div>`:""}
+    <div class="social">
+      <a href="${esc(i.ig)}" target="_blank" rel="noopener">📸 Instagram${i.igSearch?" (search)":""}</a>
+      <a href="${esc(i.tiktok)}" target="_blank" rel="noopener">🎵 TikTok videos</a>
+      ${i.website&&i.website!==i.menu?`<a href="${esc(i.website)}" target="_blank" rel="noopener">🌐 Website</a>`:""}
+    </div>
     <div class="locrow">
       ${i.map?`<a class="minimap" href="${esc(i.maps)}" target="_blank" rel="noopener"><img src="${esc(i.map)}" alt="Map showing where ${esc(i.title)} is" loading="lazy"></a>`:""}
       <div class="links">
         <a href="${esc(i.maps)}" target="_blank" rel="noopener">📍 Google Maps<br><small>Reviews, photos, directions</small></a>
-        ${i.website?`<a href="${esc(i.website)}" target="_blank" rel="noopener">🌐 Website / menu</a>`:""}
+        ${i.menu?`<a href="${esc(i.menu)}" target="_blank" rel="noopener">📖 Full menu</a>`:`<a href="${esc(i.maps)}" target="_blank" rel="noopener">📖 Menu photos<br><small>On Google Maps</small></a>`}
         <small>🔴 this restaurant · ⚪ others on the list</small>
       </div>
     </div>

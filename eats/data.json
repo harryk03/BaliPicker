@@ -25,9 +25,19 @@
    "triphq": "f2dd51e4-3537-4d83-8fe7-99e24436a21d",
    "images": [
     "img/avli-1.jpg",
-    "img/avli-2.jpg"
+    "img/avli-2.jpg",
+    "img/avli-3.jpg",
+    "img/avli-4.jpg",
+    "img/avli-5.jpg",
+    "img/avli-6.jpg",
+    "img/avli-7.jpg"
    ],
-   "map": "img/map-avli.jpg"
+   "map": "img/map-avli.jpg",
+   "food": "Wood-fired pita with dips (tzatziki, hummus), wagyu gyros, whole sea bream, grilled meats and seafood. Built for sharing.",
+   "menu": "https://avlibali.com/menu/",
+   "ig": "https://www.instagram.com/avlibali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=AVLI%20Bali"
   },
   {
    "id": "barny-smash-burger",
@@ -45,9 +55,18 @@
    "triphq": "03c6c3e5-5d71-4985-943e-b478f285ef99",
    "images": [
     "img/barny-smash-burger-1.jpg",
-    "img/barny-smash-burger-2.jpg"
+    "img/barny-smash-burger-2.jpg",
+    "img/barny-smash-burger-3.jpg",
+    "img/barny-smash-burger-4.jpg",
+    "img/barny-smash-burger-5.jpg",
+    "img/barny-smash-burger-6.jpg"
    ],
-   "map": "img/map-barny-smash-burger.jpg"
+   "map": "img/map-barny-smash-burger.jpg",
+   "food": "Single and double smash burgers with fries. Quick and casual, and on Grab/Gojek for delivery.",
+   "menu": "https://linktr.ee/barnysmashburger",
+   "ig": "https://www.instagram.com/barnysmashburger/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=BARNY%20Smash%20Burger%20Bali"
   },
   {
    "id": "casa-tua",
@@ -66,9 +85,18 @@
    "images": [
     "img/casa-tua-1.jpg",
     "img/casa-tua-2.jpg",
-    "img/casa-tua-3.jpg"
+    "img/casa-tua-3.jpg",
+    "img/casa-tua-4.jpg",
+    "img/casa-tua-5.jpg",
+    "img/casa-tua-6.jpg",
+    "img/casa-tua-7.jpg"
    ],
-   "map": "img/map-casa-tua.jpg"
+   "map": "img/map-casa-tua.jpg",
+   "food": "Indonesian classics: gulai ayam (chicken curry), mie goreng, spring rolls, eggplant sambal, lemongrass skewers.",
+   "menu": "https://casa-tua-canggu.qr2order.net/",
+   "ig": "https://www.instagram.com/explore/search/keyword/?q=Casa%20Tua%20Bali",
+   "igSearch": true,
+   "tiktok": "https://www.tiktok.com/search?q=Casa%20Tua%20Bali"
   },
   {
    "id": "fire-at-w-bali",
@@ -86,15 +114,24 @@
    "triphq": "452d9744-a592-4626-ba7b-7fa4e0f9e511",
    "images": [
     "img/fire-at-w-bali-1.jpg",
-    "img/fire-at-w-bali-2.jpg"
+    "img/fire-at-w-bali-2.jpg",
+    "img/fire-at-w-bali-3.jpg",
+    "img/fire-at-w-bali-4.jpg",
+    "img/fire-at-w-bali-5.jpg",
+    "img/fire-at-w-bali-6.jpg"
    ],
-   "map": "img/map-fire-at-w-bali.jpg"
+   "map": "img/map-fire-at-w-bali.jpg",
+   "food": "Lombok oysters, wagyu tartare, wood-fired steaks (Black Angus, Wagyu rib eye), dry-aged duck, Papuan tiger prawns.",
+   "menu": "https://www.firerestaurantbali.com/our-menus",
+   "ig": "https://www.instagram.com/fireseminyak/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=FIRE%20at%20W%20Bali%20Bali"
   },
   {
    "id": "jade-by-todd-english",
    "zone": "canggu",
    "title": "Jade by Todd English",
-   "cuisine": "Italian-Mediterranean",
+   "cuisine": "Asian fusion",
    "location": "Canggu · Berawa",
    "rating": "4.6",
    "reviews": "770",
@@ -107,9 +144,17 @@
    "images": [
     "img/jade-by-todd-english-1.jpg",
     "img/jade-by-todd-english-2.jpg",
-    "img/jade-by-todd-english-3.jpg"
+    "img/jade-by-todd-english-3.jpg",
+    "img/jade-by-todd-english-4.jpg",
+    "img/jade-by-todd-english-5.jpg",
+    "img/jade-by-todd-english-6.jpg"
    ],
-   "map": "img/map-jade-by-todd-english.jpg"
+   "map": "img/map-jade-by-todd-english.jpg",
+   "food": "Asian-fusion sharing plates: Peking duck bolognese, beef tartare rendang, miso black cod, yellow curry prawn tempura.",
+   "menu": "https://drive.google.com/file/d/1NyqdwAV_X7ikcf8Ba_ZbU9fpSjesoeiS/view",
+   "ig": "https://www.instagram.com/jade.bytoddenglish/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Jade%20by%20Todd%20English%20Bali"
   },
   {
    "id": "la-baracca",
@@ -128,19 +173,28 @@
    "images": [
     "img/la-baracca-1.jpg",
     "img/la-baracca-2.jpg",
-    "img/la-baracca-3.jpg"
+    "img/la-baracca-3.jpg",
+    "img/la-baracca-4.jpg",
+    "img/la-baracca-5.jpg",
+    "img/la-baracca-6.jpg",
+    "img/la-baracca-7.jpg"
    ],
-   "map": "img/map-la-baracca.jpg"
+   "map": "img/map-la-baracca.jpg",
+   "food": "Wood-fired pizza (try the burrata pizza), handmade pasta, truffle pasta, tiramisu. Good vegan options, and a limoncello after dinner.",
+   "menu": "https://www.chope.co/bali-restaurants/restaurant/la-baracca-bali-canggu?lang=en_US",
+   "ig": "https://www.instagram.com/explore/search/keyword/?q=La%20Baracca%20Bali",
+   "igSearch": true,
+   "tiktok": "https://www.tiktok.com/search?q=La%20Baracca%20Bali"
   },
   {
    "id": "la-santa-rosa",
    "zone": "uluwatu",
    "title": "La Santa Rosa",
-   "cuisine": "Resort dining",
+   "cuisine": "All-day dining at a boutique resort",
    "location": "Pecatu, near Dash Gym",
    "rating": "4.8",
    "reviews": "526",
-   "blurb": "Restaurant at a boutique resort in Pecatu, a short ride from Dash Gym. Quieter and more relaxed than the cliff spots.",
+   "blurb": "Restaurant at a boutique resort in Pecatu, a short ride from Dash Gym. Quieter and more relaxed than the cliff spots. Visitors pay a minimum spend.",
    "lat": -8.8036327,
    "lng": 115.1322842,
    "maps": "https://www.google.com/maps/place/La+Santa+Rosa/@-8.8036327,115.1322842,17z/data=!3m1!4b1!4m9!3m8!1s0x2dd2453217cfa695:0x435feeed07756a3d!5m2!4m1!1i2!8m2!3d-8.8036327!4d115.1322842!16s%2Fg%2F11w1v5j4g2?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
@@ -148,19 +202,27 @@
    "triphq": "d6a8bab7-1855-48c1-a8ba-a8d22b6d1c41",
    "images": [
     "img/la-santa-rosa-1.jpg",
-    "img/la-santa-rosa-2.jpg"
+    "img/la-santa-rosa-2.jpg",
+    "img/la-santa-rosa-3.jpg",
+    "img/la-santa-rosa-4.jpg",
+    "img/la-santa-rosa-5.jpg"
    ],
-   "map": "img/map-la-santa-rosa.jpg"
+   "map": "img/map-la-santa-rosa.jpg",
+   "food": "All-day menu: lobster roll, prawn spaghetti, grilled octopus, wagyu cheeseburger, butcher's steak, tuna poke. Brunch until noon.",
+   "menu": "https://lasantarosa-bali.com/dine/",
+   "ig": "https://www.instagram.com/lasantarosa.bali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=La%20Santa%20Rosa%20Bali"
   },
   {
    "id": "lima-bay",
    "zone": "canggu",
    "title": "Lima Bay",
-   "cuisine": "Healthy all-day dining",
+   "cuisine": "Pool club, brunch & lunch",
    "location": "Canggu · Pererenan",
    "rating": "4.6",
    "reviews": "642",
-   "blurb": "Breezy white beach-club-style spot for healthy brunch and lunch. Hosts house and disco Saturdays.",
+   "blurb": "A white, breezy pool club set in the rice fields. A day of food, cocktails and the pool, with DJs and Saturday house-and-disco parties.",
    "lat": -8.6369018,
    "lng": 115.1425054,
    "maps": "https://www.google.com/maps/place/Lima+Bay/@-8.6369018,115.1425054,17z/data=!3m1!4b1!4m6!3m5!1s0x2dd23999644a4f13:0x44e5b605d93d6b3d!8m2!3d-8.6369018!4d115.1425054!16s%2Fg%2F11swmdzbzs?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D",
@@ -169,9 +231,18 @@
    "images": [
     "img/lima-bay-1.jpg",
     "img/lima-bay-2.jpg",
-    "img/lima-bay-3.jpg"
+    "img/lima-bay-3.jpg",
+    "img/lima-bay-4.jpg",
+    "img/lima-bay-5.jpg",
+    "img/lima-bay-6.jpg",
+    "img/lima-bay-7.jpg"
    ],
-   "map": "img/map-lima-bay.jpg"
+   "map": "img/map-lima-bay.jpg",
+   "food": "Brunch and lunch by the pool: the salmon stack, seafood paella, bowls and cocktails.",
+   "menu": "https://drive.google.com/file/d/1oP1NOUvTxCL8-vawnb9_CJOaDT5mp9Jk/view",
+   "ig": "https://www.instagram.com/limabay.bali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Lima%20Bay%20Bali"
   },
   {
    "id": "luma",
@@ -190,9 +261,18 @@
    "images": [
     "img/luma-1.jpg",
     "img/luma-2.jpg",
-    "img/luma-3.jpg"
+    "img/luma-3.jpg",
+    "img/luma-4.jpg",
+    "img/luma-5.jpg",
+    "img/luma-6.jpg",
+    "img/luma-7.jpg"
    ],
-   "map": "img/map-luma.jpg"
+   "map": "img/map-luma.jpg",
+   "food": "Mediterranean: hand-rolled pasta, fresh bread, whole fish over the wood fire. The Chef's Choice menu with matching wines gets raves.",
+   "menu": "http://www.lumabali.com/",
+   "ig": "https://www.instagram.com/luma.bali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Luma%20Bali"
   },
   {
    "id": "malini-uluwatu",
@@ -210,15 +290,24 @@
    "triphq": "1327dc3d-b82e-4b7d-ab52-0c22f3b8576b",
    "images": [
     "img/malini-uluwatu-1.jpg",
-    "img/malini-uluwatu-2.jpg"
+    "img/malini-uluwatu-2.jpg",
+    "img/malini-uluwatu-3.jpg",
+    "img/malini-uluwatu-4.jpg",
+    "img/malini-uluwatu-5.jpg",
+    "img/malini-uluwatu-6.jpg"
    ],
-   "map": "img/map-malini-uluwatu.jpg"
+   "map": "img/map-malini-uluwatu.jpg",
+   "food": "Huge menu (200+ items): grilled seafood and platters, Indonesian favourites like nasi and mie goreng, and sunset cocktails.",
+   "menu": "https://maliniuluwatu.online/menu",
+   "ig": "https://www.instagram.com/maliniuluwatubali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Malini%20Uluwatu%20Bali"
   },
   {
    "id": "mana-uluwatu",
    "zone": "uluwatu",
    "title": "Mana Uluwatu",
-   "cuisine": "Restaurant & bar, ocean views",
+   "cuisine": "Chino-Latino, ocean views",
    "location": "Uluwatu",
    "rating": "4.5",
    "reviews": "3,189",
@@ -231,9 +320,18 @@
    "images": [
     "img/mana-uluwatu-1.jpg",
     "img/mana-uluwatu-2.jpg",
-    "img/mana-uluwatu-3.jpg"
+    "img/mana-uluwatu-3.jpg",
+    "img/mana-uluwatu-4.jpg",
+    "img/mana-uluwatu-5.jpg",
+    "img/mana-uluwatu-6.jpg",
+    "img/mana-uluwatu-7.jpg"
    ],
-   "map": "img/map-mana-uluwatu.jpg"
+   "map": "img/map-mana-uluwatu.jpg",
+   "food": "Chino-Latino: tacos, tuna nachos, octopus, crab omelette, crispy pork belly. Smart casual dress, with sunset parties on Fridays.",
+   "menu": "https://uluwatusurfvillas.com/restaurant/",
+   "ig": "https://www.instagram.com/explore/search/keyword/?q=Mana%20Uluwatu%20Bali",
+   "igSearch": true,
+   "tiktok": "https://www.tiktok.com/search?q=Mana%20Uluwatu%20Bali"
   },
   {
    "id": "masonry-uluwatu",
@@ -252,9 +350,18 @@
    "images": [
     "img/masonry-uluwatu-1.jpg",
     "img/masonry-uluwatu-2.jpg",
-    "img/masonry-uluwatu-3.jpg"
+    "img/masonry-uluwatu-3.jpg",
+    "img/masonry-uluwatu-4.jpg",
+    "img/masonry-uluwatu-5.jpg",
+    "img/masonry-uluwatu-6.jpg",
+    "img/masonry-uluwatu-7.jpg"
    ],
-   "map": "img/map-masonry-uluwatu.jpg"
+   "map": "img/map-masonry-uluwatu.jpg",
+   "food": "Wood-fired flatbread, lamb kleftiko, 48-hour slow-cooked beef ribs, charcoal chicken, swordfish, house charcuterie, bread pudding.",
+   "menu": "https://masonrybali.com/uluwatu/menu",
+   "ig": "https://www.instagram.com/masonry.bali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=MASONRY%20Uluwatu%20Bali"
   },
   {
    "id": "osteria-luna",
@@ -273,15 +380,23 @@
    "images": [
     "img/osteria-luna-1.jpg",
     "img/osteria-luna-2.jpg",
-    "img/osteria-luna-3.jpg"
+    "img/osteria-luna-3.jpg",
+    "img/osteria-luna-4.jpg",
+    "img/osteria-luna-5.jpg",
+    "img/osteria-luna-6.jpg"
    ],
-   "map": "img/map-osteria-luna.jpg"
+   "map": "img/map-osteria-luna.jpg",
+   "food": "Focaccia, burrata, pizzetta, squid-ink spaghetti with lobster, beef ragu pappardelle, rigatoni alla vodka, plus spritz aperitivo. Closed Mondays.",
+   "menu": "https://osterialunabali.com/menu",
+   "ig": "https://www.instagram.com/osterialuna/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Osteria%20Luna%20Bali"
   },
   {
    "id": "pala-kempinski",
    "zone": "other",
    "title": "Pala (Kempinski)",
-   "cuisine": "Rooftop, local & international",
+   "cuisine": "International buffet & rooftop bar",
    "location": "Nusa Dua",
    "rating": "4.6",
    "reviews": "329",
@@ -293,15 +408,24 @@
    "triphq": "11921d5e-87fa-4009-a935-43eb0b6e82bf",
    "images": [
     "img/pala-kempinski-1.jpg",
-    "img/pala-kempinski-2.jpg"
+    "img/pala-kempinski-2.jpg",
+    "img/pala-kempinski-3.jpg",
+    "img/pala-kempinski-4.jpg",
+    "img/pala-kempinski-5.jpg",
+    "img/pala-kempinski-6.jpg"
    ],
-   "map": "img/map-pala-kempinski.jpg"
+   "map": "img/map-pala-kempinski.jpg",
+   "food": "Big international buffet with live cooking stations and Indian specialties. Known for its Sunday brunch, with a rooftop bar upstairs.",
+   "menu": "https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/pala-restaurant-rooftop-bar",
+   "ig": "https://www.instagram.com/kempinskibali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Pala%20%28Kempinski%29%20Bali"
   },
   {
    "id": "teja-uluwatu",
    "zone": "uluwatu",
    "title": "Teja Uluwatu",
-   "cuisine": "Restaurant & sunset",
+   "cuisine": "Open-fire grill & seafood",
    "location": "Uluwatu",
    "rating": "4.6",
    "reviews": "1,285",
@@ -314,15 +438,24 @@
    "images": [
     "img/teja-uluwatu-1.jpg",
     "img/teja-uluwatu-2.jpg",
-    "img/teja-uluwatu-3.jpg"
+    "img/teja-uluwatu-3.jpg",
+    "img/teja-uluwatu-4.jpg",
+    "img/teja-uluwatu-5.jpg",
+    "img/teja-uluwatu-6.jpg",
+    "img/teja-uluwatu-7.jpg"
    ],
-   "map": "img/map-teja-uluwatu.jpg"
+   "map": "img/map-teja-uluwatu.jpg",
+   "food": "Cooked over fire: oysters, caviar bumps, wagyu skewers, tuna crudo, BBQ octopus, dry-aged snapper and tuna, steaks. Rooftop bar.",
+   "menu": "https://www.tejauluwatu.com/s/225DINNER-MENU.pdf",
+   "ig": "https://www.instagram.com/teja_uluwatu/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Teja%20Uluwatu%20Bali"
   },
   {
    "id": "vore",
    "zone": "canggu",
    "title": "Vore",
-   "cuisine": "Steak bar & grill",
+   "cuisine": "Open-fire steakhouse",
    "location": "Canggu · Berawa",
    "rating": "4.9",
    "reviews": "513",
@@ -335,15 +468,24 @@
    "images": [
     "img/vore-1.jpg",
     "img/vore-2.jpg",
-    "img/vore-3.jpg"
+    "img/vore-3.jpg",
+    "img/vore-4.jpg",
+    "img/vore-5.jpg",
+    "img/vore-6.jpg",
+    "img/vore-7.jpg"
    ],
-   "map": "img/map-vore.jpg"
+   "map": "img/map-vore.jpg",
+   "food": "Open-fire steakhouse: dry-aged ribeye, a 5-course 'Carni-Vore' chef's menu, tuna crudo, lamb gnocchi, basque cheesecake.",
+   "menu": "https://drive.google.com/drive/folders/1Bmx9oMRgXtzeNwzXeysrtRVm2f_4iCuh",
+   "ig": "https://www.instagram.com/vore.canggu/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Vore%20Bali"
   },
   {
    "id": "woods-pererenan",
    "zone": "canggu",
    "title": "Woods Pererenan",
-   "cuisine": "Modern, local ingredients",
+   "cuisine": "Mediterranean",
    "location": "Canggu · Pererenan",
    "rating": "4.7",
    "reviews": "3,888",
@@ -356,9 +498,18 @@
    "images": [
     "img/woods-pererenan-1.jpg",
     "img/woods-pererenan-2.jpg",
-    "img/woods-pererenan-3.jpg"
+    "img/woods-pererenan-3.jpg",
+    "img/woods-pererenan-4.jpg",
+    "img/woods-pererenan-5.jpg",
+    "img/woods-pererenan-6.jpg",
+    "img/woods-pererenan-7.jpg"
    ],
-   "map": "img/map-woods-pererenan.jpg"
+   "map": "img/map-woods-pererenan.jpg",
+   "food": "Black Angus striploin, braised beef chuck, chicken à la vanille, crispy rolled zucchini; salmon croissant for brunch.",
+   "menu": "https://woodsbali.com/menu/",
+   "ig": "https://www.instagram.com/woodsbali/",
+   "igSearch": false,
+   "tiktok": "https://www.tiktok.com/search?q=Woods%20Pererenan%20Bali"
   },
   {
    "id": "yeshi",
@@ -377,9 +528,18 @@
    "images": [
     "img/yeshi-1.jpg",
     "img/yeshi-2.jpg",
-    "img/yeshi-3.jpg"
+    "img/yeshi-3.jpg",
+    "img/yeshi-4.jpg",
+    "img/yeshi-5.jpg",
+    "img/yeshi-6.jpg",
+    "img/yeshi-7.jpg"
    ],
-   "map": "img/map-yeshi.jpg"
+   "map": "img/map-yeshi.jpg",
+   "food": "Night-market style Chinese: dumplings and bao, shared plates and cocktails.",
+   "menu": null,
+   "ig": "https://www.instagram.com/explore/search/keyword/?q=YESHI%20Bali",
+   "igSearch": true,
+   "tiktok": "https://www.tiktok.com/search?q=YESHI%20Bali"
   }
  ]
 }
