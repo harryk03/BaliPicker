@@ -66,7 +66,9 @@
    "menu": "https://linktr.ee/barnysmashburger",
    "ig": "https://www.instagram.com/barnysmashburger/",
    "igSearch": false,
-   "tiktok": "https://www.tiktok.com/search?q=BARNY%20Smash%20Burger%20Bali"
+   "tiktok": "https://www.tiktok.com/search?q=BARNY%20Smash%20Burger%20Bali",
+   "culled": true,
+   "culledNote": "Removed by Harry on 11 Dec"
   },
   {
    "id": "casa-tua",
@@ -871,6 +873,70 @@
    "igSearch": true,
    "triphq": null,
    "map": "img/map-home-by-ours.jpg"
+  },
+  {
+   "id": "deli-canggu",
+   "zone": "canggu",
+   "title": "Deli (sandwich bar)",
+   "cuisine": "Sandwiches & coffee",
+   "location": "Canggu · Jl. Nelayan (also in Uluwatu)",
+   "rating": "4.7",
+   "reviews": "663",
+   "lat": -8.6585145,
+   "lng": 115.1343206,
+   "blurb": "A lively neighbourhood sandwich bar with proper coffee. An easy lunch or post-surf feed. There's a Canggu shop and a newer one in Uluwatu, so it works for both legs of the trip.",
+   "food": "Loaded hot sandwiches and melts, fried-chicken burgers, coffee and pastries. Open 6am–6pm, and on Grab/GoFood.",
+   "menu": "https://www.delisandwich.id/",
+   "ig": "https://www.instagram.com/delisandwich.id/",
+   "website": null,
+   "booking": "Walk-in.",
+   "price": null,
+   "maps": "https://www.google.com/maps/place/Deli+Canggu/@-8.6585145,115.1343206,17z",
+   "triphq": "1b4c065a-d520-4c06-b550-52832287b9b0",
+   "images": [
+    "img/deli-canggu-1.jpg",
+    "img/deli-canggu-2.jpg",
+    "img/deli-canggu-3.jpg",
+    "img/deli-canggu-4.jpg",
+    "img/deli-canggu-5.jpg",
+    "img/deli-canggu-6.jpg",
+    "img/deli-canggu-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Deli%20Bali",
+   "igSearch": false,
+   "map": "img/map-deli-canggu.jpg"
+  },
+  {
+   "id": "da-maria",
+   "zone": "canggu",
+   "title": "Da Maria",
+   "cuisine": "Italian, pizza & pasta",
+   "location": "Seminyak · Petitenget",
+   "rating": "4.5",
+   "reviews": "2,833",
+   "lat": -8.671829,
+   "lng": 115.16227,
+   "blurb": "A big, buzzy Italian in Petitenget: wood-fired pizza and pasta for dinner, and it turns into a party later in the night.",
+   "food": "Wood-fired pizza and pasta, with spritzes and cocktails. It turns into a party later in the night.",
+   "menu": "http://www.damariabali.com/",
+   "ig": "https://www.instagram.com/damariabali/",
+   "website": null,
+   "booking": "Book ahead for dinner, especially on party nights.",
+   "price": null,
+   "maps": "https://maps.app.goo.gl/VWhHcAJnGiRo9Jev7",
+   "triphq": "24b8ad6f-520e-4187-9ade-d62bd24bf4a9",
+   "images": [
+    "img/da-maria-1.jpg",
+    "img/da-maria-2.jpg",
+    "img/da-maria-3.jpg",
+    "img/da-maria-4.jpg",
+    "img/da-maria-5.jpg",
+    "img/da-maria-6.jpg",
+    "img/da-maria-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Da%20Maria%20Bali",
+   "igSearch": false,
+   "map": "img/map-da-maria.jpg"
   }
  ]
 }
