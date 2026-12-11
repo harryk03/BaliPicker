@@ -173,7 +173,7 @@ function card(i){
     <div class="title-row"><h3>${esc(i.title)}</h3><span class="rating">★ ${esc(i.rating)} <small style="font-weight:500">(${esc(i.reviews)})</small></span></div>
     <div class="loc">${esc(i.cuisine)} · ${esc(i.location)}</div>
     <p class="blurb">${esc(i.blurb)}</p>
-    ${i.suggestedBy?`<div class="sugg">💬 Suggested by ${esc(i.suggestedBy.join(" & "))}${i.source?` · <a href="${esc(i.source)}" target="_blank" rel="noopener">see the reel</a>`:""}</div>`:""}
+    ${i.suggestedBy?`<div class="sugg">💬 Suggested by ${esc(i.suggestedBy.join(" & "))}${(i.sources||[]).map((u,n)=>` · <a href="${esc(u)}" target="_blank" rel="noopener">${n?"another post":"see the reel"}</a>`).join("")}</div>`:""}
     ${i.food?`<div class="food"><b>🍽 On the menu</b>${esc(i.food)}${i.price?`<span class="pr">💰 ${esc(i.price)}</span>`:""}${i.booking?`<span class="pr">📅 ${esc(i.booking)}</span>`:""}</div>`:""}
     <div class="social">
       <a href="${esc(i.ig)}" target="_blank" rel="noopener">📸 Instagram${i.igSearch?" (search)":""}</a>
