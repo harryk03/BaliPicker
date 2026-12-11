@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Hippie Fish Pererenan Beach",
+  "category": "restaurant",
+  "address": "Jl. Pantai Pererenan No.171, Pererenan, Mengwi, Badung, Bali 80361",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Hippie+Fish+Pererenan+Beach",
+  "lat": -8.6518656,
+  "lng": 115.1216538,
+  "website": "https://hippie-fish.com/",
+  "phone": null,
+  "notes": "Mediterranean seafood & rooftop bar on Pererenan Beach. Suggested by Rob. Calamari fritti, grilled octopus, tuna crudo, lobster roll, spaghetti vongole, seafood platters. Heads up: there's a festive menu all December, and on NYE it's open until 2am with a DJ from 10pm. Book sunset tables early.",
+  "cover_photo": "https://harryk03.github.io/BaliPicker/eats/img/hippie-fish-1.jpg"
+ },
+ {
+  "name": "burnt at Ulu Cliffhouse",
+  "category": "restaurant",
+  "address": "Jl. Labuansait No.315, Pecatu, Uluwatu, Bali 80361",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=burnt+at+Ulu+Cliffhouse",
+  "lat": -8.8138689,
+  "lng": 115.0915443,
+  "website": "https://www.ulucliffhouse.com/burnt-restaurant",
+  "phone": null,
+  "notes": "Coastal fire dining at Ulu Cliffhouse, open 4pm–11pm. Suggested by Rob. Flores oysters, grilled king prawns, whole coral grouper, Bali coast octopus, scallops, burrata, house sourdough, and Angus striploin, ribeye or tenderloin.",
+  "cover_photo": "https://harryk03.github.io/BaliPicker/eats/img/burnt-1.jpg"
+ }
+]

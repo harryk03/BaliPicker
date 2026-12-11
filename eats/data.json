@@ -963,6 +963,84 @@
    "tiktok": "https://www.tiktok.com/search?q=Da%20Maria%20Bali",
    "igSearch": false,
    "map": "img/map-da-maria.jpg"
+  },
+  {
+   "id": "hippie-fish",
+   "zone": "canggu",
+   "title": "Hippie Fish",
+   "cuisine": "Mediterranean seafood & rooftop bar",
+   "location": "Canggu · Pererenan Beach",
+   "rating": "4.7",
+   "reviews": "1,338",
+   "lat": -8.6518656,
+   "lng": 115.1216538,
+   "blurb": "A Mediterranean seafood restaurant right on Pererenan Beach, with a rooftop bar for sunset cocktails and an air-conditioned dining room upstairs.",
+   "food": "Calamari fritti, grilled octopus, tuna crudo, lobster roll, spaghetti vongole, seafood platters. Heads up: there's a festive menu all December, and on NYE it's open until 2am with a DJ from 10pm. Book sunset tables early.",
+   "menu": "https://hippie-fish.com/menu/",
+   "ig": "https://www.instagram.com/hippiefishbali/",
+   "website": "https://hippie-fish.com/",
+   "booking": "Book ahead for sunset (Book Now on their website).",
+   "price": "Most starters about IDR 80–175k (A$8–17)",
+   "maps": "https://www.google.com/maps/search/?api=1&query=Hippie+Fish+Pererenan+Beach",
+   "suggestedBy": [
+    "Rob"
+   ],
+   "sources": [
+    "https://www.instagram.com/p/DgKa77rn-TP/"
+   ],
+   "images": [
+    "img/hippie-fish-1.jpg",
+    "img/hippie-fish-2.jpg",
+    "img/hippie-fish-3.jpg",
+    "img/hippie-fish-4.jpg",
+    "img/hippie-fish-5.jpg",
+    "img/hippie-fish-6.jpg",
+    "img/hippie-fish-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Hippie%20Fish%20Bali",
+   "igSearch": false,
+   "triphq": null,
+   "source": "https://www.instagram.com/p/DgKa77rn-TP/",
+   "map": "img/map-hippie-fish.jpg"
+  },
+  {
+   "id": "burnt",
+   "zone": "uluwatu",
+   "title": "burnt at Ulu Cliffhouse",
+   "cuisine": "Coastal fire dining, seafood",
+   "location": "Uluwatu · Ulu Cliffhouse",
+   "rating": "4.9",
+   "reviews": "462",
+   "lat": -8.8138689,
+   "lng": 115.0915443,
+   "blurb": "The new fire-cooking restaurant at Ulu Cliffhouse, with an open fire kitchen, a cliffside lounge and a sunset terrace over the ocean. Open daily from 4pm to 11pm.",
+   "food": "Flores oysters, grilled king prawns, whole coral grouper, Bali coast octopus, scallops, burrata, house sourdough, and Angus striploin, ribeye or tenderloin.",
+   "menu": "https://www.ulucliffhouse.com/s/01102026-UCH_Main-Menu_Sunset-Terrace_Burnt.pdf",
+   "ig": "https://www.instagram.com/ulucliffhouse/",
+   "website": "https://www.ulucliffhouse.com/burnt-restaurant",
+   "booking": "Reserve on the Ulu Cliffhouse website, and ask for the sunset terrace.",
+   "price": "Plates about IDR 85–275k (A$8–27); steaks IDR 600–850k",
+   "maps": "https://www.google.com/maps/search/?api=1&query=burnt+at+Ulu+Cliffhouse",
+   "suggestedBy": [
+    "Rob"
+   ],
+   "sources": [
+    "https://www.instagram.com/p/DgKa77rn-TP/"
+   ],
+   "images": [
+    "img/burnt-1.jpg",
+    "img/burnt-2.jpg",
+    "img/burnt-3.jpg",
+    "img/burnt-4.jpg",
+    "img/burnt-5.jpg",
+    "img/burnt-6.jpg",
+    "img/burnt-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=burnt%20at%20Ulu%20Cliffhouse%20Bali",
+   "igSearch": false,
+   "triphq": null,
+   "source": "https://www.instagram.com/p/DgKa77rn-TP/",
+   "map": "img/map-burnt.jpg"
   }
  ]
 }
