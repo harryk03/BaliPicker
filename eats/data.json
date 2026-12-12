@@ -1041,6 +1041,41 @@
    "triphq": null,
    "source": "https://www.instagram.com/p/DgKa77rn-TP/",
    "map": "img/map-burnt.jpg"
+  },
+  {
+   "id": "akasa",
+   "zone": "uluwatu",
+   "title": "AKASA (Jumeirah Bali)",
+   "cuisine": "Flame-grilled, Asian twist, clifftop",
+   "location": "Uluwatu · Jumeirah Bali, Pecatu",
+   "rating": "4.5",
+   "reviews": "481",
+   "lat": -8.7985193,
+   "lng": 115.1184428,
+   "blurb": "The clifftop restaurant and bar at the Jumeirah Bali resort, with a big terrace and fire pits looking out over the ocean at sunset. A dress-up night out.",
+   "food": "Wood-fire-grilled seafood and meats with an Asian twist. Google highlights the seared scallops with lime, the edamame and a gold-leaf cheesecake.",
+   "menu": "https://www.jumeirah.com/en/stay/bali/jumeirah-bali/dining/akasa",
+   "ig": "https://www.instagram.com/akasa.bali/",
+   "website": null,
+   "booking": "Reservations required (Jumeirah website or Chope). Opens 12pm.",
+   "price": "From about IDR 250k (A$25) each",
+   "maps": "https://share.google/eUZB3TJvmHiLL2lBH",
+   "suggestedBy": [
+    "Harry"
+   ],
+   "images": [
+    "img/akasa-1.jpg",
+    "img/akasa-2.jpg",
+    "img/akasa-3.jpg",
+    "img/akasa-4.jpg",
+    "img/akasa-5.jpg",
+    "img/akasa-6.jpg",
+    "img/akasa-7.jpg"
+   ],
+   "tiktok": "https://www.tiktok.com/search?q=Akasa%20Jumeirah%20Bali",
+   "igSearch": false,
+   "triphq": null,
+   "map": "img/map-akasa.jpg"
   }
  ]
 }
