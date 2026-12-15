@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+  {r:"pala",d:"Tue 29 Dec",blocks:[["7:00","10:00"]],checked:true},
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -43,6 +43,7 @@ select{margin-top:6px;padding:5px 8px;border-radius:8px;border:1px solid var(--l
   <div class="kicker">Bali trip · Table for 5</div>
   <h1>Pick a night</h1>
   <p class="sub">Our top two from the vote. Tick every night that works for you, and pick a time if you care. Most ticks wins. Nothing is booked yet. <a href="results.html">Vote results</a></p>
+  <p class="sub" style="font-size:13px">Times are a guide only. I checked both booking sites for 5 people on 15 Dec, but tables come and go, so the real booking may move by 15 to 30 minutes. Pick what feels best.</p>
 
   <b>Who are you?</b>
   <div class="names" id="names"></div>
@@ -59,7 +60,7 @@ const P="bali-book:";
 const CHECKED="15 Dec";
 const R={
   rockfish:{name:"Rockfish Uluwatu",img:"img/rockfish-1.jpg",area:"Uluwatu clifftop grotto",note:"Dining tables, min spend Rp 500k each. Cliff-edge rows were full.",url:"https://rockfish-cliffside.com/book"},
-  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Dinner tables from 7 PM. TableCheck showed the first free times each night, so later ones may be open too.",url:"https://www.tablecheck.com/en/pala-restaurant-and-rooftop-bar/reserve/experiences"}
+  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Dinner tables from 7 PM. The first time each night was free on 15 Dec; later times are a guide.",url:"https://www.tablecheck.com/en/pala-restaurant-and-rooftop-bar/reserve/experiences"}
 };
 // Free blocks per night (times are when the table starts). checked:false = not confirmed.
 const OPTS=[
