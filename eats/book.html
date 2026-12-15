@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bali Eats · Pick a night</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5efe3;--card:#fffdf8;--ink:#1e2722;--muted:#6c6f66;--line:#e4d9c6;--green:#2e5b48;--green-soft:#e2ece4;--terra:#c4613a;--gold:#b88a1c;--gold-soft:#f5ebcc}
+@media (prefers-color-scheme:dark){:root{--bg:#151a17;--card:#1e2420;--ink:#ece6da;--muted:#9a9d94;--line:#2f3731;--green:#7fb89b;--green-soft:#22332a;--terra:#e48a63;--gold:#e0b84a;--gold-soft:#3a3220}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
+a{color:var(--green)}
+.wrap{max-width:720px;margin:0 auto;padding:20px 16px 60px}
+h1{font-family:Fraunces,Georgia,serif;font-weight:650;font-size:28px;margin:4px 0 6px}
+h2{font-family:Fraunces,Georgia,serif;font-size:19px;margin:20px 0 8px}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--terra);font-weight:600}
+.sub,.st,.meta{color:var(--muted)}
+.sub{margin:0 0 12px}.st,.meta{font-size:12.5px}
+.names{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
+.name{padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.name[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.rest{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:8px}
+.rest img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.rest b{font-size:16px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.opt.lead{border-color:var(--gold);background:var(--gold-soft)}
+.opt .top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.opt .when{font-weight:700}
+.btn{padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.btn[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.btn:disabled{opacity:.5;cursor:default}
+select{margin-top:6px;padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px Inter,sans-serif}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 7px;border-radius:7px;background:var(--bg);border:1px solid var(--line);margin-left:6px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Bali trip · Table for 5</div>
+  <h1>Pick a night</h1>
+  <p class="sub">Our top two from the vote. Tick every night that works for you, and pick a time if you care. Most ticks wins. Nothing is booked yet. <a href="results.html">Vote results</a></p>
+
+  <b>Who are you?</b>
+  <div class="names" id="names"></div>
+  <div class="st" id="st">Loading…</div>
+
+  <div id="out"></div>
+</div>
+<div class="toast" id="toast"></div>
+<script>
+// Shared store with the eats vote. This page only writes doc.book[name]; doc.votes is left as it is.
+const STORE="https://api.npoint.io/86eb2d910547893effae";
+const P="bali-book:";
+// Tables for 5 from 5:30 PM, read off each restaurant's booking page on 15 Dec.
+const CHECKED="15 Dec";
+const R={
+  rockfish:{name:"Rockfish Uluwatu",img:"img/rockfish-1.jpg",area:"Uluwatu clifftop grotto",note:"Dining tables, min spend Rp 500k each. Cliff-edge rows were full.",url:"https://rockfish-cliffside.com/book"},
+  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Rooftop bar and dinner from 5 PM. Times not checked yet.",url:"https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/pala-restaurant-rooftop-bar"}
+};
+// Free blocks per night (times are when the table starts). checked:false = not confirmed.
+const OPTS=[
+  {r:"rockfish",d:"Sat 26 Dec",blocks:[["5:30","9:30"]],checked:true},
+  {r:"rockfish",d:"Sun 27 Dec",blocks:[["5:30","5:30"],["6:45","9:30"]],checked:true},
+  {r:"rockfish",d:"Mon 28 Dec",blocks:[["5:45","9:30"]],checked:true},
+  {r:"rockfish",d:"Tue 29 Dec",blocks:[["5:45","5:45"],["6:15","9:30"]],checked:true},
+  {r:"pala",d:"Sat 26 Dec",blocks:[["5:30","9:30"]],checked:false},
+  {r:"pala",d:"Sun 27 Dec",blocks:[["5:30","9:30"]],checked:false},
+  {r:"pala",d:"Mon 28 Dec",blocks:[["5:30","9:30"]],checked:false},
+  {r:"pala",d:"Tue 29 Dec",blocks:[["5:30","9:30"]],checked:false},
+].map(o=>({...o,id:o.r+"-"+o.d.split(" ")[1]}));
+const PEOPLE=["Harry","Abel","Adem","Rob","Jasmine"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem(P+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(P+k,JSON.stringify(v))}catch{}}};
+let me=ls.get("me",""),book={},dirty=false,timer=null;
+
+const toMin=t=>{const[h,m]=t.split(":").map(Number);return (h+12)*60+m};
+const fmt=m=>{const h=Math.floor(m/60)-12,mm=m%60;return h+":"+String(mm).padStart(2,"0")};
+const blockText=o=>o.blocks.map(([a,b])=>a===b?a+" PM":a+" to "+b+" PM").join(", ");
+function times(o){const t=[];for(const[a,b]of o.blocks)for(let m=toMin(a);m<=toMin(b);m+=15)t.push(fmt(m));return t}
+const mine=()=>me?(book[me]||(book[me]={})):{};
+function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1500)}
+
+function tally(id){
+  const who=[],pref={};
+  for(const n in book){const v=book[n]?.[id];if(v){who.push(n);if(v!=="any")pref[v]=(pref[v]||0)+1}}
+  const top=Object.entries(pref).sort((a,b)=>b[1]-a[1])[0];
+  return {who,top:top?top[0]:null};
+}
+function render(){
+  $("names").innerHTML=PEOPLE.map(n=>`<button class="name" data-n="${n}" aria-pressed="${n===me}">${n}</button>`).join("");
+  const voted=PEOPLE.filter(n=>book[n]&&Object.keys(book[n]).length);
+  const scored=OPTS.map(o=>({o,t:tally(o.id)}));
+  const max=Math.max(0,...scored.map(s=>s.t.who.length));
+  const lead=scored.filter(s=>max&&s.t.who.length===max).map(s=>s.o.id);
+  let h=`<div class="meta" style="margin-top:4px">Voted so far: ${voted.length?esc(voted.join(", ")):"nobody yet"}</div>`;
+  if(max){const L=scored.filter(s=>lead.includes(s.o.id));h+=`<h2>${L.length>1?"Tied in front":"In front"}</h2>`+L.map(s=>`<div class="opt lead"><span class="when">${esc(R[s.o.r].name)} · ${esc(s.o.d)}${s.t.top?" · "+esc(s.t.top)+" PM":""}</span><div class="meta">${max} of 5: ${esc(s.t.who.join(", "))}</div></div>`).join("")}
+  for(const k of ["rockfish","pala"]){
+    const r=R[k];
+    h+=`<h2>${esc(r.name)}</h2><div class="rest"><img src="${esc(r.img)}" alt=""><div><b>${esc(r.area)}</b><div class="meta">${esc(r.note)} <a href="${esc(r.url)}" target="_blank" rel="noopener">Site</a></div></div></div>`;
+    for(const {o,t} of scored.filter(s=>s.o.r===k)){
+      const v=mine()[o.id];
+      h+=`<div class="opt"><div class="top"><div><span class="when">${esc(o.d)}</span>${o.checked?"":`<span class="tag">not checked</span>`}<div class="meta">${esc(blockText(o))}${t.who.length?` · ✓ ${t.who.length}: ${esc(t.who.join(", "))}`:""}</div></div>
+      <button class="btn" data-id="${o.id}" aria-pressed="${!!v}" ${me?"":"disabled"}>${v?"✓ Works":"Works for me"}</button></div>
+      ${v?`<select data-t="${o.id}"><option value="any">Any time</option>${times(o).map(x=>`<option ${v===x?"selected":""}>${x}</option>`).join("")}</select>`:""}</div>`;
+    }
+  }
+  $("out").innerHTML=h;
+}
+
+async function load(){
+  try{const j=await (await fetch(STORE+"?t="+Date.now(),{cache:"no-store"})).json();
+    const remote=(j&&j.book)||{};
+    for(const n in remote){if(n!==me||!dirty)book[n]=remote[n].c||{}}
+    $("st").textContent=me?"Voting as "+me+" · live":"Tap your name to vote · live";
+  }catch{$("st").textContent="Offline right now"}
+}
+async function save(){
+  if(!me)return;$("st").textContent="Saving…";
+  try{
+    const j=await (await fetch(STORE+"?t="+Date.now(),{cache:"no-store"})).json();
+    const doc=j&&typeof j==="object"?j:{};
+    if(!doc.votes)doc.votes={};
+    doc.book=doc.book||{};doc.book[me]={c:mine(),at:new Date().toISOString()};
+    const w=await fetch(STORE,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(doc)});
+    if(!w.ok)throw 0;dirty=false;$("st").textContent="Saved ✓";
+  }catch{$("st").textContent="Couldn't save, retrying…";timer=setTimeout(save,4000)}
+}
+document.addEventListener("click",e=>{
+  const n=e.target.closest(".name");
+  if(n){me=n.dataset.n;ls.set("me",me);render();toast("Voting as "+me);return}
+  const b=e.target.closest(".btn");
+  if(b&&me){const m=mine(),id=b.dataset.id;if(m[id])delete m[id];else m[id]="any";dirty=true;render();clearTimeout(timer);timer=setTimeout(save,500)}
+});
+document.addEventListener("change",e=>{
+  const s=e.target.closest("select[data-t]");
+  if(s&&me){mine()[s.dataset.t]=s.value;dirty=true;render();clearTimeout(timer);timer=setTimeout(save,500)}
+});
+(async()=>{render();await load();render();setInterval(async()=>{if(!dirty){await load();render()}},20000)})();
+</script>
+</body>
+</html>
