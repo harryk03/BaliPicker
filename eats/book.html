@@ -49,7 +49,7 @@ select{margin-top:6px;padding:5px 8px;border-radius:8px;border:1px solid var(--l
 <div class="wrap">
   <div class="kicker">Bali trip · Table for 5</div>
   <h1>Pick a night</h1>
-  <p class="sub">Our top two from the vote. Tap a night to open it, then tap every time that suits you. The night and time with the most people wins. Nothing is booked yet. <a href="results.html">Vote results</a></p>
+  <p class="sub">Our top two from the vote. Rockfish on Mon 28 Dec before Savaya, and Pala on Sun 27 Dec. Tap a night to open it, then tap every time that suits you. Nothing is booked yet. <a href="results.html">Vote results</a></p>
   <p class="sub" style="font-size:13px">Times are a guide only. I checked both booking sites for 5 people on 15 Dec, but tables come and go, so the real booking may move by 15 to 30 minutes. Pick what feels best.</p>
 
   <b>Who are you?</b>
@@ -66,16 +66,13 @@ const P="bali-book:";
 // Tables for 5 from 5:30 PM, read off each restaurant's booking page on 15 Dec.
 const CHECKED="15 Dec";
 const R={
-  rockfish:{name:"Rockfish Uluwatu",img:"img/rockfish-1.jpg",area:"Uluwatu clifftop grotto",note:"Dining tables, min spend Rp 500k each. Cliff-edge rows were full.",url:"https://rockfish-cliffside.com/book"},
-  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Dinner tables from 7 PM. The first time each night was free on 15 Dec; later times are a guide.",url:"https://www.tablecheck.com/en/pala-restaurant-and-rooftop-bar/reserve/experiences"}
+  rockfish:{name:"Rockfish Uluwatu",img:"img/rockfish-1.jpg",area:"Uluwatu clifftop grotto",note:"Mon 28 Dec, before Savaya that night (about 15 to 20 min away). Lunch from 12 and dinner to 9:30. Dining tables, min spend Rp 500k each.",url:"https://rockfish-cliffside.com/book"},
+  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Sun 27 Dec. Dinner tables from 7 PM; 7 PM and 11 PM both showed free for 5 on 15 Dec.",url:"https://www.tablecheck.com/en/pala-restaurant-and-rooftop-bar/reserve/experiences"}
 };
 // Free blocks per night (times are when the table starts). checked:false = not confirmed.
 const OPTS=[
-  {r:"rockfish",d:"Sat 26 Dec",blocks:[["5:30","9:30"]],checked:true},
-  {r:"rockfish",d:"Sun 27 Dec",blocks:[["5:30","5:30"],["6:45","9:30"]],checked:true},
-  {r:"rockfish",d:"Mon 28 Dec",blocks:[["5:45","9:30"]],checked:true},
-  {r:"rockfish",d:"Tue 29 Dec",blocks:[["5:45","5:45"],["6:15","9:30"]],checked:true},
-  {r:"pala",d:"Sun 27 Dec",blocks:[["7:00","10:00"]],checked:true},
+  {r:"rockfish",d:"Mon 28 Dec",blocks:[["12:00","5:15"],["5:45","9:30"]],checked:true},
+  {r:"pala",d:"Sun 27 Dec",blocks:[["7:00","11:00"]],checked:true},
 ].map(o=>({...o,id:o.r+"-"+o.d.split(" ")[1]}));
 const PEOPLE=["Harry","Abel","Adem","Rob","Jasmine"];
 const $=id=>document.getElementById(id);
@@ -83,8 +80,8 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const ls={get(k,d){try{const v=localStorage.getItem(P+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(P+k,JSON.stringify(v))}catch{}}};
 let me=ls.get("me",""),book={},dirty=false,timer=null;const open=new Set();
 
-const toMin=t=>{const[h,m]=t.split(":").map(Number);return (h+12)*60+m};
-const fmt=m=>{const h=Math.floor(m/60)-12,mm=m%60;return h+":"+String(mm).padStart(2,"0")};
+const toMin=t=>{const[h,m]=t.split(":").map(Number);return (h===12?12:h+12)*60+m};
+const fmt=m=>{const H=Math.floor(m/60),h=H>12?H-12:H,mm=m%60;return h+":"+String(mm).padStart(2,"0")};
 const blockText=o=>o.blocks.map(([a,b])=>a===b?a+" PM":a+" to "+b+" PM").join(", ");
 function times(o){const t=[];for(const[a,b]of o.blocks)for(let m=toMin(a);m<=toMin(b);m+=15)t.push(fmt(m));return t}
 const norm=v=>Array.isArray(v)?v:(v?[v]:[]);
