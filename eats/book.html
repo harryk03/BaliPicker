@@ -59,7 +59,7 @@ const P="bali-book:";
 const CHECKED="15 Dec";
 const R={
   rockfish:{name:"Rockfish Uluwatu",img:"img/rockfish-1.jpg",area:"Uluwatu clifftop grotto",note:"Dining tables, min spend Rp 500k each. Cliff-edge rows were full.",url:"https://rockfish-cliffside.com/book"},
-  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Rooftop bar and dinner from 5 PM. Times not checked yet.",url:"https://www.kempinski.com/en/the-apurva-kempinski-bali/restaurants-bars/pala-restaurant-rooftop-bar"}
+  pala:{name:"Pala (Kempinski)",img:"img/pala-kempinski-1.jpg",area:"Nusa Dua, about 30 min from Uluwatu",note:"Dinner tables from 7 PM. TableCheck showed the first free times each night, so later ones may be open too.",url:"https://www.tablecheck.com/en/pala-restaurant-and-rooftop-bar/reserve/experiences"}
 };
 // Free blocks per night (times are when the table starts). checked:false = not confirmed.
 const OPTS=[
@@ -67,10 +67,10 @@ const OPTS=[
   {r:"rockfish",d:"Sun 27 Dec",blocks:[["5:30","5:30"],["6:45","9:30"]],checked:true},
   {r:"rockfish",d:"Mon 28 Dec",blocks:[["5:45","9:30"]],checked:true},
   {r:"rockfish",d:"Tue 29 Dec",blocks:[["5:45","5:45"],["6:15","9:30"]],checked:true},
-  {r:"pala",d:"Sat 26 Dec",blocks:[["5:30","9:30"]],checked:false},
-  {r:"pala",d:"Sun 27 Dec",blocks:[["5:30","9:30"]],checked:false},
-  {r:"pala",d:"Mon 28 Dec",blocks:[["5:30","9:30"]],checked:false},
-  {r:"pala",d:"Tue 29 Dec",blocks:[["5:30","9:30"]],checked:false},
+  {r:"pala",d:"Sat 26 Dec",blocks:[["8:00","10:00"]],checked:true},
+  {r:"pala",d:"Sun 27 Dec",blocks:[["7:00","8:00"]],checked:true},
+  {r:"pala",d:"Mon 28 Dec",blocks:[["8:00","9:00"]],checked:true},
+  {r:"pala",d:"Tue 29 Dec",blocks:[["7:00","8:00"]],checked:true},
 ].map(o=>({...o,id:o.r+"-"+o.d.split(" ")[1]}));
 const PEOPLE=["Harry","Abel","Adem","Rob","Jasmine"];
 const $=id=>document.getElementById(id);
