@@ -32,6 +32,13 @@ h2{font-family:Fraunces,Georgia,serif;font-size:19px;margin:20px 0 8px}
 .btn{padding:7px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;white-space:nowrap}
 .btn[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .btn:disabled{opacity:.5;cursor:default}
+.night{all:unset;display:flex;justify-content:space-between;gap:10px;align-items:center;width:100%;cursor:pointer}
+.night .arr{color:var(--muted);font-size:13px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{padding:6px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chip:disabled{opacity:.5;cursor:default}
+.chip small{font-weight:500;opacity:.75;margin-left:4px}
 select{margin-top:6px;padding:5px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:14px Inter,sans-serif}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 7px;border-radius:7px;background:var(--bg);border:1px solid var(--line);margin-left:6px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none}
@@ -42,7 +49,7 @@ select{margin-top:6px;padding:5px 8px;border-radius:8px;border:1px solid var(--l
 <div class="wrap">
   <div class="kicker">Bali trip · Table for 5</div>
   <h1>Pick a night</h1>
-  <p class="sub">Our top two from the vote. Tick every night that works for you, and pick a time if you care. Most ticks wins. Nothing is booked yet. <a href="results.html">Vote results</a></p>
+  <p class="sub">Our top two from the vote. Tap a night to open it, then tap every time that suits you. The night and time with the most people wins. Nothing is booked yet. <a href="results.html">Vote results</a></p>
   <p class="sub" style="font-size:13px">Times are a guide only. I checked both booking sites for 5 people on 15 Dec, but tables come and go, so the real booking may move by 15 to 30 minutes. Pick what feels best.</p>
 
   <b>Who are you?</b>
@@ -77,37 +84,39 @@ const PEOPLE=["Harry","Abel","Adem","Rob","Jasmine"];
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ls={get(k,d){try{const v=localStorage.getItem(P+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(P+k,JSON.stringify(v))}catch{}}};
-let me=ls.get("me",""),book={},dirty=false,timer=null;
+let me=ls.get("me",""),book={},dirty=false,timer=null;const open=new Set();
 
 const toMin=t=>{const[h,m]=t.split(":").map(Number);return (h+12)*60+m};
 const fmt=m=>{const h=Math.floor(m/60)-12,mm=m%60;return h+":"+String(mm).padStart(2,"0")};
 const blockText=o=>o.blocks.map(([a,b])=>a===b?a+" PM":a+" to "+b+" PM").join(", ");
 function times(o){const t=[];for(const[a,b]of o.blocks)for(let m=toMin(a);m<=toMin(b);m+=15)t.push(fmt(m));return t}
+const norm=v=>Array.isArray(v)?v:(v?[v]:[]);
 const mine=()=>me?(book[me]||(book[me]={})):{};
+const myPicks=id=>norm(mine()[id]);
 function toast(t){const e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove("on"),1500)}
 
-function tally(id){
-  const who=[],pref={};
-  for(const n in book){const v=book[n]?.[id];if(v){who.push(n);if(v!=="any")pref[v]=(pref[v]||0)+1}}
-  const top=Object.entries(pref).sort((a,b)=>b[1]-a[1])[0];
-  return {who,top:top?top[0]:null};
+function tally(o){
+  const who=[],per={};
+  for(const n in book){const v=norm(book[n]?.[o.id]);if(!v.length)continue;who.push(n);
+    for(const x of times(o))if(v.includes("any")||v.includes(x))(per[x]=per[x]||[]).push(n)}
+  let top=null,best=0;for(const x of times(o))if((per[x]||[]).length>best){best=per[x].length;top=x}
+  return {who,per,top,best};
 }
 function render(){
   $("names").innerHTML=PEOPLE.map(n=>`<button class="name" data-n="${n}" aria-pressed="${n===me}">${n}</button>`).join("");
   const voted=PEOPLE.filter(n=>book[n]&&Object.keys(book[n]).length);
-  const scored=OPTS.map(o=>({o,t:tally(o.id)}));
-  const max=Math.max(0,...scored.map(s=>s.t.who.length));
-  const lead=scored.filter(s=>max&&s.t.who.length===max).map(s=>s.o.id);
+  const scored=OPTS.map(o=>({o,t:tally(o)}));
+  const max=Math.max(0,...scored.map(s=>s.t.best));
+  const lead=scored.filter(s=>max&&s.t.best===max).map(s=>s.o.id);
   let h=`<div class="meta" style="margin-top:4px">Voted so far: ${voted.length?esc(voted.join(", ")):"nobody yet"}</div>`;
-  if(max){const L=scored.filter(s=>lead.includes(s.o.id));h+=`<h2>${L.length>1?"Tied in front":"In front"}</h2>`+L.map(s=>`<div class="opt lead"><span class="when">${esc(R[s.o.r].name)} · ${esc(s.o.d)}${s.t.top?" · "+esc(s.t.top)+" PM":""}</span><div class="meta">${max} of 5: ${esc(s.t.who.join(", "))}</div></div>`).join("")}
+  if(max){const L=scored.filter(s=>lead.includes(s.o.id));h+=`<h2>${L.length>1?"Tied in front":"In front"}</h2>`+L.map(s=>`<div class="opt lead"><span class="when">${esc(R[s.o.r].name)} · ${esc(s.o.d)}${s.t.top?" · "+esc(s.t.top)+" PM":""}</span><div class="meta">${max} of 5 at that time: ${esc(s.t.per[s.t.top].join(", "))}</div></div>`).join("")}
   for(const k of ["rockfish","pala"]){
     const r=R[k];
     h+=`<h2>${esc(r.name)}</h2><div class="rest"><img src="${esc(r.img)}" alt=""><div><b>${esc(r.area)}</b><div class="meta">${esc(r.note)} <a href="${esc(r.url)}" target="_blank" rel="noopener">Site</a></div></div></div>`;
     for(const {o,t} of scored.filter(s=>s.o.r===k)){
-      const v=mine()[o.id];
-      h+=`<div class="opt"><div class="top"><div><span class="when">${esc(o.d)}</span>${o.checked?"":`<span class="tag">not checked</span>`}<div class="meta">${esc(blockText(o))}${t.who.length?` · ✓ ${t.who.length}: ${esc(t.who.join(", "))}`:""}</div></div>
-      <button class="btn" data-id="${o.id}" aria-pressed="${!!v}" ${me?"":"disabled"}>${v?"✓ Works":"Works for me"}</button></div>
-      ${v?`<select data-t="${o.id}"><option value="any">Any time</option>${times(o).map(x=>`<option ${v===x?"selected":""}>${x}</option>`).join("")}</select>`:""}</div>`;
+      const v=myPicks(o.id),isOpen=open.has(o.id);
+      h+=`<div class="opt"><button class="night" data-open="${o.id}" aria-expanded="${isOpen}"><div><span class="when">${esc(o.d)}</span>${o.checked?"":`<span class="tag">not checked</span>`}<div class="meta">${esc(blockText(o))}${t.who.length?` · ${t.who.length} in: ${esc(t.who.join(", "))}`:""}</div></div><span class="arr">${v.length?"✓ ":""}${isOpen?"Close ▴":"Pick times ▾"}</span></button>
+      ${isOpen?`<div class="chips">${["any",...times(o)].map(x=>{const n=x==="any"?t.who.filter(p=>norm(book[p][o.id]).includes("any")).length:(t.per[x]||[]).length;return `<button class="chip" data-id="${o.id}" data-x="${x}" aria-pressed="${v.includes(x)}" ${me?"":"disabled"}>${x==="any"?"Any time":x}${n?`<small>${n}</small>`:""}</button>`}).join("")}</div>${me?"":`<div class="meta" style="margin-top:6px">Tap your name above first.</div>`}`:""}</div>`;
     }
   }
   $("out").innerHTML=h;
@@ -134,12 +143,12 @@ async function save(){
 document.addEventListener("click",e=>{
   const n=e.target.closest(".name");
   if(n){me=n.dataset.n;ls.set("me",me);render();toast("Voting as "+me);return}
-  const b=e.target.closest(".btn");
-  if(b&&me){const m=mine(),id=b.dataset.id;if(m[id])delete m[id];else m[id]="any";dirty=true;render();clearTimeout(timer);timer=setTimeout(save,500)}
-});
-document.addEventListener("change",e=>{
-  const s=e.target.closest("select[data-t]");
-  if(s&&me){mine()[s.dataset.t]=s.value;dirty=true;render();clearTimeout(timer);timer=setTimeout(save,500)}
+  const nt=e.target.closest(".night");
+  if(nt){const id=nt.dataset.open;open.has(id)?open.delete(id):open.add(id);render();return}
+  const c=e.target.closest(".chip");
+  if(c&&me){const m=mine(),id=c.dataset.id,x=c.dataset.x;let v=norm(m[id]);
+    v=v.includes(x)?v.filter(y=>y!==x):[...v,x];if(v.length)m[id]=v;else delete m[id];
+    dirty=true;render();clearTimeout(timer);timer=setTimeout(save,500)}
 });
 (async()=>{render();await load();render();setInterval(async()=>{if(!dirty){await load();render()}},20000)})();
 </script>
